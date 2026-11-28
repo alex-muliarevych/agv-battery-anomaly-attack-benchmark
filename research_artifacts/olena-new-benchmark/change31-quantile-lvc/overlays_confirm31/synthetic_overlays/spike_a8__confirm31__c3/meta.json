@@ -1,0 +1,245 @@
+{
+ "scenario_id": "spike_a8__confirm31__c3",
+ "key": "spike_a8",
+ "family": "spike",
+ "group": "G1",
+ "channel": "target",
+ "set": "confirm31",
+ "client": 3,
+ "windows": [
+  4,
+  9,
+  14,
+  19,
+  24
+ ],
+ "params": {
+  "amp": 8,
+  "n": 6,
+  "min_gap": 20
+ },
+ "family_id": 0,
+ "severity_id": 1,
+ "unit": "levels",
+ "source": "src/agv_fl_security/forecast13/faults.py:inject F1 / src/agv_fl_security/olena18/scenarios.py:generate F01",
+ "rng": "default_rng([31, 0, 1, <window>, 3])",
+ "n_effective_target": 30,
+ "n_nominal_target": 30,
+ "n_effective_voltage": 0,
+ "events": [
+  {
+   "start": 1844,
+   "end": 1845,
+   "sign": -1.0,
+   "amp": 8,
+   "window": 4
+  },
+  {
+   "start": 1872,
+   "end": 1873,
+   "sign": -1.0,
+   "amp": 8,
+   "window": 4
+  },
+  {
+   "start": 2040,
+   "end": 2041,
+   "sign": -1.0,
+   "amp": 8,
+   "window": 4
+  },
+  {
+   "start": 2117,
+   "end": 2118,
+   "sign": -1.0,
+   "amp": 8,
+   "window": 4
+  },
+  {
+   "start": 2149,
+   "end": 2150,
+   "sign": 1.0,
+   "amp": 8,
+   "window": 4
+  },
+  {
+   "start": 2355,
+   "end": 2356,
+   "sign": -1.0,
+   "amp": 8,
+   "window": 4
+  },
+  {
+   "start": 4875,
+   "end": 4876,
+   "sign": -1.0,
+   "amp": 8,
+   "window": 9
+  },
+  {
+   "start": 4963,
+   "end": 4964,
+   "sign": 1.0,
+   "amp": 8,
+   "window": 9
+  },
+  {
+   "start": 5068,
+   "end": 5069,
+   "sign": -1.0,
+   "amp": 8,
+   "window": 9
+  },
+  {
+   "start": 5183,
+   "end": 5184,
+   "sign": -1.0,
+   "amp": 8,
+   "window": 9
+  },
+  {
+   "start": 5235,
+   "end": 5236,
+   "sign": 1.0,
+   "amp": 8,
+   "window": 9
+  },
+  {
+   "start": 5349,
+   "end": 5350,
+   "sign": -1.0,
+   "amp": 8,
+   "window": 9
+  },
+  {
+   "start": 8054,
+   "end": 8055,
+   "sign": 1.0,
+   "amp": 8,
+   "window": 14
+  },
+  {
+   "start": 8147,
+   "end": 8148,
+   "sign": 1.0,
+   "amp": 8,
+   "window": 14
+  },
+  {
+   "start": 8191,
+   "end": 8192,
+   "sign": 1.0,
+   "amp": 8,
+   "window": 14
+  },
+  {
+   "start": 8272,
+   "end": 8273,
+   "sign": 1.0,
+   "amp": 8,
+   "window": 14
+  },
+  {
+   "start": 8302,
+   "end": 8303,
+   "sign": -1.0,
+   "amp": 8,
+   "window": 14
+  },
+  {
+   "start": 8340,
+   "end": 8341,
+   "sign": -1.0,
+   "amp": 8,
+   "window": 14
+  },
+  {
+   "start": 10878,
+   "end": 10879,
+   "sign": -1.0,
+   "amp": 8,
+   "window": 19
+  },
+  {
+   "start": 10963,
+   "end": 10964,
+   "sign": -1.0,
+   "amp": 8,
+   "window": 19
+  },
+  {
+   "start": 10985,
+   "end": 10986,
+   "sign": 1.0,
+   "amp": 8,
+   "window": 19
+  },
+  {
+   "start": 11145,
+   "end": 11146,
+   "sign": -1.0,
+   "amp": 8,
+   "window": 19
+  },
+  {
+   "start": 11318,
+   "end": 11319,
+   "sign": 1.0,
+   "amp": 8,
+   "window": 19
+  },
+  {
+   "start": 11340,
+   "end": 11341,
+   "sign": 1.0,
+   "amp": 8,
+   "window": 19
+  },
+  {
+   "start": 13924,
+   "end": 13925,
+   "sign": -1.0,
+   "amp": 8,
+   "window": 24
+  },
+  {
+   "start": 13984,
+   "end": 13985,
+   "sign": 1.0,
+   "amp": 8,
+   "window": 24
+  },
+  {
+   "start": 14164,
+   "end": 14165,
+   "sign": 1.0,
+   "amp": 8,
+   "window": 24
+  },
+  {
+   "start": 14193,
+   "end": 14194,
+   "sign": -1.0,
+   "amp": 8,
+   "window": 24
+  },
+  {
+   "start": 14234,
+   "end": 14235,
+   "sign": 1.0,
+   "amp": 8,
+   "window": 24
+  },
+  {
+   "start": 14334,
+   "end": 14335,
+   "sign": 1.0,
+   "amp": 8,
+   "window": 24
+  }
+ ],
+ "sha256": "10d8c6743a97f00f0b5c5482561b6a25d77ccdb743101bd58758838d56e708fb",
+ "rounding": "np.rint to integer, clip to [0,100]; NaN -> notebook ffill/bfill/fillna(0)",
+ "master_seed": 31,
+ "generator": "olena31/overlays31.py + olena29/synthetic.py"
+}

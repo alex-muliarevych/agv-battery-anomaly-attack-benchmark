@@ -1,0 +1,17 @@
+key,set,method,client,n_flag_total,n_flag_clean_twin_window,flag_changed_vs_clean_twin,n_untouched
+volt_10000,dev,LVC,1,0,0,0,2400
+volt_10000,dev,LVC,3,0,0,0,2400
+volt_10000,dev,LVC-C,1,1245,1246,1,2400
+volt_10000,dev,LVC-C,3,0,0,0,2400
+volt_10000,test,LVC,1,0,0,0,3000
+volt_10000,test,LVC,3,0,0,0,3000
+volt_10000,test,LVC-C,1,2061,2061,0,3000
+volt_10000,test,LVC-C,3,0,0,0,3000
+volt_5000,dev,LVC,1,0,0,0,2400
+volt_5000,dev,LVC,3,0,0,0,2400
+volt_5000,dev,LVC-C,1,1245,1246,1,2400
+volt_5000,dev,LVC-C,3,0,0,0,2400
+volt_5000,test,LVC,1,0,0,0,3000
+volt_5000,test,LVC,3,0,0,0,3000
+volt_5000,test,LVC-C,1,2061,2061,0,3000
+volt_5000,test,LVC-C,3,0,0,0,3000

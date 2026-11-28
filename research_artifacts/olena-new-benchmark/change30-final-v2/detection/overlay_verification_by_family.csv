@@ -1,0 +1,17 @@
+key,family,channel,n_scenarios,n_effective,n_nominal,placements,placements_zero_effective,all_sha_ok,all_rebuild_ok,all_eff_ok,all_subset,effective_over_nominal,effective_lt_nominal
+drift_p4,drift,target,4,9450,10800,18,0,True,True,True,True,0.875,True
+dropout_0,dropout,target,4,340,340,18,0,True,True,True,True,1.0,False
+missing_120,missing,target,4,1065,2160,18,0,True,True,True,True,0.4930555555555556,True
+missing_30,missing,target,4,147,540,18,4,True,True,True,True,0.2722222222222222,True
+noise_sd1,noise,target,4,2230,3600,18,0,True,True,True,True,0.6194444444444445,True
+noise_sd2,noise,target,4,2884,3600,18,0,True,True,True,True,0.8011111111111111,True
+offset_p2,offset,target,4,5400,5400,18,0,True,True,True,True,1.0,False
+osc_a2p20,osc,target,4,4680,5400,18,0,True,True,True,True,0.8666666666666667,True
+replay_l2w,replay,target,4,5302,5400,18,0,True,True,True,True,0.9818518518518519,True
+spike_a3,spike,target,4,108,108,18,0,True,True,True,True,1.0,False
+spike_a8,spike,target,4,108,108,18,0,True,True,True,True,1.0,False
+step_p5,step,target,4,7659,7659,18,0,True,True,True,True,1.0,False
+stuck_300,stuck,target,4,3204,5400,18,0,True,True,True,True,0.5933333333333334,True
+stuck_60,stuck,target,4,310,1080,18,4,True,True,True,True,0.28703703703703703,True
+volt_10000,voltspike,voltage,4,108,108,18,0,True,True,True,True,1.0,False
+volt_5000,voltspike,voltage,4,108,108,18,0,True,True,True,True,1.0,False

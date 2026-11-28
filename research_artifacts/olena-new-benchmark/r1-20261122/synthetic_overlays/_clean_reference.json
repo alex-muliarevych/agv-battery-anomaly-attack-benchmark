@@ -1,0 +1,23 @@
+{
+  "target_col": "fh6000ens_energy_signalsbattery_value_64",
+  "voltage_col": "fh6000ens_energy_signalsbattery_cell_voltage_63",
+  "usable_len": 15000,
+  "sha256_signals": "fd3b2926bbf2b9eb132acfe87966a0fc835a1e90ea80f819d8ccb2f851f4169a",
+  "sha256_voltages": "4a66e861dd5f59ce9bd6448f522af6ffd721b75d75c3ab847ac77aa154a3d5ed",
+  "equal_to_native_stitched_signals": {
+    "client1_target_equal": true,
+    "client1_voltage_equal": true,
+    "client2_target_equal": true,
+    "client2_voltage_equal": true,
+    "client3_target_equal": true,
+    "client3_voltage_equal": true
+  },
+  "inputs_sha256": {
+    "cell0_source.py": "dc4056f3e4141d280474c8ec84f1b1b4779d3ffed69dff39bed630662d2b3774",
+    "Anomaly&FL.ipynb": "7c181f9ce581a2b82b8b1eedbfc14250832862337a35c85ee6d55c870c7e7916",
+    "out_client1.csv": "6d9264f21096a0b69fc412813c249d2f6bb7c86154e067afef21bc029e5c3a09",
+    "out_client2.csv": "a05cf6c432f7fc4b5d15b07e438d59e0108fd80813e0d4a80451a6fd6e221f4e",
+    "out_client3.csv": "19121ad1a35df1ce9b715c0a3c22c827c664393a42543f62769ed9b6765c1390",
+    "var_list.txt": "bd12b9c7fe8c150606726e68294126da64bf71ad0bb1fcdb5a9ebc25e59afad6"
+  }
+}

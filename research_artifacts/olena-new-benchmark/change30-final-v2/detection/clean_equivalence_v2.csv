@@ -1,0 +1,601 @@
+client,window,method,n_flag_replay,n_flag_native,flags_equal,level_bit_equal,score_bit_equal,thr_bit_equal,max_abs_level_diff
+1,1,Median / MAD,106,106,True,True,True,True,0.0
+1,2,Median / MAD,278,278,True,True,True,True,0.0
+1,3,Median / MAD,0,0,True,True,True,True,0.0
+1,4,Median / MAD,0,0,True,True,True,True,0.0
+1,5,Median / MAD,0,0,True,True,True,True,0.0
+1,6,Median / MAD,0,0,True,True,True,True,0.0
+1,7,Median / MAD,0,0,True,True,True,True,0.0
+1,8,Median / MAD,293,293,True,True,True,True,0.0
+1,9,Median / MAD,267,267,True,True,True,True,0.0
+1,10,Median / MAD,269,269,True,True,True,True,0.0
+1,11,Median / MAD,262,262,True,True,True,True,0.0
+1,12,Median / MAD,0,0,True,True,True,True,0.0
+1,13,Median / MAD,0,0,True,True,True,True,0.0
+1,14,Median / MAD,0,0,True,True,True,True,0.0
+1,15,Median / MAD,0,0,True,True,True,True,0.0
+1,16,Median / MAD,0,0,True,True,True,True,0.0
+1,17,Median / MAD,257,257,True,True,True,True,0.0
+1,18,Median / MAD,0,0,True,True,True,True,0.0
+1,19,Median / MAD,292,292,True,True,True,True,0.0
+1,20,Median / MAD,227,227,True,True,True,True,0.0
+1,21,Median / MAD,233,233,True,True,True,True,0.0
+1,22,Median / MAD,0,0,True,True,True,True,0.0
+1,23,Median / MAD,206,206,True,True,True,True,0.0
+1,24,Median / MAD,0,0,True,True,True,True,0.0
+1,25,Median / MAD,0,0,True,True,True,True,0.0
+2,1,Median / MAD,0,0,True,True,True,True,0.0
+2,2,Median / MAD,203,203,True,True,True,True,0.0
+2,3,Median / MAD,229,229,True,True,True,True,0.0
+2,4,Median / MAD,184,184,True,True,True,True,0.0
+2,5,Median / MAD,296,296,True,True,True,True,0.0
+2,6,Median / MAD,290,290,True,True,True,True,0.0
+2,7,Median / MAD,187,187,True,True,True,True,0.0
+2,8,Median / MAD,271,271,True,True,True,True,0.0
+2,9,Median / MAD,0,0,True,True,True,True,0.0
+2,10,Median / MAD,237,237,True,True,True,True,0.0
+2,11,Median / MAD,0,0,True,True,True,True,0.0
+2,12,Median / MAD,0,0,True,True,True,True,0.0
+2,13,Median / MAD,262,262,True,True,True,True,0.0
+2,14,Median / MAD,0,0,True,True,True,True,0.0
+2,15,Median / MAD,266,266,True,True,True,True,0.0
+2,16,Median / MAD,272,272,True,True,True,True,0.0
+2,17,Median / MAD,0,0,True,True,True,True,0.0
+2,18,Median / MAD,0,0,True,True,True,True,0.0
+2,19,Median / MAD,227,227,True,True,True,True,0.0
+2,20,Median / MAD,0,0,True,True,True,True,0.0
+2,21,Median / MAD,11,11,True,True,True,True,0.0
+2,22,Median / MAD,0,0,True,True,True,True,0.0
+2,23,Median / MAD,0,0,True,True,True,True,0.0
+2,24,Median / MAD,12,12,True,True,True,True,0.0
+2,25,Median / MAD,108,108,True,True,True,True,0.0
+3,1,Median / MAD,283,283,True,True,True,True,0.0
+3,2,Median / MAD,298,298,True,True,True,True,0.0
+3,3,Median / MAD,0,0,True,True,True,True,0.0
+3,4,Median / MAD,265,265,True,True,True,True,0.0
+3,5,Median / MAD,290,290,True,True,True,True,0.0
+3,6,Median / MAD,0,0,True,True,True,True,0.0
+3,7,Median / MAD,270,270,True,True,True,True,0.0
+3,8,Median / MAD,277,277,True,True,True,True,0.0
+3,9,Median / MAD,0,0,True,True,True,True,0.0
+3,10,Median / MAD,0,0,True,True,True,True,0.0
+3,11,Median / MAD,292,292,True,True,True,True,0.0
+3,12,Median / MAD,264,264,True,True,True,True,0.0
+3,13,Median / MAD,298,298,True,True,True,True,0.0
+3,14,Median / MAD,0,0,True,True,True,True,0.0
+3,15,Median / MAD,225,225,True,True,True,True,0.0
+3,16,Median / MAD,286,286,True,True,True,True,0.0
+3,17,Median / MAD,0,0,True,True,True,True,0.0
+3,18,Median / MAD,0,0,True,True,True,True,0.0
+3,19,Median / MAD,0,0,True,True,True,True,0.0
+3,20,Median / MAD,0,0,True,True,True,True,0.0
+3,21,Median / MAD,0,0,True,True,True,True,0.0
+3,22,Median / MAD,0,0,True,True,True,True,0.0
+3,23,Median / MAD,0,0,True,True,True,True,0.0
+3,24,Median / MAD,293,293,True,True,True,True,0.0
+3,25,Median / MAD,0,0,True,True,True,True,0.0
+1,1,AR,133,133,True,True,True,True,0.0
+1,2,AR,64,64,True,True,True,True,0.0
+1,3,AR,69,69,True,True,True,True,0.0
+1,4,AR,81,81,True,True,True,True,0.0
+1,5,AR,141,141,True,True,True,True,0.0
+1,6,AR,41,41,True,True,True,True,0.0
+1,7,AR,115,115,True,True,True,True,0.0
+1,8,AR,43,43,True,True,True,True,0.0
+1,9,AR,63,63,True,True,True,True,0.0
+1,10,AR,155,155,True,True,True,True,0.0
+1,11,AR,61,61,True,True,True,True,0.0
+1,12,AR,54,54,True,True,True,True,0.0
+1,13,AR,57,57,True,True,True,True,0.0
+1,14,AR,149,149,True,True,True,True,0.0
+1,15,AR,45,45,True,True,True,True,0.0
+1,16,AR,84,84,True,True,True,True,0.0
+1,17,AR,89,89,True,True,True,True,0.0
+1,18,AR,43,43,True,True,True,True,0.0
+1,19,AR,44,44,True,True,True,True,0.0
+1,20,AR,190,190,True,True,True,True,0.0
+1,21,AR,75,75,True,True,True,True,0.0
+1,22,AR,48,48,True,True,True,True,0.0
+1,23,AR,281,281,True,True,True,True,0.0
+1,24,AR,75,75,True,True,True,True,0.0
+1,25,AR,43,43,True,True,True,True,0.0
+2,1,AR,123,123,True,True,True,True,0.0
+2,2,AR,154,154,True,True,True,True,0.0
+2,3,AR,69,69,True,True,True,True,0.0
+2,4,AR,185,185,True,True,True,True,0.0
+2,5,AR,74,74,True,True,True,True,0.0
+2,6,AR,95,95,True,True,True,True,0.0
+2,7,AR,72,72,True,True,True,True,0.0
+2,8,AR,66,66,True,True,True,True,0.0
+2,9,AR,87,87,True,True,True,True,0.0
+2,10,AR,53,53,True,True,True,True,0.0
+2,11,AR,76,76,True,True,True,True,0.0
+2,12,AR,60,60,True,True,True,True,0.0
+2,13,AR,60,60,True,True,True,True,0.0
+2,14,AR,97,97,True,True,True,True,0.0
+2,15,AR,64,64,True,True,True,True,0.0
+2,16,AR,66,66,True,True,True,True,0.0
+2,17,AR,98,98,True,True,True,True,0.0
+2,18,AR,82,82,True,True,True,True,0.0
+2,19,AR,98,98,True,True,True,True,0.0
+2,20,AR,84,84,True,True,True,True,0.0
+2,21,AR,74,74,True,True,True,True,0.0
+2,22,AR,98,98,True,True,True,True,0.0
+2,23,AR,84,84,True,True,True,True,0.0
+2,24,AR,110,110,True,True,True,True,0.0
+2,25,AR,115,115,True,True,True,True,0.0
+3,1,AR,69,69,True,True,True,True,0.0
+3,2,AR,66,66,True,True,True,True,0.0
+3,3,AR,71,71,True,True,True,True,0.0
+3,4,AR,64,64,True,True,True,True,0.0
+3,5,AR,73,73,True,True,True,True,0.0
+3,6,AR,83,83,True,True,True,True,0.0
+3,7,AR,60,60,True,True,True,True,0.0
+3,8,AR,55,55,True,True,True,True,0.0
+3,9,AR,49,49,True,True,True,True,0.0
+3,10,AR,39,39,True,True,True,True,0.0
+3,11,AR,85,85,True,True,True,True,0.0
+3,12,AR,51,51,True,True,True,True,0.0
+3,13,AR,45,45,True,True,True,True,0.0
+3,14,AR,71,71,True,True,True,True,0.0
+3,15,AR,58,58,True,True,True,True,0.0
+3,16,AR,47,47,True,True,True,True,0.0
+3,17,AR,65,65,True,True,True,True,0.0
+3,18,AR,76,76,True,True,True,True,0.0
+3,19,AR,99,99,True,True,True,True,0.0
+3,20,AR,101,101,True,True,True,True,0.0
+3,21,AR,111,111,True,True,True,True,0.0
+3,22,AR,54,54,True,True,True,True,0.0
+3,23,AR,77,77,True,True,True,True,0.0
+3,24,AR,42,42,True,True,True,True,0.0
+3,25,AR,71,71,True,True,True,True,0.0
+1,1,Quantile Thresholding,5,5,True,True,True,True,0.0
+1,2,Quantile Thresholding,0,0,True,True,True,True,0.0
+1,3,Quantile Thresholding,0,0,True,True,True,True,0.0
+1,4,Quantile Thresholding,1,1,True,True,True,True,0.0
+1,5,Quantile Thresholding,19,19,True,True,True,True,0.0
+1,6,Quantile Thresholding,0,0,True,True,True,True,0.0
+1,7,Quantile Thresholding,0,0,True,True,True,True,0.0
+1,8,Quantile Thresholding,0,0,True,True,True,True,0.0
+1,9,Quantile Thresholding,6,6,True,True,True,True,0.0
+1,10,Quantile Thresholding,23,23,True,True,True,True,0.0
+1,11,Quantile Thresholding,0,0,True,True,True,True,0.0
+1,12,Quantile Thresholding,0,0,True,True,True,True,0.0
+1,13,Quantile Thresholding,0,0,True,True,True,True,0.0
+1,14,Quantile Thresholding,0,0,True,True,True,True,0.0
+1,15,Quantile Thresholding,0,0,True,True,True,True,0.0
+1,16,Quantile Thresholding,11,11,True,True,True,True,0.0
+1,17,Quantile Thresholding,0,0,True,True,True,True,0.0
+1,18,Quantile Thresholding,0,0,True,True,True,True,0.0
+1,19,Quantile Thresholding,0,0,True,True,True,True,0.0
+1,20,Quantile Thresholding,1,1,True,True,True,True,0.0
+1,21,Quantile Thresholding,30,30,True,True,True,True,0.0
+1,22,Quantile Thresholding,14,14,True,True,True,True,0.0
+1,23,Quantile Thresholding,0,0,True,True,True,True,0.0
+1,24,Quantile Thresholding,0,0,True,True,True,True,0.0
+1,25,Quantile Thresholding,0,0,True,True,True,True,0.0
+2,1,Quantile Thresholding,0,0,True,True,True,True,0.0
+2,2,Quantile Thresholding,2,2,True,True,True,True,0.0
+2,3,Quantile Thresholding,21,21,True,True,True,True,0.0
+2,4,Quantile Thresholding,0,0,True,True,True,True,0.0
+2,5,Quantile Thresholding,1,1,True,True,True,True,0.0
+2,6,Quantile Thresholding,9,9,True,True,True,True,0.0
+2,7,Quantile Thresholding,0,0,True,True,True,True,0.0
+2,8,Quantile Thresholding,3,3,True,True,True,True,0.0
+2,9,Quantile Thresholding,0,0,True,True,True,True,0.0
+2,10,Quantile Thresholding,0,0,True,True,True,True,0.0
+2,11,Quantile Thresholding,30,30,True,True,True,True,0.0
+2,12,Quantile Thresholding,0,0,True,True,True,True,0.0
+2,13,Quantile Thresholding,2,2,True,True,True,True,0.0
+2,14,Quantile Thresholding,20,20,True,True,True,True,0.0
+2,15,Quantile Thresholding,0,0,True,True,True,True,0.0
+2,16,Quantile Thresholding,9,9,True,True,True,True,0.0
+2,17,Quantile Thresholding,2,2,True,True,True,True,0.0
+2,18,Quantile Thresholding,0,0,True,True,True,True,0.0
+2,19,Quantile Thresholding,22,22,True,True,True,True,0.0
+2,20,Quantile Thresholding,0,0,True,True,True,True,0.0
+2,21,Quantile Thresholding,25,25,True,True,True,True,0.0
+2,22,Quantile Thresholding,25,25,True,True,True,True,0.0
+2,23,Quantile Thresholding,9,9,True,True,True,True,0.0
+2,24,Quantile Thresholding,19,19,True,True,True,True,0.0
+2,25,Quantile Thresholding,31,31,True,True,True,True,0.0
+3,1,Quantile Thresholding,0,0,True,True,True,True,0.0
+3,2,Quantile Thresholding,0,0,True,True,True,True,0.0
+3,3,Quantile Thresholding,9,9,True,True,True,True,0.0
+3,4,Quantile Thresholding,1,1,True,True,True,True,0.0
+3,5,Quantile Thresholding,21,21,True,True,True,True,0.0
+3,6,Quantile Thresholding,0,0,True,True,True,True,0.0
+3,7,Quantile Thresholding,2,2,True,True,True,True,0.0
+3,8,Quantile Thresholding,2,2,True,True,True,True,0.0
+3,9,Quantile Thresholding,0,0,True,True,True,True,0.0
+3,10,Quantile Thresholding,0,0,True,True,True,True,0.0
+3,11,Quantile Thresholding,8,8,True,True,True,True,0.0
+3,12,Quantile Thresholding,51,51,True,True,True,True,0.0
+3,13,Quantile Thresholding,0,0,True,True,True,True,0.0
+3,14,Quantile Thresholding,26,26,True,True,True,True,0.0
+3,15,Quantile Thresholding,1,1,True,True,True,True,0.0
+3,16,Quantile Thresholding,3,3,True,True,True,True,0.0
+3,17,Quantile Thresholding,0,0,True,True,True,True,0.0
+3,18,Quantile Thresholding,0,0,True,True,True,True,0.0
+3,19,Quantile Thresholding,0,0,True,True,True,True,0.0
+3,20,Quantile Thresholding,28,28,True,True,True,True,0.0
+3,21,Quantile Thresholding,0,0,True,True,True,True,0.0
+3,22,Quantile Thresholding,20,20,True,True,True,True,0.0
+3,23,Quantile Thresholding,0,0,True,True,True,True,0.0
+3,24,Quantile Thresholding,0,0,True,True,True,True,0.0
+3,25,Quantile Thresholding,21,21,True,True,True,True,0.0
+1,1,NMS,25,25,True,True,True,True,0.0
+1,2,NMS,19,19,True,True,True,True,0.0
+1,3,NMS,22,22,True,True,True,True,0.0
+1,4,NMS,23,23,True,True,True,True,0.0
+1,5,NMS,21,21,True,True,True,True,0.0
+1,6,NMS,17,17,True,True,True,True,0.0
+1,7,NMS,19,19,True,True,True,True,0.0
+1,8,NMS,16,16,True,True,True,True,0.0
+1,9,NMS,16,16,True,True,True,True,0.0
+1,10,NMS,18,18,True,True,True,True,0.0
+1,11,NMS,9,9,True,True,True,True,0.0
+1,12,NMS,15,15,True,True,True,True,0.0
+1,13,NMS,20,20,True,True,True,True,0.0
+1,14,NMS,20,20,True,True,True,True,0.0
+1,15,NMS,19,19,True,True,True,True,0.0
+1,16,NMS,18,18,True,True,True,True,0.0
+1,17,NMS,11,11,True,True,True,True,0.0
+1,18,NMS,18,18,True,True,True,True,0.0
+1,19,NMS,15,15,True,True,True,True,0.0
+1,20,NMS,14,14,True,True,True,True,0.0
+1,21,NMS,17,17,True,True,True,True,0.0
+1,22,NMS,17,17,True,True,True,True,0.0
+1,23,NMS,13,13,True,True,True,True,0.0
+1,24,NMS,20,20,True,True,True,True,0.0
+1,25,NMS,14,14,True,True,True,True,0.0
+2,1,NMS,22,22,True,True,True,True,0.0
+2,2,NMS,20,20,True,True,True,True,0.0
+2,3,NMS,18,18,True,True,True,True,0.0
+2,4,NMS,23,23,True,True,True,True,0.0
+2,5,NMS,20,20,True,True,True,True,0.0
+2,6,NMS,21,21,True,True,True,True,0.0
+2,7,NMS,20,20,True,True,True,True,0.0
+2,8,NMS,23,23,True,True,True,True,0.0
+2,9,NMS,20,20,True,True,True,True,0.0
+2,10,NMS,19,19,True,True,True,True,0.0
+2,11,NMS,25,25,True,True,True,True,0.0
+2,12,NMS,22,22,True,True,True,True,0.0
+2,13,NMS,19,19,True,True,True,True,0.0
+2,14,NMS,24,24,True,True,True,True,0.0
+2,15,NMS,23,23,True,True,True,True,0.0
+2,16,NMS,21,21,True,True,True,True,0.0
+2,17,NMS,26,26,True,True,True,True,0.0
+2,18,NMS,21,21,True,True,True,True,0.0
+2,19,NMS,18,18,True,True,True,True,0.0
+2,20,NMS,20,20,True,True,True,True,0.0
+2,21,NMS,19,19,True,True,True,True,0.0
+2,22,NMS,23,23,True,True,True,True,0.0
+2,23,NMS,24,24,True,True,True,True,0.0
+2,24,NMS,22,22,True,True,True,True,0.0
+2,25,NMS,20,20,True,True,True,True,0.0
+3,1,NMS,24,24,True,True,True,True,0.0
+3,2,NMS,20,20,True,True,True,True,0.0
+3,3,NMS,25,25,True,True,True,True,0.0
+3,4,NMS,5,5,True,True,True,True,0.0
+3,5,NMS,15,15,True,True,True,True,0.0
+3,6,NMS,19,19,True,True,True,True,0.0
+3,7,NMS,17,17,True,True,True,True,0.0
+3,8,NMS,18,18,True,True,True,True,0.0
+3,9,NMS,18,18,True,True,True,True,0.0
+3,10,NMS,17,17,True,True,True,True,0.0
+3,11,NMS,20,20,True,True,True,True,0.0
+3,12,NMS,18,18,True,True,True,True,0.0
+3,13,NMS,13,13,True,True,True,True,0.0
+3,14,NMS,21,21,True,True,True,True,0.0
+3,15,NMS,18,18,True,True,True,True,0.0
+3,16,NMS,19,19,True,True,True,True,0.0
+3,17,NMS,22,22,True,True,True,True,0.0
+3,18,NMS,18,18,True,True,True,True,0.0
+3,19,NMS,16,16,True,True,True,True,0.0
+3,20,NMS,21,21,True,True,True,True,0.0
+3,21,NMS,22,22,True,True,True,True,0.0
+3,22,NMS,18,18,True,True,True,True,0.0
+3,23,NMS,21,21,True,True,True,True,0.0
+3,24,NMS,16,16,True,True,True,True,0.0
+3,25,NMS,21,21,True,True,True,True,0.0
+1,1,Robust Dyn-Dur,18,18,True,True,True,True,0.0
+1,2,Robust Dyn-Dur,18,18,True,True,True,True,0.0
+1,3,Robust Dyn-Dur,13,13,True,True,True,True,0.0
+1,4,Robust Dyn-Dur,18,18,True,True,True,True,0.0
+1,5,Robust Dyn-Dur,14,14,True,True,True,True,0.0
+1,6,Robust Dyn-Dur,18,18,True,True,True,True,0.0
+1,7,Robust Dyn-Dur,18,18,True,True,True,True,0.0
+1,8,Robust Dyn-Dur,18,18,True,True,True,True,0.0
+1,9,Robust Dyn-Dur,18,18,True,True,True,True,0.0
+1,10,Robust Dyn-Dur,17,17,True,True,True,True,0.0
+1,11,Robust Dyn-Dur,18,18,True,True,True,True,0.0
+1,12,Robust Dyn-Dur,18,18,True,True,True,True,0.0
+1,13,Robust Dyn-Dur,18,18,True,True,True,True,0.0
+1,14,Robust Dyn-Dur,18,18,True,True,True,True,0.0
+1,15,Robust Dyn-Dur,18,18,True,True,True,True,0.0
+1,16,Robust Dyn-Dur,17,17,True,True,True,True,0.0
+1,17,Robust Dyn-Dur,18,18,True,True,True,True,0.0
+1,18,Robust Dyn-Dur,18,18,True,True,True,True,0.0
+1,19,Robust Dyn-Dur,18,18,True,True,True,True,0.0
+1,20,Robust Dyn-Dur,17,17,True,True,True,True,0.0
+1,21,Robust Dyn-Dur,18,18,True,True,True,True,0.0
+1,22,Robust Dyn-Dur,18,18,True,True,True,True,0.0
+1,23,Robust Dyn-Dur,16,16,True,True,True,True,0.0
+1,24,Robust Dyn-Dur,18,18,True,True,True,True,0.0
+1,25,Robust Dyn-Dur,18,18,True,True,True,True,0.0
+2,1,Robust Dyn-Dur,18,18,True,True,True,True,0.0
+2,2,Robust Dyn-Dur,18,18,True,True,True,True,0.0
+2,3,Robust Dyn-Dur,18,18,True,True,True,True,0.0
+2,4,Robust Dyn-Dur,17,17,True,True,True,True,0.0
+2,5,Robust Dyn-Dur,18,18,True,True,True,True,0.0
+2,6,Robust Dyn-Dur,18,18,True,True,True,True,0.0
+2,7,Robust Dyn-Dur,17,17,True,True,True,True,0.0
+2,8,Robust Dyn-Dur,18,18,True,True,True,True,0.0
+2,9,Robust Dyn-Dur,18,18,True,True,True,True,0.0
+2,10,Robust Dyn-Dur,14,14,True,True,True,True,0.0
+2,11,Robust Dyn-Dur,18,18,True,True,True,True,0.0
+2,12,Robust Dyn-Dur,18,18,True,True,True,True,0.0
+2,13,Robust Dyn-Dur,18,18,True,True,True,True,0.0
+2,14,Robust Dyn-Dur,18,18,True,True,True,True,0.0
+2,15,Robust Dyn-Dur,18,18,True,True,True,True,0.0
+2,16,Robust Dyn-Dur,18,18,True,True,True,True,0.0
+2,17,Robust Dyn-Dur,17,17,True,True,True,True,0.0
+2,18,Robust Dyn-Dur,17,17,True,True,True,True,0.0
+2,19,Robust Dyn-Dur,18,18,True,True,True,True,0.0
+2,20,Robust Dyn-Dur,18,18,True,True,True,True,0.0
+2,21,Robust Dyn-Dur,18,18,True,True,True,True,0.0
+2,22,Robust Dyn-Dur,18,18,True,True,True,True,0.0
+2,23,Robust Dyn-Dur,18,18,True,True,True,True,0.0
+2,24,Robust Dyn-Dur,18,18,True,True,True,True,0.0
+2,25,Robust Dyn-Dur,18,18,True,True,True,True,0.0
+3,1,Robust Dyn-Dur,17,17,True,True,True,True,0.0
+3,2,Robust Dyn-Dur,18,18,True,True,True,True,0.0
+3,3,Robust Dyn-Dur,18,18,True,True,True,True,0.0
+3,4,Robust Dyn-Dur,18,18,True,True,True,True,0.0
+3,5,Robust Dyn-Dur,18,18,True,True,True,True,0.0
+3,6,Robust Dyn-Dur,18,18,True,True,True,True,0.0
+3,7,Robust Dyn-Dur,17,17,True,True,True,True,0.0
+3,8,Robust Dyn-Dur,14,14,True,True,True,True,0.0
+3,9,Robust Dyn-Dur,18,18,True,True,True,True,0.0
+3,10,Robust Dyn-Dur,17,17,True,True,True,True,0.0
+3,11,Robust Dyn-Dur,18,18,True,True,True,True,0.0
+3,12,Robust Dyn-Dur,15,15,True,True,True,True,0.0
+3,13,Robust Dyn-Dur,18,18,True,True,True,True,0.0
+3,14,Robust Dyn-Dur,18,18,True,True,True,True,0.0
+3,15,Robust Dyn-Dur,15,15,True,True,True,True,0.0
+3,16,Robust Dyn-Dur,18,18,True,True,True,True,0.0
+3,17,Robust Dyn-Dur,18,18,True,True,True,True,0.0
+3,18,Robust Dyn-Dur,18,18,True,True,True,True,0.0
+3,19,Robust Dyn-Dur,18,18,True,True,True,True,0.0
+3,20,Robust Dyn-Dur,18,18,True,True,True,True,0.0
+3,21,Robust Dyn-Dur,18,18,True,True,True,True,0.0
+3,22,Robust Dyn-Dur,18,18,True,True,True,True,0.0
+3,23,Robust Dyn-Dur,18,18,True,True,True,True,0.0
+3,24,Robust Dyn-Dur,18,18,True,True,True,True,0.0
+3,25,Robust Dyn-Dur,18,18,True,True,True,True,0.0
+1,1,Adaptive Trend-Deriv-Var,48,48,True,True,True,True,0.0
+1,2,Adaptive Trend-Deriv-Var,67,67,True,True,True,True,0.0
+1,3,Adaptive Trend-Deriv-Var,95,95,True,True,True,True,0.0
+1,4,Adaptive Trend-Deriv-Var,84,84,True,True,True,True,0.0
+1,5,Adaptive Trend-Deriv-Var,89,89,True,True,True,True,0.0
+1,6,Adaptive Trend-Deriv-Var,85,85,True,True,True,True,0.0
+1,7,Adaptive Trend-Deriv-Var,90,90,True,True,True,True,0.0
+1,8,Adaptive Trend-Deriv-Var,85,85,True,True,True,True,0.0
+1,9,Adaptive Trend-Deriv-Var,79,79,True,True,True,True,0.0
+1,10,Adaptive Trend-Deriv-Var,88,88,True,True,True,True,0.0
+1,11,Adaptive Trend-Deriv-Var,87,87,True,True,True,True,0.0
+1,12,Adaptive Trend-Deriv-Var,69,69,True,True,True,True,0.0
+1,13,Adaptive Trend-Deriv-Var,89,89,True,True,True,True,0.0
+1,14,Adaptive Trend-Deriv-Var,85,85,True,True,True,True,0.0
+1,15,Adaptive Trend-Deriv-Var,76,76,True,True,True,True,0.0
+1,16,Adaptive Trend-Deriv-Var,76,76,True,True,True,True,0.0
+1,17,Adaptive Trend-Deriv-Var,71,71,True,True,True,True,0.0
+1,18,Adaptive Trend-Deriv-Var,83,83,True,True,True,True,0.0
+1,19,Adaptive Trend-Deriv-Var,80,80,True,True,True,True,0.0
+1,20,Adaptive Trend-Deriv-Var,73,73,True,True,True,True,0.0
+1,21,Adaptive Trend-Deriv-Var,92,92,True,True,True,True,0.0
+1,22,Adaptive Trend-Deriv-Var,92,92,True,True,True,True,0.0
+1,23,Adaptive Trend-Deriv-Var,70,70,True,True,True,True,0.0
+1,24,Adaptive Trend-Deriv-Var,89,89,True,True,True,True,0.0
+1,25,Adaptive Trend-Deriv-Var,73,73,True,True,True,True,0.0
+2,1,Adaptive Trend-Deriv-Var,84,84,True,True,True,True,0.0
+2,2,Adaptive Trend-Deriv-Var,56,56,True,True,True,True,0.0
+2,3,Adaptive Trend-Deriv-Var,83,83,True,True,True,True,0.0
+2,4,Adaptive Trend-Deriv-Var,53,53,True,True,True,True,0.0
+2,5,Adaptive Trend-Deriv-Var,87,87,True,True,True,True,0.0
+2,6,Adaptive Trend-Deriv-Var,82,82,True,True,True,True,0.0
+2,7,Adaptive Trend-Deriv-Var,72,72,True,True,True,True,0.0
+2,8,Adaptive Trend-Deriv-Var,62,62,True,True,True,True,0.0
+2,9,Adaptive Trend-Deriv-Var,95,95,True,True,True,True,0.0
+2,10,Adaptive Trend-Deriv-Var,70,70,True,True,True,True,0.0
+2,11,Adaptive Trend-Deriv-Var,86,86,True,True,True,True,0.0
+2,12,Adaptive Trend-Deriv-Var,85,85,True,True,True,True,0.0
+2,13,Adaptive Trend-Deriv-Var,73,73,True,True,True,True,0.0
+2,14,Adaptive Trend-Deriv-Var,91,91,True,True,True,True,0.0
+2,15,Adaptive Trend-Deriv-Var,68,68,True,True,True,True,0.0
+2,16,Adaptive Trend-Deriv-Var,62,62,True,True,True,True,0.0
+2,17,Adaptive Trend-Deriv-Var,84,84,True,True,True,True,0.0
+2,18,Adaptive Trend-Deriv-Var,77,77,True,True,True,True,0.0
+2,19,Adaptive Trend-Deriv-Var,75,75,True,True,True,True,0.0
+2,20,Adaptive Trend-Deriv-Var,86,86,True,True,True,True,0.0
+2,21,Adaptive Trend-Deriv-Var,92,92,True,True,True,True,0.0
+2,22,Adaptive Trend-Deriv-Var,84,84,True,True,True,True,0.0
+2,23,Adaptive Trend-Deriv-Var,90,90,True,True,True,True,0.0
+2,24,Adaptive Trend-Deriv-Var,61,61,True,True,True,True,0.0
+2,25,Adaptive Trend-Deriv-Var,84,84,True,True,True,True,0.0
+3,1,Adaptive Trend-Deriv-Var,96,96,True,True,True,True,0.0
+3,2,Adaptive Trend-Deriv-Var,89,89,True,True,True,True,0.0
+3,3,Adaptive Trend-Deriv-Var,79,79,True,True,True,True,0.0
+3,4,Adaptive Trend-Deriv-Var,72,72,True,True,True,True,0.0
+3,5,Adaptive Trend-Deriv-Var,91,91,True,True,True,True,0.0
+3,6,Adaptive Trend-Deriv-Var,85,85,True,True,True,True,0.0
+3,7,Adaptive Trend-Deriv-Var,87,87,True,True,True,True,0.0
+3,8,Adaptive Trend-Deriv-Var,56,56,True,True,True,True,0.0
+3,9,Adaptive Trend-Deriv-Var,83,83,True,True,True,True,0.0
+3,10,Adaptive Trend-Deriv-Var,95,95,True,True,True,True,0.0
+3,11,Adaptive Trend-Deriv-Var,93,93,True,True,True,True,0.0
+3,12,Adaptive Trend-Deriv-Var,80,80,True,True,True,True,0.0
+3,13,Adaptive Trend-Deriv-Var,87,87,True,True,True,True,0.0
+3,14,Adaptive Trend-Deriv-Var,63,63,True,True,True,True,0.0
+3,15,Adaptive Trend-Deriv-Var,85,85,True,True,True,True,0.0
+3,16,Adaptive Trend-Deriv-Var,82,82,True,True,True,True,0.0
+3,17,Adaptive Trend-Deriv-Var,82,82,True,True,True,True,0.0
+3,18,Adaptive Trend-Deriv-Var,94,94,True,True,True,True,0.0
+3,19,Adaptive Trend-Deriv-Var,80,80,True,True,True,True,0.0
+3,20,Adaptive Trend-Deriv-Var,65,65,True,True,True,True,0.0
+3,21,Adaptive Trend-Deriv-Var,84,84,True,True,True,True,0.0
+3,22,Adaptive Trend-Deriv-Var,87,87,True,True,True,True,0.0
+3,23,Adaptive Trend-Deriv-Var,79,79,True,True,True,True,0.0
+3,24,Adaptive Trend-Deriv-Var,77,77,True,True,True,True,0.0
+3,25,Adaptive Trend-Deriv-Var,81,81,True,True,True,True,0.0
+1,1,Isolation Forest,19,19,True,True,True,True,0.0
+1,2,Isolation Forest,23,23,True,True,True,True,0.0
+1,3,Isolation Forest,36,36,True,True,True,True,0.0
+1,4,Isolation Forest,32,32,True,True,True,True,0.0
+1,5,Isolation Forest,34,34,True,True,True,True,0.0
+1,6,Isolation Forest,34,34,True,True,True,True,0.0
+1,7,Isolation Forest,33,33,True,True,True,True,0.0
+1,8,Isolation Forest,36,36,True,True,True,True,0.0
+1,9,Isolation Forest,31,31,True,True,True,True,0.0
+1,10,Isolation Forest,36,36,True,True,True,True,0.0
+1,11,Isolation Forest,30,30,True,True,True,True,0.0
+1,12,Isolation Forest,31,31,True,True,True,True,0.0
+1,13,Isolation Forest,32,32,True,True,True,True,0.0
+1,14,Isolation Forest,33,33,True,True,True,True,0.0
+1,15,Isolation Forest,29,29,True,True,True,True,0.0
+1,16,Isolation Forest,32,32,True,True,True,True,0.0
+1,17,Isolation Forest,32,32,True,True,True,True,0.0
+1,18,Isolation Forest,32,32,True,True,True,True,0.0
+1,19,Isolation Forest,34,34,True,True,True,True,0.0
+1,20,Isolation Forest,29,29,True,True,True,True,0.0
+1,21,Isolation Forest,32,32,True,True,True,True,0.0
+1,22,Isolation Forest,32,32,True,True,True,True,0.0
+1,23,Isolation Forest,31,31,True,True,True,True,0.0
+1,24,Isolation Forest,33,33,True,True,True,True,0.0
+1,25,Isolation Forest,33,33,True,True,True,True,0.0
+2,1,Isolation Forest,33,33,True,True,True,True,0.0
+2,2,Isolation Forest,33,33,True,True,True,True,0.0
+2,3,Isolation Forest,33,33,True,True,True,True,0.0
+2,4,Isolation Forest,29,29,True,True,True,True,0.0
+2,5,Isolation Forest,28,28,True,True,True,True,0.0
+2,6,Isolation Forest,33,33,True,True,True,True,0.0
+2,7,Isolation Forest,30,30,True,True,True,True,0.0
+2,8,Isolation Forest,34,34,True,True,True,True,0.0
+2,9,Isolation Forest,36,36,True,True,True,True,0.0
+2,10,Isolation Forest,28,28,True,True,True,True,0.0
+2,11,Isolation Forest,32,32,True,True,True,True,0.0
+2,12,Isolation Forest,31,31,True,True,True,True,0.0
+2,13,Isolation Forest,35,35,True,True,True,True,0.0
+2,14,Isolation Forest,36,36,True,True,True,True,0.0
+2,15,Isolation Forest,26,26,True,True,True,True,0.0
+2,16,Isolation Forest,28,28,True,True,True,True,0.0
+2,17,Isolation Forest,34,34,True,True,True,True,0.0
+2,18,Isolation Forest,31,31,True,True,True,True,0.0
+2,19,Isolation Forest,31,31,True,True,True,True,0.0
+2,20,Isolation Forest,32,32,True,True,True,True,0.0
+2,21,Isolation Forest,36,36,True,True,True,True,0.0
+2,22,Isolation Forest,29,29,True,True,True,True,0.0
+2,23,Isolation Forest,34,34,True,True,True,True,0.0
+2,24,Isolation Forest,35,35,True,True,True,True,0.0
+2,25,Isolation Forest,34,34,True,True,True,True,0.0
+3,1,Isolation Forest,31,31,True,True,True,True,0.0
+3,2,Isolation Forest,35,35,True,True,True,True,0.0
+3,3,Isolation Forest,32,32,True,True,True,True,0.0
+3,4,Isolation Forest,33,33,True,True,True,True,0.0
+3,5,Isolation Forest,33,33,True,True,True,True,0.0
+3,6,Isolation Forest,34,34,True,True,True,True,0.0
+3,7,Isolation Forest,34,34,True,True,True,True,0.0
+3,8,Isolation Forest,33,33,True,True,True,True,0.0
+3,9,Isolation Forest,31,31,True,True,True,True,0.0
+3,10,Isolation Forest,35,35,True,True,True,True,0.0
+3,11,Isolation Forest,31,31,True,True,True,True,0.0
+3,12,Isolation Forest,35,35,True,True,True,True,0.0
+3,13,Isolation Forest,36,36,True,True,True,True,0.0
+3,14,Isolation Forest,35,35,True,True,True,True,0.0
+3,15,Isolation Forest,30,30,True,True,True,True,0.0
+3,16,Isolation Forest,33,33,True,True,True,True,0.0
+3,17,Isolation Forest,35,35,True,True,True,True,0.0
+3,18,Isolation Forest,36,36,True,True,True,True,0.0
+3,19,Isolation Forest,30,30,True,True,True,True,0.0
+3,20,Isolation Forest,35,35,True,True,True,True,0.0
+3,21,Isolation Forest,30,30,True,True,True,True,0.0
+3,22,Isolation Forest,33,33,True,True,True,True,0.0
+3,23,Isolation Forest,31,31,True,True,True,True,0.0
+3,24,Isolation Forest,35,35,True,True,True,True,0.0
+3,25,Isolation Forest,36,36,True,True,True,True,0.0
+1,1,Local-Vol Corridor Consensus,77,77,True,True,True,True,0.0
+1,2,Local-Vol Corridor Consensus,49,49,True,True,True,True,0.0
+1,3,Local-Vol Corridor Consensus,47,47,True,True,True,True,0.0
+1,4,Local-Vol Corridor Consensus,52,52,True,True,True,True,0.0
+1,5,Local-Vol Corridor Consensus,65,65,True,True,True,True,0.0
+1,6,Local-Vol Corridor Consensus,27,27,True,True,True,True,0.0
+1,7,Local-Vol Corridor Consensus,49,49,True,True,True,True,0.0
+1,8,Local-Vol Corridor Consensus,38,38,True,True,True,True,0.0
+1,9,Local-Vol Corridor Consensus,50,50,True,True,True,True,0.0
+1,10,Local-Vol Corridor Consensus,63,63,True,True,True,True,0.0
+1,11,Local-Vol Corridor Consensus,51,51,True,True,True,True,0.0
+1,12,Local-Vol Corridor Consensus,39,39,True,True,True,True,0.0
+1,13,Local-Vol Corridor Consensus,44,44,True,True,True,True,0.0
+1,14,Local-Vol Corridor Consensus,52,52,True,True,True,True,0.0
+1,15,Local-Vol Corridor Consensus,39,39,True,True,True,True,0.0
+1,16,Local-Vol Corridor Consensus,49,49,True,True,True,True,0.0
+1,17,Local-Vol Corridor Consensus,41,41,True,True,True,True,0.0
+1,18,Local-Vol Corridor Consensus,36,36,True,True,True,True,0.0
+1,19,Local-Vol Corridor Consensus,45,45,True,True,True,True,0.0
+1,20,Local-Vol Corridor Consensus,97,97,True,True,True,True,0.0
+1,21,Local-Vol Corridor Consensus,63,63,True,True,True,True,0.0
+1,22,Local-Vol Corridor Consensus,33,33,True,True,True,True,0.0
+1,23,Local-Vol Corridor Consensus,40,40,True,True,True,True,0.0
+1,24,Local-Vol Corridor Consensus,44,44,True,True,True,True,0.0
+1,25,Local-Vol Corridor Consensus,36,36,True,True,True,True,0.0
+2,1,Local-Vol Corridor Consensus,50,50,True,True,True,True,0.0
+2,2,Local-Vol Corridor Consensus,63,63,True,True,True,True,0.0
+2,3,Local-Vol Corridor Consensus,62,62,True,True,True,True,0.0
+2,4,Local-Vol Corridor Consensus,80,80,True,True,True,True,0.0
+2,5,Local-Vol Corridor Consensus,65,65,True,True,True,True,0.0
+2,6,Local-Vol Corridor Consensus,59,59,True,True,True,True,0.0
+2,7,Local-Vol Corridor Consensus,58,58,True,True,True,True,0.0
+2,8,Local-Vol Corridor Consensus,57,57,True,True,True,True,0.0
+2,9,Local-Vol Corridor Consensus,51,51,True,True,True,True,0.0
+2,10,Local-Vol Corridor Consensus,42,42,True,True,True,True,0.0
+2,11,Local-Vol Corridor Consensus,54,54,True,True,True,True,0.0
+2,12,Local-Vol Corridor Consensus,46,46,True,True,True,True,0.0
+2,13,Local-Vol Corridor Consensus,56,56,True,True,True,True,0.0
+2,14,Local-Vol Corridor Consensus,58,58,True,True,True,True,0.0
+2,15,Local-Vol Corridor Consensus,47,47,True,True,True,True,0.0
+2,16,Local-Vol Corridor Consensus,60,60,True,True,True,True,0.0
+2,17,Local-Vol Corridor Consensus,65,65,True,True,True,True,0.0
+2,18,Local-Vol Corridor Consensus,44,44,True,True,True,True,0.0
+2,19,Local-Vol Corridor Consensus,60,60,True,True,True,True,0.0
+2,20,Local-Vol Corridor Consensus,51,51,True,True,True,True,0.0
+2,21,Local-Vol Corridor Consensus,50,50,True,True,True,True,0.0
+2,22,Local-Vol Corridor Consensus,61,61,True,True,True,True,0.0
+2,23,Local-Vol Corridor Consensus,49,49,True,True,True,True,0.0
+2,24,Local-Vol Corridor Consensus,56,56,True,True,True,True,0.0
+2,25,Local-Vol Corridor Consensus,63,63,True,True,True,True,0.0
+3,1,Local-Vol Corridor Consensus,56,56,True,True,True,True,0.0
+3,2,Local-Vol Corridor Consensus,56,56,True,True,True,True,0.0
+3,3,Local-Vol Corridor Consensus,44,44,True,True,True,True,0.0
+3,4,Local-Vol Corridor Consensus,40,40,True,True,True,True,0.0
+3,5,Local-Vol Corridor Consensus,67,67,True,True,True,True,0.0
+3,6,Local-Vol Corridor Consensus,46,46,True,True,True,True,0.0
+3,7,Local-Vol Corridor Consensus,47,47,True,True,True,True,0.0
+3,8,Local-Vol Corridor Consensus,50,50,True,True,True,True,0.0
+3,9,Local-Vol Corridor Consensus,39,39,True,True,True,True,0.0
+3,10,Local-Vol Corridor Consensus,35,35,True,True,True,True,0.0
+3,11,Local-Vol Corridor Consensus,68,68,True,True,True,True,0.0
+3,12,Local-Vol Corridor Consensus,49,49,True,True,True,True,0.0
+3,13,Local-Vol Corridor Consensus,41,41,True,True,True,True,0.0
+3,14,Local-Vol Corridor Consensus,58,58,True,True,True,True,0.0
+3,15,Local-Vol Corridor Consensus,55,55,True,True,True,True,0.0
+3,16,Local-Vol Corridor Consensus,50,50,True,True,True,True,0.0
+3,17,Local-Vol Corridor Consensus,48,48,True,True,True,True,0.0
+3,18,Local-Vol Corridor Consensus,38,38,True,True,True,True,0.0
+3,19,Local-Vol Corridor Consensus,37,37,True,True,True,True,0.0
+3,20,Local-Vol Corridor Consensus,68,68,True,True,True,True,0.0
+3,21,Local-Vol Corridor Consensus,50,50,True,True,True,True,0.0
+3,22,Local-Vol Corridor Consensus,42,42,True,True,True,True,0.0
+3,23,Local-Vol Corridor Consensus,52,52,True,True,True,True,0.0
+3,24,Local-Vol Corridor Consensus,46,46,True,True,True,True,0.0
+3,25,Local-Vol Corridor Consensus,51,51,True,True,True,True,0.0

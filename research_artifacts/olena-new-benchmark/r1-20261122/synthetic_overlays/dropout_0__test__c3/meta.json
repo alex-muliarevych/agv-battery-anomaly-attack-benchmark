@@ -1,0 +1,111 @@
+{
+ "scenario_id": "dropout_0__test__c3",
+ "key": "dropout_0",
+ "family": "dropout",
+ "group": "G1",
+ "channel": "target",
+ "set": "test",
+ "client": 3,
+ "windows": [
+  5,
+  10,
+  15,
+  20,
+  23
+ ],
+ "params": {
+  "runs": 3,
+  "len": [
+   3,
+   10
+  ],
+  "min_gap": 30
+ },
+ "family_id": 3,
+ "severity_id": 0,
+ "unit": "samples(s)",
+ "source": "src/agv_fl_security/rcr24/attacks.py:attack (dropout = value 0 / zero-fill)",
+ "rng": "default_rng([29, 3, 0, <window>, 3])",
+ "n_effective_target": 100,
+ "n_nominal_target": 100,
+ "n_effective_voltage": 0,
+ "events": [
+  {
+   "start": 2632,
+   "end": 2639,
+   "window": 5
+  },
+  {
+   "start": 2896,
+   "end": 2902,
+   "window": 5
+  },
+  {
+   "start": 2947,
+   "end": 2954,
+   "window": 5
+  },
+  {
+   "start": 5500,
+   "end": 5504,
+   "window": 10
+  },
+  {
+   "start": 5564,
+   "end": 5572,
+   "window": 10
+  },
+  {
+   "start": 5688,
+   "end": 5694,
+   "window": 10
+  },
+  {
+   "start": 8665,
+   "end": 8671,
+   "window": 15
+  },
+  {
+   "start": 8748,
+   "end": 8757,
+   "window": 15
+  },
+  {
+   "start": 8843,
+   "end": 8853,
+   "window": 15
+  },
+  {
+   "start": 11632,
+   "end": 11640,
+   "window": 20
+  },
+  {
+   "start": 11730,
+   "end": 11733,
+   "window": 20
+  },
+  {
+   "start": 11794,
+   "end": 11803,
+   "window": 20
+  },
+  {
+   "start": 13241,
+   "end": 13246,
+   "window": 23
+  },
+  {
+   "start": 13409,
+   "end": 13414,
+   "window": 23
+  },
+  {
+   "start": 13697,
+   "end": 13704,
+   "window": 23
+  }
+ ],
+ "sha256": "9d71bfcd47f889bbe8951e04ef42e6b610e3025483aedf1026bd137a5a93b3bf",
+ "rounding": "np.rint to integer, clip to [0,100]; NaN -> notebook ffill/bfill/fillna(0)"
+}

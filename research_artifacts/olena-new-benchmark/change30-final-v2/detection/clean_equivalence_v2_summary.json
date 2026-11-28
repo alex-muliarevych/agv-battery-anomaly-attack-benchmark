@@ -1,0 +1,10 @@
+{
+ "cells": 600,
+ "flags_equal": 600,
+ "level_bit_equal": 600,
+ "score_bit_equal": 600,
+ "thr_bit_equal": 600,
+ "pre_err_bit_equal_to_native_pre_abs_err_net1_raw": true,
+ "max_abs_level_diff": 0.0,
+ "threads": 2
+}

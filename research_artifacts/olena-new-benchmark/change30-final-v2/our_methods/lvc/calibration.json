@@ -1,0 +1,74 @@
+[
+ {
+  "a": 0.004364905868284612,
+  "b": -132.66097222452441,
+  "thr": 1.0,
+  "q999": 0.49833339658891873,
+  "n_rows": 28603,
+  "n_excluded": 1397,
+  "source": "LOSO: clients [2, 3] full evaluation range, client-2 V<38000 excluded",
+  "resid_sd": 0.29002338901300145,
+  "variant": "LVC",
+  "client": 1
+ },
+ {
+  "a": 0.004366463878779349,
+  "b": -132.72883504906736,
+  "thr": 1.0,
+  "q999": 0.5033810942814796,
+  "n_rows": 30000,
+  "n_excluded": 0,
+  "source": "LOSO: clients [1, 3] full evaluation range, client-2 V<38000 excluded",
+  "resid_sd": 0.28764058038243046,
+  "variant": "LVC",
+  "client": 2
+ },
+ {
+  "a": 0.004369450329688495,
+  "b": -132.86821624033726,
+  "thr": 1.0,
+  "q999": 0.5051517093409927,
+  "n_rows": 28603,
+  "n_excluded": 1397,
+  "source": "LOSO: clients [1, 2] full evaluation range, client-2 V<38000 excluded",
+  "resid_sd": 0.2903898003892987,
+  "variant": "LVC",
+  "client": 3
+ },
+ {
+  "a": 0.003957522864580587,
+  "b": -112.80374351765836,
+  "thr": 1.0,
+  "q999": 0.45397052840543495,
+  "n_rows": 1200,
+  "n_excluded": 0,
+  "source": "own windows 0-1 (rows 0-1199)",
+  "resid_sd": 0.2971384166929281,
+  "variant": "LVC-C",
+  "client": 1
+ },
+ {
+  "a": 0.004133410582320167,
+  "b": -121.78770500864168,
+  "thr": 1.0,
+  "q999": 0.4908591815707979,
+  "n_rows": 1200,
+  "n_excluded": 0,
+  "source": "own windows 0-1 (rows 0-1199)",
+  "resid_sd": 0.26936266423881744,
+  "variant": "LVC-C",
+  "client": 2
+ },
+ {
+  "a": 0.004381634148021289,
+  "b": -133.4659904721146,
+  "thr": 1.0,
+  "q999": 0.426556561171509,
+  "n_rows": 1200,
+  "n_excluded": 0,
+  "source": "own windows 0-1 (rows 0-1199)",
+  "resid_sd": 0.29136939251399907,
+  "variant": "LVC-C",
+  "client": 3
+ }
+]

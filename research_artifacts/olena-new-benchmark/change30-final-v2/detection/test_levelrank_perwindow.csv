@@ -1,0 +1,1281 @@
+scenario_id,key,family,group,channel,set,client,window,method,auroc_level,auprc_level,n_eff
+spike_a3__test__c1,spike_a3,spike,G1,target,test,1,5,Median / MAD,1.0,1.0,6
+spike_a3__test__c1,spike_a3,spike,G1,target,test,1,5,AR,1.0,1.0,6
+spike_a3__test__c1,spike_a3,spike,G1,target,test,1,5,Quantile Thresholding,1.0,1.0,6
+spike_a3__test__c1,spike_a3,spike,G1,target,test,1,5,NMS,1.0,1.0,6
+spike_a3__test__c1,spike_a3,spike,G1,target,test,1,5,Robust Dyn-Dur,1.0,1.0,6
+spike_a3__test__c1,spike_a3,spike,G1,target,test,1,5,Adaptive Trend-Deriv-Var,1.0,1.0,6
+spike_a3__test__c1,spike_a3,spike,G1,target,test,1,5,Isolation Forest,1.0,1.0,6
+spike_a3__test__c1,spike_a3,spike,G1,target,test,1,5,Local-Vol Corridor Consensus,1.0,1.0,6
+spike_a3__test__c1,spike_a3,spike,G1,target,test,1,10,Median / MAD,0.9932659932659933,0.6363636363636364,6
+spike_a3__test__c1,spike_a3,spike,G1,target,test,1,10,AR,0.9999999999999999,1.0,6
+spike_a3__test__c1,spike_a3,spike,G1,target,test,1,10,Quantile Thresholding,1.0,1.0,6
+spike_a3__test__c1,spike_a3,spike,G1,target,test,1,10,NMS,1.0,1.0,6
+spike_a3__test__c1,spike_a3,spike,G1,target,test,1,10,Robust Dyn-Dur,1.0,1.0,6
+spike_a3__test__c1,spike_a3,spike,G1,target,test,1,10,Adaptive Trend-Deriv-Var,1.0,0.9999999999999999,6
+spike_a3__test__c1,spike_a3,spike,G1,target,test,1,10,Isolation Forest,1.0,1.0,6
+spike_a3__test__c1,spike_a3,spike,G1,target,test,1,10,Local-Vol Corridor Consensus,0.9999999999999999,1.0,6
+spike_a3__test__c1,spike_a3,spike,G1,target,test,1,15,Median / MAD,1.0,1.0,6
+spike_a3__test__c1,spike_a3,spike,G1,target,test,1,15,AR,1.0,1.0,6
+spike_a3__test__c1,spike_a3,spike,G1,target,test,1,15,Quantile Thresholding,1.0,1.0,6
+spike_a3__test__c1,spike_a3,spike,G1,target,test,1,15,NMS,1.0,1.0,6
+spike_a3__test__c1,spike_a3,spike,G1,target,test,1,15,Robust Dyn-Dur,0.999438832772166,0.9583333333333334,6
+spike_a3__test__c1,spike_a3,spike,G1,target,test,1,15,Adaptive Trend-Deriv-Var,1.0,1.0,6
+spike_a3__test__c1,spike_a3,spike,G1,target,test,1,15,Isolation Forest,1.0,1.0,6
+spike_a3__test__c1,spike_a3,spike,G1,target,test,1,15,Local-Vol Corridor Consensus,1.0,1.0,6
+spike_a3__test__c1,spike_a3,spike,G1,target,test,1,20,Median / MAD,1.0,1.0,6
+spike_a3__test__c1,spike_a3,spike,G1,target,test,1,20,AR,1.0,1.0,6
+spike_a3__test__c1,spike_a3,spike,G1,target,test,1,20,Quantile Thresholding,1.0,1.0,6
+spike_a3__test__c1,spike_a3,spike,G1,target,test,1,20,NMS,1.0,1.0,6
+spike_a3__test__c1,spike_a3,spike,G1,target,test,1,20,Robust Dyn-Dur,0.9971941638608306,0.7678571428571429,6
+spike_a3__test__c1,spike_a3,spike,G1,target,test,1,20,Adaptive Trend-Deriv-Var,1.0,1.0,6
+spike_a3__test__c1,spike_a3,spike,G1,target,test,1,20,Isolation Forest,1.0,1.0,6
+spike_a3__test__c1,spike_a3,spike,G1,target,test,1,20,Local-Vol Corridor Consensus,1.0,1.0,6
+spike_a3__test__c1,spike_a3,spike,G1,target,test,1,23,Median / MAD,1.0,1.0,6
+spike_a3__test__c1,spike_a3,spike,G1,target,test,1,23,AR,1.0,1.0,6
+spike_a3__test__c1,spike_a3,spike,G1,target,test,1,23,Quantile Thresholding,1.0,1.0,6
+spike_a3__test__c1,spike_a3,spike,G1,target,test,1,23,NMS,1.0,1.0,6
+spike_a3__test__c1,spike_a3,spike,G1,target,test,1,23,Robust Dyn-Dur,0.9997194163860831,0.976190476190476,6
+spike_a3__test__c1,spike_a3,spike,G1,target,test,1,23,Adaptive Trend-Deriv-Var,1.0,1.0,6
+spike_a3__test__c1,spike_a3,spike,G1,target,test,1,23,Isolation Forest,1.0000000000000002,1.0,6
+spike_a3__test__c1,spike_a3,spike,G1,target,test,1,23,Local-Vol Corridor Consensus,1.0,1.0,6
+spike_a3__test__c3,spike_a3,spike,G1,target,test,3,5,Median / MAD,1.0,1.0,6
+spike_a3__test__c3,spike_a3,spike,G1,target,test,3,5,AR,1.0,0.9999999999999999,6
+spike_a3__test__c3,spike_a3,spike,G1,target,test,3,5,Quantile Thresholding,1.0,1.0,6
+spike_a3__test__c3,spike_a3,spike,G1,target,test,3,5,NMS,1.0,0.9999999999999999,6
+spike_a3__test__c3,spike_a3,spike,G1,target,test,3,5,Robust Dyn-Dur,1.0,0.9999999999999999,6
+spike_a3__test__c3,spike_a3,spike,G1,target,test,3,5,Adaptive Trend-Deriv-Var,1.0,1.0,6
+spike_a3__test__c3,spike_a3,spike,G1,target,test,3,5,Isolation Forest,1.0,1.0,6
+spike_a3__test__c3,spike_a3,spike,G1,target,test,3,5,Local-Vol Corridor Consensus,1.0,1.0,6
+spike_a3__test__c3,spike_a3,spike,G1,target,test,3,10,Median / MAD,1.0,1.0,6
+spike_a3__test__c3,spike_a3,spike,G1,target,test,3,10,AR,0.9999999999999999,1.0,6
+spike_a3__test__c3,spike_a3,spike,G1,target,test,3,10,Quantile Thresholding,1.0,1.0,6
+spike_a3__test__c3,spike_a3,spike,G1,target,test,3,10,NMS,1.0,1.0,6
+spike_a3__test__c3,spike_a3,spike,G1,target,test,3,10,Robust Dyn-Dur,0.9988776655443322,0.9027777777777777,6
+spike_a3__test__c3,spike_a3,spike,G1,target,test,3,10,Adaptive Trend-Deriv-Var,0.9994388327721662,0.9583333333333333,6
+spike_a3__test__c3,spike_a3,spike,G1,target,test,3,10,Isolation Forest,0.9999999999999999,1.0,6
+spike_a3__test__c3,spike_a3,spike,G1,target,test,3,10,Local-Vol Corridor Consensus,1.0,1.0,6
+spike_a3__test__c3,spike_a3,spike,G1,target,test,3,15,Median / MAD,0.9998597081930416,0.9761904761904762,6
+spike_a3__test__c3,spike_a3,spike,G1,target,test,3,15,AR,1.0,1.0,6
+spike_a3__test__c3,spike_a3,spike,G1,target,test,3,15,Quantile Thresholding,0.9998597081930415,0.9761904761904762,6
+spike_a3__test__c3,spike_a3,spike,G1,target,test,3,15,NMS,1.0,1.0,6
+spike_a3__test__c3,spike_a3,spike,G1,target,test,3,15,Robust Dyn-Dur,0.9988776655443322,0.8734126984126983,6
+spike_a3__test__c3,spike_a3,spike,G1,target,test,3,15,Adaptive Trend-Deriv-Var,1.0,1.0,6
+spike_a3__test__c3,spike_a3,spike,G1,target,test,3,15,Isolation Forest,1.0,1.0,6
+spike_a3__test__c3,spike_a3,spike,G1,target,test,3,15,Local-Vol Corridor Consensus,1.0,1.0,6
+spike_a3__test__c3,spike_a3,spike,G1,target,test,3,20,Median / MAD,0.9842873176206509,0.45098039215686275,6
+spike_a3__test__c3,spike_a3,spike,G1,target,test,3,20,AR,1.0,1.0,6
+spike_a3__test__c3,spike_a3,spike,G1,target,test,3,20,Quantile Thresholding,0.9960718294051627,0.8627450980392156,6
+spike_a3__test__c3,spike_a3,spike,G1,target,test,3,20,NMS,1.0,1.0,6
+spike_a3__test__c3,spike_a3,spike,G1,target,test,3,20,Robust Dyn-Dur,0.9915824915824917,0.4979260935143288,6
+spike_a3__test__c3,spike_a3,spike,G1,target,test,3,20,Adaptive Trend-Deriv-Var,1.0,0.9999999999999999,6
+spike_a3__test__c3,spike_a3,spike,G1,target,test,3,20,Isolation Forest,1.0,0.9999999999999999,6
+spike_a3__test__c3,spike_a3,spike,G1,target,test,3,20,Local-Vol Corridor Consensus,1.0,1.0,6
+spike_a3__test__c3,spike_a3,spike,G1,target,test,3,23,Median / MAD,0.9889169472502806,0.8450980392156862,6
+spike_a3__test__c3,spike_a3,spike,G1,target,test,3,23,AR,1.0,1.0,6
+spike_a3__test__c3,spike_a3,spike,G1,target,test,3,23,Quantile Thresholding,1.0,1.0,6
+spike_a3__test__c3,spike_a3,spike,G1,target,test,3,23,NMS,1.0,1.0,6
+spike_a3__test__c3,spike_a3,spike,G1,target,test,3,23,Robust Dyn-Dur,0.9969135802469136,0.6357142857142857,6
+spike_a3__test__c3,spike_a3,spike,G1,target,test,3,23,Adaptive Trend-Deriv-Var,1.0,1.0,6
+spike_a3__test__c3,spike_a3,spike,G1,target,test,3,23,Isolation Forest,1.0,1.0,6
+spike_a3__test__c3,spike_a3,spike,G1,target,test,3,23,Local-Vol Corridor Consensus,1.0,1.0,6
+spike_a8__test__c1,spike_a8,spike,G1,target,test,1,5,Median / MAD,1.0,1.0,6
+spike_a8__test__c1,spike_a8,spike,G1,target,test,1,5,AR,1.0,1.0,6
+spike_a8__test__c1,spike_a8,spike,G1,target,test,1,5,Quantile Thresholding,1.0,1.0,6
+spike_a8__test__c1,spike_a8,spike,G1,target,test,1,5,NMS,1.0,1.0,6
+spike_a8__test__c1,spike_a8,spike,G1,target,test,1,5,Robust Dyn-Dur,1.0,1.0,6
+spike_a8__test__c1,spike_a8,spike,G1,target,test,1,5,Adaptive Trend-Deriv-Var,1.0,1.0,6
+spike_a8__test__c1,spike_a8,spike,G1,target,test,1,5,Isolation Forest,1.0,1.0,6
+spike_a8__test__c1,spike_a8,spike,G1,target,test,1,5,Local-Vol Corridor Consensus,1.0,1.0,6
+spike_a8__test__c1,spike_a8,spike,G1,target,test,1,10,Median / MAD,1.0,1.0,6
+spike_a8__test__c1,spike_a8,spike,G1,target,test,1,10,AR,1.0,1.0,6
+spike_a8__test__c1,spike_a8,spike,G1,target,test,1,10,Quantile Thresholding,1.0,1.0,6
+spike_a8__test__c1,spike_a8,spike,G1,target,test,1,10,NMS,1.0,1.0,6
+spike_a8__test__c1,spike_a8,spike,G1,target,test,1,10,Robust Dyn-Dur,1.0,1.0,6
+spike_a8__test__c1,spike_a8,spike,G1,target,test,1,10,Adaptive Trend-Deriv-Var,1.0,1.0,6
+spike_a8__test__c1,spike_a8,spike,G1,target,test,1,10,Isolation Forest,1.0,1.0,6
+spike_a8__test__c1,spike_a8,spike,G1,target,test,1,10,Local-Vol Corridor Consensus,1.0,1.0,6
+spike_a8__test__c1,spike_a8,spike,G1,target,test,1,15,Median / MAD,1.0,1.0,6
+spike_a8__test__c1,spike_a8,spike,G1,target,test,1,15,AR,1.0,1.0,6
+spike_a8__test__c1,spike_a8,spike,G1,target,test,1,15,Quantile Thresholding,1.0,1.0,6
+spike_a8__test__c1,spike_a8,spike,G1,target,test,1,15,NMS,1.0,1.0,6
+spike_a8__test__c1,spike_a8,spike,G1,target,test,1,15,Robust Dyn-Dur,1.0,1.0,6
+spike_a8__test__c1,spike_a8,spike,G1,target,test,1,15,Adaptive Trend-Deriv-Var,1.0,1.0,6
+spike_a8__test__c1,spike_a8,spike,G1,target,test,1,15,Isolation Forest,1.0,1.0,6
+spike_a8__test__c1,spike_a8,spike,G1,target,test,1,15,Local-Vol Corridor Consensus,1.0,1.0,6
+spike_a8__test__c1,spike_a8,spike,G1,target,test,1,20,Median / MAD,1.0,1.0,6
+spike_a8__test__c1,spike_a8,spike,G1,target,test,1,20,AR,1.0,1.0,6
+spike_a8__test__c1,spike_a8,spike,G1,target,test,1,20,Quantile Thresholding,1.0,1.0,6
+spike_a8__test__c1,spike_a8,spike,G1,target,test,1,20,NMS,1.0,1.0,6
+spike_a8__test__c1,spike_a8,spike,G1,target,test,1,20,Robust Dyn-Dur,0.9983164983164984,0.7817460317460319,6
+spike_a8__test__c1,spike_a8,spike,G1,target,test,1,20,Adaptive Trend-Deriv-Var,1.0,1.0,6
+spike_a8__test__c1,spike_a8,spike,G1,target,test,1,20,Isolation Forest,1.0,1.0,6
+spike_a8__test__c1,spike_a8,spike,G1,target,test,1,20,Local-Vol Corridor Consensus,1.0,1.0,6
+spike_a8__test__c1,spike_a8,spike,G1,target,test,1,23,Median / MAD,1.0,1.0,6
+spike_a8__test__c1,spike_a8,spike,G1,target,test,1,23,AR,1.0,1.0,6
+spike_a8__test__c1,spike_a8,spike,G1,target,test,1,23,Quantile Thresholding,1.0,1.0,6
+spike_a8__test__c1,spike_a8,spike,G1,target,test,1,23,NMS,0.9999999999999999,1.0,6
+spike_a8__test__c1,spike_a8,spike,G1,target,test,1,23,Robust Dyn-Dur,1.0,1.0,6
+spike_a8__test__c1,spike_a8,spike,G1,target,test,1,23,Adaptive Trend-Deriv-Var,1.0,1.0,6
+spike_a8__test__c1,spike_a8,spike,G1,target,test,1,23,Isolation Forest,0.9999999999999999,1.0,6
+spike_a8__test__c1,spike_a8,spike,G1,target,test,1,23,Local-Vol Corridor Consensus,1.0,1.0,6
+spike_a8__test__c3,spike_a8,spike,G1,target,test,3,5,Median / MAD,1.0,1.0,6
+spike_a8__test__c3,spike_a8,spike,G1,target,test,3,5,AR,1.0,1.0,6
+spike_a8__test__c3,spike_a8,spike,G1,target,test,3,5,Quantile Thresholding,1.0,1.0,6
+spike_a8__test__c3,spike_a8,spike,G1,target,test,3,5,NMS,1.0,1.0,6
+spike_a8__test__c3,spike_a8,spike,G1,target,test,3,5,Robust Dyn-Dur,1.0,1.0,6
+spike_a8__test__c3,spike_a8,spike,G1,target,test,3,5,Adaptive Trend-Deriv-Var,1.0,1.0,6
+spike_a8__test__c3,spike_a8,spike,G1,target,test,3,5,Isolation Forest,1.0,1.0,6
+spike_a8__test__c3,spike_a8,spike,G1,target,test,3,5,Local-Vol Corridor Consensus,1.0,1.0,6
+spike_a8__test__c3,spike_a8,spike,G1,target,test,3,10,Median / MAD,1.0,1.0,6
+spike_a8__test__c3,spike_a8,spike,G1,target,test,3,10,AR,1.0,1.0,6
+spike_a8__test__c3,spike_a8,spike,G1,target,test,3,10,Quantile Thresholding,1.0,1.0,6
+spike_a8__test__c3,spike_a8,spike,G1,target,test,3,10,NMS,1.0,1.0,6
+spike_a8__test__c3,spike_a8,spike,G1,target,test,3,10,Robust Dyn-Dur,1.0,0.9999999999999999,6
+spike_a8__test__c3,spike_a8,spike,G1,target,test,3,10,Adaptive Trend-Deriv-Var,1.0,1.0,6
+spike_a8__test__c3,spike_a8,spike,G1,target,test,3,10,Isolation Forest,1.0,1.0,6
+spike_a8__test__c3,spike_a8,spike,G1,target,test,3,10,Local-Vol Corridor Consensus,1.0,1.0,6
+spike_a8__test__c3,spike_a8,spike,G1,target,test,3,15,Median / MAD,1.0,1.0,6
+spike_a8__test__c3,spike_a8,spike,G1,target,test,3,15,AR,0.9999999999999999,1.0,6
+spike_a8__test__c3,spike_a8,spike,G1,target,test,3,15,Quantile Thresholding,1.0,1.0,6
+spike_a8__test__c3,spike_a8,spike,G1,target,test,3,15,NMS,1.0,1.0,6
+spike_a8__test__c3,spike_a8,spike,G1,target,test,3,15,Robust Dyn-Dur,0.9966329966329966,0.594047619047619,6
+spike_a8__test__c3,spike_a8,spike,G1,target,test,3,15,Adaptive Trend-Deriv-Var,1.0,0.9999999999999999,6
+spike_a8__test__c3,spike_a8,spike,G1,target,test,3,15,Isolation Forest,1.0,1.0,6
+spike_a8__test__c3,spike_a8,spike,G1,target,test,3,15,Local-Vol Corridor Consensus,0.9999999999999999,1.0,6
+spike_a8__test__c3,spike_a8,spike,G1,target,test,3,20,Median / MAD,1.0,1.0,6
+spike_a8__test__c3,spike_a8,spike,G1,target,test,3,20,AR,1.0,0.9999999999999999,6
+spike_a8__test__c3,spike_a8,spike,G1,target,test,3,20,Quantile Thresholding,1.0,1.0,6
+spike_a8__test__c3,spike_a8,spike,G1,target,test,3,20,NMS,1.0,0.9999999999999999,6
+spike_a8__test__c3,spike_a8,spike,G1,target,test,3,20,Robust Dyn-Dur,1.0,1.0,6
+spike_a8__test__c3,spike_a8,spike,G1,target,test,3,20,Adaptive Trend-Deriv-Var,1.0,1.0,6
+spike_a8__test__c3,spike_a8,spike,G1,target,test,3,20,Isolation Forest,1.0,1.0,6
+spike_a8__test__c3,spike_a8,spike,G1,target,test,3,20,Local-Vol Corridor Consensus,0.9999999999999999,1.0,6
+spike_a8__test__c3,spike_a8,spike,G1,target,test,3,23,Median / MAD,1.0,1.0,6
+spike_a8__test__c3,spike_a8,spike,G1,target,test,3,23,AR,0.9999999999999999,1.0,6
+spike_a8__test__c3,spike_a8,spike,G1,target,test,3,23,Quantile Thresholding,1.0,1.0,6
+spike_a8__test__c3,spike_a8,spike,G1,target,test,3,23,NMS,0.9999999999999999,1.0,6
+spike_a8__test__c3,spike_a8,spike,G1,target,test,3,23,Robust Dyn-Dur,0.9985970819304152,0.8317460317460317,6
+spike_a8__test__c3,spike_a8,spike,G1,target,test,3,23,Adaptive Trend-Deriv-Var,1.0,1.0,6
+spike_a8__test__c3,spike_a8,spike,G1,target,test,3,23,Isolation Forest,1.0,0.9999999999999999,6
+spike_a8__test__c3,spike_a8,spike,G1,target,test,3,23,Local-Vol Corridor Consensus,1.0,1.0,6
+step_p5__test__c1,step_p5,step,G1,target,test,1,5,Median / MAD,0.0,0.4680754306868065,344
+step_p5__test__c1,step_p5,step,G1,target,test,1,5,AR,0.2626953125,0.5228461679383835,344
+step_p5__test__c1,step_p5,step,G1,target,test,1,5,Quantile Thresholding,0.5276162790697675,0.5968992248062016,344
+step_p5__test__c1,step_p5,step,G1,target,test,1,5,NMS,0.14299827398255813,0.45494470090276684,344
+step_p5__test__c1,step_p5,step,G1,target,test,1,5,Robust Dyn-Dur,0.3474575308866279,0.4954789966036266,344
+step_p5__test__c1,step_p5,step,G1,target,test,1,5,Adaptive Trend-Deriv-Var,0.4424906885901163,0.5375840337836448,344
+step_p5__test__c1,step_p5,step,G1,target,test,1,5,Isolation Forest,0.2963526526162791,0.5711142202030515,344
+step_p5__test__c1,step_p5,step,G1,target,test,1,5,Local-Vol Corridor Consensus,0.17108012354651164,0.4877114754028602,344
+step_p5__test__c1,step_p5,step,G1,target,test,1,10,Median / MAD,0.006301120199146525,0.4195557993806074,304
+step_p5__test__c1,step_p5,step,G1,target,test,1,10,AR,0.283050320056899,0.4909062821776802,304
+step_p5__test__c1,step_p5,step,G1,target,test,1,10,Quantile Thresholding,,,304
+step_p5__test__c1,step_p5,step,G1,target,test,1,10,NMS,0.2567567567567567,0.4726321988176653,304
+step_p5__test__c1,step_p5,step,G1,target,test,1,10,Robust Dyn-Dur,0.4604374110953058,0.5060352130815732,304
+step_p5__test__c1,step_p5,step,G1,target,test,1,10,Adaptive Trend-Deriv-Var,0.4926042407539118,0.4956381093767163,304
+step_p5__test__c1,step_p5,step,G1,target,test,1,10,Isolation Forest,0.3771337126600285,0.5282884617199698,304
+step_p5__test__c1,step_p5,step,G1,target,test,1,10,Local-Vol Corridor Consensus,0.5239875977951636,0.529313906995531,304
+step_p5__test__c1,step_p5,step,G1,target,test,1,15,Median / MAD,0.0,0.48237428294399814,351
+step_p5__test__c1,step_p5,step,G1,target,test,1,15,AR,0.35652581837320796,0.643154131121608,351
+step_p5__test__c1,step_p5,step,G1,target,test,1,15,Quantile Thresholding,0.5384615384615384,0.6169230769230769,351
+step_p5__test__c1,step_p5,step,G1,target,test,1,15,NMS,0.15032208606505795,0.5074379236875997,351
+step_p5__test__c1,step_p5,step,G1,target,test,1,15,Robust Dyn-Dur,0.7130401949679058,0.7557089572434399,351
+step_p5__test__c1,step_p5,step,G1,target,test,1,15,Adaptive Trend-Deriv-Var,0.6276845272829208,0.6998812646001602,351
+step_p5__test__c1,step_p5,step,G1,target,test,1,15,Isolation Forest,0.6019062002997746,0.6692917481244673,351
+step_p5__test__c1,step_p5,step,G1,target,test,1,15,Local-Vol Corridor Consensus,0.7414444101191089,0.767975214481624,351
+step_p5__test__c1,step_p5,step,G1,target,test,1,20,Median / MAD,0.0,0.4861879223575925,346
+step_p5__test__c1,step_p5,step,G1,target,test,1,20,AR,0.16654908743343494,0.5109106854344885,346
+step_p5__test__c1,step_p5,step,G1,target,test,1,20,Quantile Thresholding,0.5014450867052023,0.5778901734104046,346
+step_p5__test__c1,step_p5,step,G1,target,test,1,20,NMS,0.0563697601383642,0.4555024925403649,346
+step_p5__test__c1,step_p5,step,G1,target,test,1,20,Robust Dyn-Dur,0.4845478130262618,0.558446350136141,346
+step_p5__test__c1,step_p5,step,G1,target,test,1,20,Adaptive Trend-Deriv-Var,0.5299599472031313,0.582128142907598,346
+step_p5__test__c1,step_p5,step,G1,target,test,1,20,Isolation Forest,0.447732237950025,0.5808281422214016,346
+step_p5__test__c1,step_p5,step,G1,target,test,1,20,Local-Vol Corridor Consensus,0.15646761640344092,0.4941938023614924,346
+step_p5__test__c1,step_p5,step,G1,target,test,1,23,Median / MAD,0.0,0.6525270171510317,442
+step_p5__test__c1,step_p5,step,G1,target,test,1,23,AR,0.161177616129217,0.6647249798186494,442
+step_p5__test__c1,step_p5,step,G1,target,test,1,23,Quantile Thresholding,,,442
+step_p5__test__c1,step_p5,step,G1,target,test,1,23,NMS,0.0,0.5792625494032126,442
+step_p5__test__c1,step_p5,step,G1,target,test,1,23,Robust Dyn-Dur,0.437610974282605,0.7231096157283874,442
+step_p5__test__c1,step_p5,step,G1,target,test,1,23,Adaptive Trend-Deriv-Var,0.46244773469270867,0.7439207731033421,442
+step_p5__test__c1,step_p5,step,G1,target,test,1,23,Isolation Forest,0.4498969013116445,0.7459546151192058,442
+step_p5__test__c1,step_p5,step,G1,target,test,1,23,Local-Vol Corridor Consensus,0.21270548141359757,0.6541615630100761,442
+step_p5__test__c3,step_p5,step,G1,target,test,3,5,Median / MAD,0.0,0.6996937376867379,466
+step_p5__test__c3,step_p5,step,G1,target,test,3,5,AR,0.3369098712446352,0.7660709341902625,466
+step_p5__test__c3,step_p5,step,G1,target,test,3,5,Quantile Thresholding,0.5128755364806867,0.78241773962804,466
+step_p5__test__c3,step_p5,step,G1,target,test,3,5,NMS,0.13829991672538597,0.6747176764820614,466
+step_p5__test__c3,step_p5,step,G1,target,test,3,5,Robust Dyn-Dur,0.5094324514765229,0.7913496991193796,466
+step_p5__test__c3,step_p5,step,G1,target,test,3,5,Adaptive Trend-Deriv-Var,0.5695583242585357,0.8003616948720739,466
+step_p5__test__c3,step_p5,step,G1,target,test,3,5,Isolation Forest,0.2000032028697713,0.7539395957035616,466
+step_p5__test__c3,step_p5,step,G1,target,test,3,5,Local-Vol Corridor Consensus,0.2960973031836525,0.7124903994280581,466
+step_p5__test__c3,step_p5,step,G1,target,test,3,10,Median / MAD,0.0,0.5238241894711626,363
+step_p5__test__c3,step_p5,step,G1,target,test,3,10,AR,0.24788738942939176,0.5689125614066112,363
+step_p5__test__c3,step_p5,step,G1,target,test,3,10,Quantile Thresholding,,,363
+step_p5__test__c3,step_p5,step,G1,target,test,3,10,NMS,0.07264823145145355,0.4734998099429638,363
+step_p5__test__c3,step_p5,step,G1,target,test,3,10,Robust Dyn-Dur,0.5559217026420709,0.6412589962594044,363
+step_p5__test__c3,step_p5,step,G1,target,test,3,10,Adaptive Trend-Deriv-Var,0.5757633876160919,0.6620112194761258,363
+step_p5__test__c3,step_p5,step,G1,target,test,3,10,Isolation Forest,0.4247596796503586,0.6216906873722062,363
+step_p5__test__c3,step_p5,step,G1,target,test,3,10,Local-Vol Corridor Consensus,0.16430705210912347,0.5138291552782077,363
+step_p5__test__c3,step_p5,step,G1,target,test,3,15,Median / MAD,0.00010087876614060222,0.47316542436285114,328
+step_p5__test__c3,step_p5,step,G1,target,test,3,15,AR,0.33507442611190824,0.5682334874425264,328
+step_p5__test__c3,step_p5,step,G1,target,test,3,15,Quantile Thresholding,0.5274390243902439,0.5715447154471545,328
+step_p5__test__c3,step_p5,step,G1,target,test,3,15,NMS,0.20322587876614062,0.48430130989147546,328
+step_p5__test__c3,step_p5,step,G1,target,test,3,15,Robust Dyn-Dur,0.4969960545193687,0.5580465197611864,328
+step_p5__test__c3,step_p5,step,G1,target,test,3,15,Adaptive Trend-Deriv-Var,0.49261903694404585,0.5746807772492217,328
+step_p5__test__c3,step_p5,step,G1,target,test,3,15,Isolation Forest,0.48555191893830707,0.5949779682566227,328
+step_p5__test__c3,step_p5,step,G1,target,test,3,15,Local-Vol Corridor Consensus,0.2591911764705882,0.5367374379284592,328
+step_p5__test__c3,step_p5,step,G1,target,test,3,20,Median / MAD,0.0,0.8194776332631939,534
+step_p5__test__c3,step_p5,step,G1,target,test,3,20,AR,0.3699353081375554,0.8906402106951744,534
+step_p5__test__c3,step_p5,step,G1,target,test,3,20,Quantile Thresholding,0.3181818181818182,0.89,534
+step_p5__test__c3,step_p5,step,G1,target,test,3,20,NMS,0.193337873113154,0.8372149297848321,534
+step_p5__test__c3,step_p5,step,G1,target,test,3,20,Robust Dyn-Dur,0.6637583702190444,0.924602471646059,534
+step_p5__test__c3,step_p5,step,G1,target,test,3,20,Adaptive Trend-Deriv-Var,0.6100187265917603,0.9182621272241345,534
+step_p5__test__c3,step_p5,step,G1,target,test,3,20,Isolation Forest,0.2865736011803427,0.8714368900487761,534
+step_p5__test__c3,step_p5,step,G1,target,test,3,20,Local-Vol Corridor Consensus,0.49306264896152535,0.8966821592789755,534
+step_p5__test__c3,step_p5,step,G1,target,test,3,23,Median / MAD,0.0,0.7921775628998893,507
+step_p5__test__c3,step_p5,step,G1,target,test,3,23,AR,0.2608216156603253,0.8068947284814865,507
+step_p5__test__c3,step_p5,step,G1,target,test,3,23,Quantile Thresholding,0.42473118279569894,0.845,507
+step_p5__test__c3,step_p5,step,G1,target,test,3,23,NMS,0.14154524824500012,0.7633771876376222,507
+step_p5__test__c3,step_p5,step,G1,target,test,3,23,Robust Dyn-Dur,0.7800894996924773,0.907343066690416,507
+step_p5__test__c3,step_p5,step,G1,target,test,3,23,Adaptive Trend-Deriv-Var,0.6899323450191938,0.8703844966059604,507
+step_p5__test__c3,step_p5,step,G1,target,test,3,23,Isolation Forest,0.19590252592733984,0.826089179535992,507
+step_p5__test__c3,step_p5,step,G1,target,test,3,23,Local-Vol Corridor Consensus,0.3912006108035885,0.8373653429038261,507
+stuck_60__test__c1,stuck_60,stuck,G1,target,test,1,5,Median / MAD,,,0
+stuck_60__test__c1,stuck_60,stuck,G1,target,test,1,5,AR,,,0
+stuck_60__test__c1,stuck_60,stuck,G1,target,test,1,5,Quantile Thresholding,,,0
+stuck_60__test__c1,stuck_60,stuck,G1,target,test,1,5,NMS,,,0
+stuck_60__test__c1,stuck_60,stuck,G1,target,test,1,5,Robust Dyn-Dur,,,0
+stuck_60__test__c1,stuck_60,stuck,G1,target,test,1,5,Adaptive Trend-Deriv-Var,,,0
+stuck_60__test__c1,stuck_60,stuck,G1,target,test,1,5,Isolation Forest,,,0
+stuck_60__test__c1,stuck_60,stuck,G1,target,test,1,5,Local-Vol Corridor Consensus,,,0
+stuck_60__test__c1,stuck_60,stuck,G1,target,test,1,10,Median / MAD,0.21964285714285714,0.06666666666666667,40
+stuck_60__test__c1,stuck_60,stuck,G1,target,test,1,10,AR,0.15625,0.06779661016949153,40
+stuck_60__test__c1,stuck_60,stuck,G1,target,test,1,10,Quantile Thresholding,0.47946428571428573,0.06666666666666667,40
+stuck_60__test__c1,stuck_60,stuck,G1,target,test,1,10,NMS,0.14553571428571427,0.06711409395973154,40
+stuck_60__test__c1,stuck_60,stuck,G1,target,test,1,10,Robust Dyn-Dur,0.11607142857142855,0.06666666666666667,40
+stuck_60__test__c1,stuck_60,stuck,G1,target,test,1,10,Adaptive Trend-Deriv-Var,0.25533482142857145,0.06392014287536675,40
+stuck_60__test__c1,stuck_60,stuck,G1,target,test,1,10,Isolation Forest,0.4035714285714286,0.06666666666666667,40
+stuck_60__test__c1,stuck_60,stuck,G1,target,test,1,10,Local-Vol Corridor Consensus,0.1732142857142857,0.06666666666666667,40
+stuck_60__test__c1,stuck_60,stuck,G1,target,test,1,15,Median / MAD,0.7037996545768567,0.057692307692307696,21
+stuck_60__test__c1,stuck_60,stuck,G1,target,test,1,15,AR,0.4525043177892919,0.048723897911832945,21
+stuck_60__test__c1,stuck_60,stuck,G1,target,test,1,15,Quantile Thresholding,,,21
+stuck_60__test__c1,stuck_60,stuck,G1,target,test,1,15,NMS,0.4525043177892919,0.048723897911832945,21
+stuck_60__test__c1,stuck_60,stuck,G1,target,test,1,15,Robust Dyn-Dur,0.20466321243523317,0.035,21
+stuck_60__test__c1,stuck_60,stuck,G1,target,test,1,15,Adaptive Trend-Deriv-Var,0.2979274611398964,0.035,21
+stuck_60__test__c1,stuck_60,stuck,G1,target,test,1,15,Isolation Forest,0.33678756476683935,0.035,21
+stuck_60__test__c1,stuck_60,stuck,G1,target,test,1,15,Local-Vol Corridor Consensus,0.7020725388601037,0.08045977011494253,21
+stuck_60__test__c1,stuck_60,stuck,G1,target,test,1,20,Median / MAD,0.8067796610169491,0.04219409282700422,10
+stuck_60__test__c1,stuck_60,stuck,G1,target,test,1,20,AR,0.6177966101694915,0.034482758620689655,10
+stuck_60__test__c1,stuck_60,stuck,G1,target,test,1,20,Quantile Thresholding,0.49915254237288137,0.016666666666666666,10
+stuck_60__test__c1,stuck_60,stuck,G1,target,test,1,20,NMS,0.7161016949152542,0.04310344827586207,10
+stuck_60__test__c1,stuck_60,stuck,G1,target,test,1,20,Robust Dyn-Dur,0.460593220338983,0.01612972521229296,10
+stuck_60__test__c1,stuck_60,stuck,G1,target,test,1,20,Adaptive Trend-Deriv-Var,0.46313559322033904,0.015798949737434356,10
+stuck_60__test__c1,stuck_60,stuck,G1,target,test,1,20,Isolation Forest,0.6855932203389831,0.03787878787878788,10
+stuck_60__test__c1,stuck_60,stuck,G1,target,test,1,20,Local-Vol Corridor Consensus,0.4408474576271187,0.01522681004114035,10
+stuck_60__test__c1,stuck_60,stuck,G1,target,test,1,23,Median / MAD,0.33220910623946037,0.011666666666666667,7
+stuck_60__test__c1,stuck_60,stuck,G1,target,test,1,23,AR,0.29932546374367625,0.011864406779661017,7
+stuck_60__test__c1,stuck_60,stuck,G1,target,test,1,23,Quantile Thresholding,,,7
+stuck_60__test__c1,stuck_60,stuck,G1,target,test,1,23,NMS,0.290893760539629,0.011764705882352941,7
+stuck_60__test__c1,stuck_60,stuck,G1,target,test,1,23,Robust Dyn-Dur,0.41267164538665385,0.010095148864116069,7
+stuck_60__test__c1,stuck_60,stuck,G1,target,test,1,23,Adaptive Trend-Deriv-Var,0.3296795952782462,0.011666666666666667,7
+stuck_60__test__c1,stuck_60,stuck,G1,target,test,1,23,Isolation Forest,0.3069139966273187,0.011666666666666667,7
+stuck_60__test__c1,stuck_60,stuck,G1,target,test,1,23,Local-Vol Corridor Consensus,0.2881233437725849,0.010504795557799092,7
+stuck_60__test__c3,stuck_60,stuck,G1,target,test,3,5,Median / MAD,0.2609427609427609,0.01,6
+stuck_60__test__c3,stuck_60,stuck,G1,target,test,3,5,AR,0.19107744107744107,0.01020408163265306,6
+stuck_60__test__c3,stuck_60,stuck,G1,target,test,3,5,Quantile Thresholding,0.4823232323232323,0.01,6
+stuck_60__test__c3,stuck_60,stuck,G1,target,test,3,5,NMS,0.18265993265993263,0.01011804384485666,6
+stuck_60__test__c3,stuck_60,stuck,G1,target,test,3,5,Robust Dyn-Dur,0.10690235690235689,0.01,6
+stuck_60__test__c3,stuck_60,stuck,G1,target,test,3,5,Adaptive Trend-Deriv-Var,0.2685185185185185,0.01,6
+stuck_60__test__c3,stuck_60,stuck,G1,target,test,3,5,Isolation Forest,0.3434343434343434,0.01,6
+stuck_60__test__c3,stuck_60,stuck,G1,target,test,3,5,Local-Vol Corridor Consensus,0.19191919191919193,0.01,6
+stuck_60__test__c3,stuck_60,stuck,G1,target,test,3,10,Median / MAD,0.7061855670103092,0.05,18
+stuck_60__test__c3,stuck_60,stuck,G1,target,test,3,10,AR,0.6941580756013745,0.06976744186046512,18
+stuck_60__test__c3,stuck_60,stuck,G1,target,test,3,10,Quantile Thresholding,,,18
+stuck_60__test__c3,stuck_60,stuck,G1,target,test,3,10,NMS,0.7010309278350515,0.07086614173228346,18
+stuck_60__test__c3,stuck_60,stuck,G1,target,test,3,10,Robust Dyn-Dur,0.2302405498281787,0.03,18
+stuck_60__test__c3,stuck_60,stuck,G1,target,test,3,10,Adaptive Trend-Deriv-Var,0.26288659793814434,0.03,18
+stuck_60__test__c3,stuck_60,stuck,G1,target,test,3,10,Isolation Forest,0.30670103092783507,0.03,18
+stuck_60__test__c3,stuck_60,stuck,G1,target,test,3,10,Local-Vol Corridor Consensus,0.754295532646048,0.09944751381215469,18
+stuck_60__test__c3,stuck_60,stuck,G1,target,test,3,15,Median / MAD,0.33723021582733814,0.07333333333333333,44
+stuck_60__test__c3,stuck_60,stuck,G1,target,test,3,15,AR,0.25989208633093525,0.07547169811320754,44
+stuck_60__test__c3,stuck_60,stuck,G1,target,test,3,15,Quantile Thresholding,0.49910071942446044,0.07333333333333333,44
+stuck_60__test__c3,stuck_60,stuck,G1,target,test,3,15,NMS,0.2473021582733813,0.07457627118644068,44
+stuck_60__test__c3,stuck_60,stuck,G1,target,test,3,15,Robust Dyn-Dur,0.27027468933943755,0.05641928937509284,44
+stuck_60__test__c3,stuck_60,stuck,G1,target,test,3,15,Adaptive Trend-Deriv-Var,0.30755395683453235,0.07333333333333333,44
+stuck_60__test__c3,stuck_60,stuck,G1,target,test,3,15,Isolation Forest,0.30755395683453235,0.07333333333333333,44
+stuck_60__test__c3,stuck_60,stuck,G1,target,test,3,15,Local-Vol Corridor Consensus,0.283109875735775,0.06092355407130302,44
+stuck_60__test__c3,stuck_60,stuck,G1,target,test,3,20,Median / MAD,0.24914383561643838,0.02666666666666667,16
+stuck_60__test__c3,stuck_60,stuck,G1,target,test,3,20,AR,0.17294520547945202,0.027303754266211604,16
+stuck_60__test__c3,stuck_60,stuck,G1,target,test,3,20,Quantile Thresholding,0.476027397260274,0.02666666666666667,16
+stuck_60__test__c3,stuck_60,stuck,G1,target,test,3,20,NMS,0.15924657534246578,0.026936026936026935,16
+stuck_60__test__c3,stuck_60,stuck,G1,target,test,3,20,Robust Dyn-Dur,0.1292808219178082,0.02666666666666667,16
+stuck_60__test__c3,stuck_60,stuck,G1,target,test,3,20,Adaptive Trend-Deriv-Var,0.1952054794520548,0.02666666666666667,16
+stuck_60__test__c3,stuck_60,stuck,G1,target,test,3,20,Isolation Forest,0.2902397260273972,0.02666666666666667,16
+stuck_60__test__c3,stuck_60,stuck,G1,target,test,3,20,Local-Vol Corridor Consensus,0.2123287671232877,0.02666666666666667,16
+stuck_60__test__c3,stuck_60,stuck,G1,target,test,3,23,Median / MAD,0.6137566137566137,0.08418367346938775,33
+stuck_60__test__c3,stuck_60,stuck,G1,target,test,3,23,AR,0.3068783068783069,0.06918238993710692,33
+stuck_60__test__c3,stuck_60,stuck,G1,target,test,3,23,Quantile Thresholding,,,33
+stuck_60__test__c3,stuck_60,stuck,G1,target,test,3,23,NMS,0.31569664902998235,0.06991525423728813,33
+stuck_60__test__c3,stuck_60,stuck,G1,target,test,3,23,Robust Dyn-Dur,0.1596119929453263,0.055,33
+stuck_60__test__c3,stuck_60,stuck,G1,target,test,3,23,Adaptive Trend-Deriv-Var,0.26406926406926406,0.052402880001305205,33
+stuck_60__test__c3,stuck_60,stuck,G1,target,test,3,23,Isolation Forest,0.2522045855379189,0.055,33
+stuck_60__test__c3,stuck_60,stuck,G1,target,test,3,23,Local-Vol Corridor Consensus,0.2213403880070547,0.055,33
+stuck_300__test__c1,stuck_300,stuck,G1,target,test,1,5,Median / MAD,0.12427745664739887,0.42333333333333334,254
+stuck_300__test__c1,stuck_300,stuck,G1,target,test,1,5,AR,0.28901734104046245,0.4729981378026071,254
+stuck_300__test__c1,stuck_300,stuck,G1,target,test,1,5,Quantile Thresholding,0.4725433526011561,0.42333333333333334,254
+stuck_300__test__c1,stuck_300,stuck,G1,target,test,1,5,NMS,0.10982658959537572,0.4240400667779633,254
+stuck_300__test__c1,stuck_300,stuck,G1,target,test,1,5,Robust Dyn-Dur,0.12283236994219654,0.42333333333333334,254
+stuck_300__test__c1,stuck_300,stuck,G1,target,test,1,5,Adaptive Trend-Deriv-Var,0.2165695689772882,0.42012541146361104,254
+stuck_300__test__c1,stuck_300,stuck,G1,target,test,1,5,Isolation Forest,0.11416184971098264,0.42333333333333334,254
+stuck_300__test__c1,stuck_300,stuck,G1,target,test,1,5,Local-Vol Corridor Consensus,0.10693641618497107,0.42333333333333334,254
+stuck_300__test__c1,stuck_300,stuck,G1,target,test,1,10,Median / MAD,0.2840646651270208,0.2783333333333333,167
+stuck_300__test__c1,stuck_300,stuck,G1,target,test,1,10,AR,0.23094688221709003,0.280672268907563,167
+stuck_300__test__c1,stuck_300,stuck,G1,target,test,1,10,Quantile Thresholding,0.47344110854503463,0.2783333333333333,167
+stuck_300__test__c1,stuck_300,stuck,G1,target,test,1,10,NMS,0.22170900692840645,0.27879799666110183,167
+stuck_300__test__c1,stuck_300,stuck,G1,target,test,1,10,Robust Dyn-Dur,0.18706697459584298,0.2783333333333333,167
+stuck_300__test__c1,stuck_300,stuck,G1,target,test,1,10,Adaptive Trend-Deriv-Var,0.257160044806461,0.27519777518134464,167
+stuck_300__test__c1,stuck_300,stuck,G1,target,test,1,10,Isolation Forest,0.2528868360277136,0.2783333333333333,167
+stuck_300__test__c1,stuck_300,stuck,G1,target,test,1,10,Local-Vol Corridor Consensus,0.2471131639722864,0.2783333333333333,167
+stuck_300__test__c1,stuck_300,stuck,G1,target,test,1,15,Median / MAD,0.2446808510638298,0.295,177
+stuck_300__test__c1,stuck_300,stuck,G1,target,test,1,15,AR,0.4657210401891253,0.3518886679920477,177
+stuck_300__test__c1,stuck_300,stuck,G1,target,test,1,15,Quantile Thresholding,,,177
+stuck_300__test__c1,stuck_300,stuck,G1,target,test,1,15,NMS,0.24586288416075652,0.29697986577181207,177
+stuck_300__test__c1,stuck_300,stuck,G1,target,test,1,15,Robust Dyn-Dur,0.30141843971631205,0.295,177
+stuck_300__test__c1,stuck_300,stuck,G1,target,test,1,15,Adaptive Trend-Deriv-Var,0.40485635292703454,0.29350988700564973,177
+stuck_300__test__c1,stuck_300,stuck,G1,target,test,1,15,Isolation Forest,0.24113475177304966,0.295,177
+stuck_300__test__c1,stuck_300,stuck,G1,target,test,1,15,Local-Vol Corridor Consensus,0.24586288416075652,0.295,177
+stuck_300__test__c1,stuck_300,stuck,G1,target,test,1,20,Median / MAD,0.21012658227848102,0.3416666666666667,205
+stuck_300__test__c1,stuck_300,stuck,G1,target,test,1,20,AR,0.18101265822784807,0.3445378151260504,205
+stuck_300__test__c1,stuck_300,stuck,G1,target,test,1,20,Quantile Thresholding,0.49873417721518987,0.3416666666666667,205
+stuck_300__test__c1,stuck_300,stuck,G1,target,test,1,20,NMS,0.16835443037974684,0.3416666666666667,205
+stuck_300__test__c1,stuck_300,stuck,G1,target,test,1,20,Robust Dyn-Dur,0.3404260574251312,0.32283239074349185,205
+stuck_300__test__c1,stuck_300,stuck,G1,target,test,1,20,Adaptive Trend-Deriv-Var,0.39342389626427915,0.3260011395632592,205
+stuck_300__test__c1,stuck_300,stuck,G1,target,test,1,20,Isolation Forest,0.18734177215189873,0.3416666666666667,205
+stuck_300__test__c1,stuck_300,stuck,G1,target,test,1,20,Local-Vol Corridor Consensus,0.2088607594936709,0.3416666666666667,205
+stuck_300__test__c1,stuck_300,stuck,G1,target,test,1,23,Median / MAD,0.1678921568627451,0.32,192
+stuck_300__test__c1,stuck_300,stuck,G1,target,test,1,23,AR,0.5748059640522876,0.4441246367711955,192
+stuck_300__test__c1,stuck_300,stuck,G1,target,test,1,23,Quantile Thresholding,,,192
+stuck_300__test__c1,stuck_300,stuck,G1,target,test,1,23,NMS,0.16456035539215685,0.3193832046207848,192
+stuck_300__test__c1,stuck_300,stuck,G1,target,test,1,23,Robust Dyn-Dur,0.31244893790849676,0.29596843518629207,192
+stuck_300__test__c1,stuck_300,stuck,G1,target,test,1,23,Adaptive Trend-Deriv-Var,0.3576708026960784,0.2899629163599151,192
+stuck_300__test__c1,stuck_300,stuck,G1,target,test,1,23,Isolation Forest,0.38112745098039214,0.32,192
+stuck_300__test__c1,stuck_300,stuck,G1,target,test,1,23,Local-Vol Corridor Consensus,0.18349162581699346,0.3089969749370535,192
+stuck_300__test__c3,stuck_300,stuck,G1,target,test,3,5,Median / MAD,0.20869565217391306,0.23333333333333334,140
+stuck_300__test__c3,stuck_300,stuck,G1,target,test,3,5,AR,0.1880434782608696,0.23529411764705882,140
+stuck_300__test__c3,stuck_300,stuck,G1,target,test,3,5,Quantile Thresholding,0.47934782608695653,0.23333333333333334,140
+stuck_300__test__c3,stuck_300,stuck,G1,target,test,3,5,NMS,0.17717391304347824,0.23333333333333334,140
+stuck_300__test__c3,stuck_300,stuck,G1,target,test,3,5,Robust Dyn-Dur,0.20652173913043476,0.23333333333333334,140
+stuck_300__test__c3,stuck_300,stuck,G1,target,test,3,5,Adaptive Trend-Deriv-Var,0.32608695652173914,0.23333333333333334,140
+stuck_300__test__c3,stuck_300,stuck,G1,target,test,3,5,Isolation Forest,0.1869565217391304,0.23333333333333334,140
+stuck_300__test__c3,stuck_300,stuck,G1,target,test,3,5,Local-Vol Corridor Consensus,0.2217391304347826,0.23333333333333334,140
+stuck_300__test__c3,stuck_300,stuck,G1,target,test,3,10,Median / MAD,0.29655172413793107,0.275,165
+stuck_300__test__c3,stuck_300,stuck,G1,target,test,3,10,AR,0.27471264367816095,0.27918781725888325,165
+stuck_300__test__c3,stuck_300,stuck,G1,target,test,3,10,Quantile Thresholding,,,165
+stuck_300__test__c3,stuck_300,stuck,G1,target,test,3,10,NMS,0.27471264367816095,0.27918781725888325,165
+stuck_300__test__c3,stuck_300,stuck,G1,target,test,3,10,Robust Dyn-Dur,0.2781678857540927,0.2717600935888406,165
+stuck_300__test__c3,stuck_300,stuck,G1,target,test,3,10,Adaptive Trend-Deriv-Var,0.3275862068965517,0.275,165
+stuck_300__test__c3,stuck_300,stuck,G1,target,test,3,10,Isolation Forest,0.2781609195402299,0.275,165
+stuck_300__test__c3,stuck_300,stuck,G1,target,test,3,10,Local-Vol Corridor Consensus,0.22110066179031695,0.26858938411549504,165
+stuck_300__test__c3,stuck_300,stuck,G1,target,test,3,15,Median / MAD,0.1994609164420485,0.38166666666666665,229
+stuck_300__test__c3,stuck_300,stuck,G1,target,test,3,15,AR,0.2196765498652291,0.3968804159445407,229
+stuck_300__test__c3,stuck_300,stuck,G1,target,test,3,15,Quantile Thresholding,0.49865229110512127,0.38166666666666665,229
+stuck_300__test__c3,stuck_300,stuck,G1,target,test,3,15,NMS,0.18733153638814015,0.38879456706281834,229
+stuck_300__test__c3,stuck_300,stuck,G1,target,test,3,15,Robust Dyn-Dur,0.22911051212938005,0.38166666666666665,229
+stuck_300__test__c3,stuck_300,stuck,G1,target,test,3,15,Adaptive Trend-Deriv-Var,0.28803305123647877,0.37856487319137133,229
+stuck_300__test__c3,stuck_300,stuck,G1,target,test,3,15,Isolation Forest,0.16846361185983827,0.38166666666666665,229
+stuck_300__test__c3,stuck_300,stuck,G1,target,test,3,15,Local-Vol Corridor Consensus,0.16846361185983827,0.38166666666666665,229
+stuck_300__test__c3,stuck_300,stuck,G1,target,test,3,20,Median / MAD,0.2296954314720812,0.3433333333333333,206
+stuck_300__test__c3,stuck_300,stuck,G1,target,test,3,20,AR,0.18401015228426398,0.35093696763202725,206
+stuck_300__test__c3,stuck_300,stuck,G1,target,test,3,20,Quantile Thresholding,0.46446700507614214,0.3433333333333333,206
+stuck_300__test__c3,stuck_300,stuck,G1,target,test,3,20,NMS,0.15609137055837563,0.34448160535117056,206
+stuck_300__test__c3,stuck_300,stuck,G1,target,test,3,20,Robust Dyn-Dur,0.1903553299492386,0.3433333333333333,206
+stuck_300__test__c3,stuck_300,stuck,G1,target,test,3,20,Adaptive Trend-Deriv-Var,0.27918781725888325,0.3433333333333333,206
+stuck_300__test__c3,stuck_300,stuck,G1,target,test,3,20,Isolation Forest,0.19416243654822335,0.3433333333333333,206
+stuck_300__test__c3,stuck_300,stuck,G1,target,test,3,20,Local-Vol Corridor Consensus,0.14213197969543145,0.3433333333333333,206
+stuck_300__test__c3,stuck_300,stuck,G1,target,test,3,23,Median / MAD,0.2883211678832117,0.315,189
+stuck_300__test__c3,stuck_300,stuck,G1,target,test,3,23,AR,0.26155717761557173,0.3176470588235294,189
+stuck_300__test__c3,stuck_300,stuck,G1,target,test,3,23,Quantile Thresholding,,,189
+stuck_300__test__c3,stuck_300,stuck,G1,target,test,3,23,NMS,0.24939172749391725,0.315,189
+stuck_300__test__c3,stuck_300,stuck,G1,target,test,3,23,Robust Dyn-Dur,0.2771920338830315,0.31016950617645905,189
+stuck_300__test__c3,stuck_300,stuck,G1,target,test,3,23,Adaptive Trend-Deriv-Var,0.34428223844282235,0.315,189
+stuck_300__test__c3,stuck_300,stuck,G1,target,test,3,23,Isolation Forest,0.26763990267639903,0.315,189
+stuck_300__test__c3,stuck_300,stuck,G1,target,test,3,23,Local-Vol Corridor Consensus,0.22905804657629472,0.30549000400501664,189
+dropout_0__test__c1,dropout_0,dropout,G1,target,test,1,5,Median / MAD,1.0,1.0,16
+dropout_0__test__c1,dropout_0,dropout,G1,target,test,1,5,AR,0.9904751712328766,0.67096636002886,16
+dropout_0__test__c1,dropout_0,dropout,G1,target,test,1,5,Quantile Thresholding,1.0,1.0,16
+dropout_0__test__c1,dropout_0,dropout,G1,target,test,1,5,NMS,1.0,1.0,16
+dropout_0__test__c1,dropout_0,dropout,G1,target,test,1,5,Robust Dyn-Dur,0.987478595890411,0.706366119739146,16
+dropout_0__test__c1,dropout_0,dropout,G1,target,test,1,5,Adaptive Trend-Deriv-Var,1.0,1.0,16
+dropout_0__test__c1,dropout_0,dropout,G1,target,test,1,5,Isolation Forest,0.9980736301369862,0.9375,16
+dropout_0__test__c1,dropout_0,dropout,G1,target,test,1,5,Local-Vol Corridor Consensus,0.8129280821917808,0.06767194572606358,16
+dropout_0__test__c1,dropout_0,dropout,G1,target,test,1,10,Median / MAD,1.0,1.0,21
+dropout_0__test__c1,dropout_0,dropout,G1,target,test,1,10,AR,0.9921868574718316,0.7715792118919196,21
+dropout_0__test__c1,dropout_0,dropout,G1,target,test,1,10,Quantile Thresholding,1.0,1.0,21
+dropout_0__test__c1,dropout_0,dropout,G1,target,test,1,10,NMS,1.0,1.0,21
+dropout_0__test__c1,dropout_0,dropout,G1,target,test,1,10,Robust Dyn-Dur,0.975738136359898,0.5032475321039258,21
+dropout_0__test__c1,dropout_0,dropout,G1,target,test,1,10,Adaptive Trend-Deriv-Var,1.0,1.0000000000000002,21
+dropout_0__test__c1,dropout_0,dropout,G1,target,test,1,10,Isolation Forest,0.995558845299778,0.8658963585434174,21
+dropout_0__test__c1,dropout_0,dropout,G1,target,test,1,10,Local-Vol Corridor Consensus,0.8530306768648737,0.10679648335746605,21
+dropout_0__test__c1,dropout_0,dropout,G1,target,test,1,15,Median / MAD,1.0,1.0,20
+dropout_0__test__c1,dropout_0,dropout,G1,target,test,1,15,AR,0.9922413793103447,0.766836391598573,20
+dropout_0__test__c1,dropout_0,dropout,G1,target,test,1,15,Quantile Thresholding,1.0,1.0,20
+dropout_0__test__c1,dropout_0,dropout,G1,target,test,1,15,NMS,0.9956034482758621,0.8274120508927516,20
+dropout_0__test__c1,dropout_0,dropout,G1,target,test,1,15,Robust Dyn-Dur,0.9830172413793103,0.5669557378634139,20
+dropout_0__test__c1,dropout_0,dropout,G1,target,test,1,15,Adaptive Trend-Deriv-Var,1.0,1.0,20
+dropout_0__test__c1,dropout_0,dropout,G1,target,test,1,15,Isolation Forest,0.9963793103448276,0.9,20
+dropout_0__test__c1,dropout_0,dropout,G1,target,test,1,15,Local-Vol Corridor Consensus,0.9112931034482759,0.28574275383349296,20
+dropout_0__test__c1,dropout_0,dropout,G1,target,test,1,20,Median / MAD,1.0,1.0,16
+dropout_0__test__c1,dropout_0,dropout,G1,target,test,1,20,AR,0.9938998287671235,0.7519256784881785,16
+dropout_0__test__c1,dropout_0,dropout,G1,target,test,1,20,Quantile Thresholding,1.0,1.0,16
+dropout_0__test__c1,dropout_0,dropout,G1,target,test,1,20,NMS,1.0,1.0,16
+dropout_0__test__c1,dropout_0,dropout,G1,target,test,1,20,Robust Dyn-Dur,0.9853381849315068,0.532687072509988,16
+dropout_0__test__c1,dropout_0,dropout,G1,target,test,1,20,Adaptive Trend-Deriv-Var,1.0,1.0,16
+dropout_0__test__c1,dropout_0,dropout,G1,target,test,1,20,Isolation Forest,0.9982876712328766,0.9444444444444444,16
+dropout_0__test__c1,dropout_0,dropout,G1,target,test,1,20,Local-Vol Corridor Consensus,0.935359589041096,0.37608393775147575,16
+dropout_0__test__c1,dropout_0,dropout,G1,target,test,1,23,Median / MAD,1.0,1.0,23
+dropout_0__test__c1,dropout_0,dropout,G1,target,test,1,23,AR,0.9886971592193504,0.7331627499288924,23
+dropout_0__test__c1,dropout_0,dropout,G1,target,test,1,23,Quantile Thresholding,1.0,1.0,23
+dropout_0__test__c1,dropout_0,dropout,G1,target,test,1,23,NMS,0.9999999999999999,0.9999999999999999,23
+dropout_0__test__c1,dropout_0,dropout,G1,target,test,1,23,Robust Dyn-Dur,0.998342250018838,0.9624201598303678,23
+dropout_0__test__c1,dropout_0,dropout,G1,target,test,1,23,Adaptive Trend-Deriv-Var,1.0,1.0,23
+dropout_0__test__c1,dropout_0,dropout,G1,target,test,1,23,Isolation Forest,0.9954788636877402,0.8511705685618729,23
+dropout_0__test__c1,dropout_0,dropout,G1,target,test,1,23,Local-Vol Corridor Consensus,0.9376083188908146,0.2307307054159707,23
+dropout_0__test__c3,dropout_0,dropout,G1,target,test,3,5,Median / MAD,1.0,1.0,20
+dropout_0__test__c3,dropout_0,dropout,G1,target,test,3,5,AR,0.9897413793103448,0.7144617299084618,20
+dropout_0__test__c3,dropout_0,dropout,G1,target,test,3,5,Quantile Thresholding,1.0,1.0,20
+dropout_0__test__c3,dropout_0,dropout,G1,target,test,3,5,NMS,1.0,0.9999999999999999,20
+dropout_0__test__c3,dropout_0,dropout,G1,target,test,3,5,Robust Dyn-Dur,0.9807758620689655,0.6619741760217288,20
+dropout_0__test__c3,dropout_0,dropout,G1,target,test,3,5,Adaptive Trend-Deriv-Var,1.0,1.0,20
+dropout_0__test__c3,dropout_0,dropout,G1,target,test,3,5,Isolation Forest,0.995603448275862,0.8532608695652174,20
+dropout_0__test__c3,dropout_0,dropout,G1,target,test,3,5,Local-Vol Corridor Consensus,0.8187931034482758,0.08487897345252049,20
+dropout_0__test__c3,dropout_0,dropout,G1,target,test,3,10,Median / MAD,1.0,1.0,18
+dropout_0__test__c3,dropout_0,dropout,G1,target,test,3,10,AR,0.9907407407407407,0.7150724169266369,18
+dropout_0__test__c3,dropout_0,dropout,G1,target,test,3,10,Quantile Thresholding,1.0,1.0,18
+dropout_0__test__c3,dropout_0,dropout,G1,target,test,3,10,NMS,0.9958953799159984,0.82557291922617,18
+dropout_0__test__c3,dropout_0,dropout,G1,target,test,3,10,Robust Dyn-Dur,0.9863497518136694,0.6711113377540581,18
+dropout_0__test__c3,dropout_0,dropout,G1,target,test,3,10,Adaptive Trend-Deriv-Var,1.0,1.0,18
+dropout_0__test__c3,dropout_0,dropout,G1,target,test,3,10,Isolation Forest,0.9972317678503245,0.9074074074074074,18
+dropout_0__test__c3,dropout_0,dropout,G1,target,test,3,10,Local-Vol Corridor Consensus,0.9400534555173731,0.377193331675831,18
+dropout_0__test__c3,dropout_0,dropout,G1,target,test,3,15,Median / MAD,1.0,1.0,25
+dropout_0__test__c3,dropout_0,dropout,G1,target,test,3,15,AR,0.9907478260869566,0.783108731424521,25
+dropout_0__test__c3,dropout_0,dropout,G1,target,test,3,15,Quantile Thresholding,1.0,1.0,25
+dropout_0__test__c3,dropout_0,dropout,G1,target,test,3,15,NMS,0.9999999999999999,1.0,25
+dropout_0__test__c3,dropout_0,dropout,G1,target,test,3,15,Robust Dyn-Dur,0.9645217391304348,0.4615262108751619,25
+dropout_0__test__c3,dropout_0,dropout,G1,target,test,3,15,Adaptive Trend-Deriv-Var,1.0,1.0,25
+dropout_0__test__c3,dropout_0,dropout,G1,target,test,3,15,Isolation Forest,0.9917217391304347,0.8512500000000001,25
+dropout_0__test__c3,dropout_0,dropout,G1,target,test,3,15,Local-Vol Corridor Consensus,0.8566956521739131,0.1266033005402275,25
+dropout_0__test__c3,dropout_0,dropout,G1,target,test,3,20,Median / MAD,1.0,1.0,20
+dropout_0__test__c3,dropout_0,dropout,G1,target,test,3,20,AR,0.9925862068965517,0.7709902155014929,20
+dropout_0__test__c3,dropout_0,dropout,G1,target,test,3,20,Quantile Thresholding,1.0,1.0,20
+dropout_0__test__c3,dropout_0,dropout,G1,target,test,3,20,NMS,0.995603448275862,0.8274120508927516,20
+dropout_0__test__c3,dropout_0,dropout,G1,target,test,3,20,Robust Dyn-Dur,0.9425000000000001,0.45789537571325595,20
+dropout_0__test__c3,dropout_0,dropout,G1,target,test,3,20,Adaptive Trend-Deriv-Var,1.0,1.0000000000000002,20
+dropout_0__test__c3,dropout_0,dropout,G1,target,test,3,20,Isolation Forest,0.9922413793103448,0.826923076923077,20
+dropout_0__test__c3,dropout_0,dropout,G1,target,test,3,20,Local-Vol Corridor Consensus,0.8622413793103448,0.24362149445567574,20
+dropout_0__test__c3,dropout_0,dropout,G1,target,test,3,23,Median / MAD,1.0,1.0,17
+dropout_0__test__c3,dropout_0,dropout,G1,target,test,3,23,AR,0.9909191807083039,0.7006778395997119,17
+dropout_0__test__c3,dropout_0,dropout,G1,target,test,3,23,Quantile Thresholding,1.0,1.0,17
+dropout_0__test__c3,dropout_0,dropout,G1,target,test,3,23,NMS,0.9959640803148018,0.8111131697477536,17
+dropout_0__test__c3,dropout_0,dropout,G1,target,test,3,23,Robust Dyn-Dur,0.9781051357077994,0.4992639828617599,17
+dropout_0__test__c3,dropout_0,dropout,G1,target,test,3,23,Adaptive Trend-Deriv-Var,0.9999999999999999,1.0,17
+dropout_0__test__c3,dropout_0,dropout,G1,target,test,3,23,Isolation Forest,0.9971748562203612,0.8796885261281546,17
+dropout_0__test__c3,dropout_0,dropout,G1,target,test,3,23,Local-Vol Corridor Consensus,0.8791242054283119,0.1071960391076303,17
+missing_30__test__c1,missing_30,missing,G1,target,test,1,5,Median / MAD,0.6921140939597314,0.011363636363636364,4
+missing_30__test__c1,missing_30,missing,G1,target,test,1,5,AR,0.4169463087248322,0.009569377990430622,4
+missing_30__test__c1,missing_30,missing,G1,target,test,1,5,Quantile Thresholding,0.48406040268456374,0.006666666666666667,4
+missing_30__test__c1,missing_30,missing,G1,target,test,1,5,NMS,0.4186241610738255,0.009592326139088728,4
+missing_30__test__c1,missing_30,missing,G1,target,test,1,5,Robust Dyn-Dur,0.1476510067114094,0.006666666666666667,4
+missing_30__test__c1,missing_30,missing,G1,target,test,1,5,Adaptive Trend-Deriv-Var,0.24748322147651008,0.006666666666666667,4
+missing_30__test__c1,missing_30,missing,G1,target,test,1,5,Isolation Forest,0.3271812080536913,0.006666666666666667,4
+missing_30__test__c1,missing_30,missing,G1,target,test,1,5,Local-Vol Corridor Consensus,0.48783557046979864,0.008784364192752714,4
+missing_30__test__c1,missing_30,missing,G1,target,test,1,10,Median / MAD,0.7596964586846542,0.025362318840579712,7
+missing_30__test__c1,missing_30,missing,G1,target,test,1,10,AR,0.15261382799325462,0.011824324324324325,7
+missing_30__test__c1,missing_30,missing,G1,target,test,1,10,Quantile Thresholding,0.4806070826306914,0.011666666666666667,7
+missing_30__test__c1,missing_30,missing,G1,target,test,1,10,NMS,0.6922428330522766,0.025735294117647058,7
+missing_30__test__c1,missing_30,missing,G1,target,test,1,10,Robust Dyn-Dur,0.17284991568296798,0.011666666666666667,7
+missing_30__test__c1,missing_30,missing,G1,target,test,1,10,Adaptive Trend-Deriv-Var,0.24620573355817876,0.011666666666666667,7
+missing_30__test__c1,missing_30,missing,G1,target,test,1,10,Isolation Forest,0.41652613827993257,0.011666666666666667,7
+missing_30__test__c1,missing_30,missing,G1,target,test,1,10,Local-Vol Corridor Consensus,0.5910623946037099,0.025830258302583026,7
+missing_30__test__c1,missing_30,missing,G1,target,test,1,15,Median / MAD,,,0
+missing_30__test__c1,missing_30,missing,G1,target,test,1,15,AR,,,0
+missing_30__test__c1,missing_30,missing,G1,target,test,1,15,Quantile Thresholding,,,0
+missing_30__test__c1,missing_30,missing,G1,target,test,1,15,NMS,,,0
+missing_30__test__c1,missing_30,missing,G1,target,test,1,15,Robust Dyn-Dur,,,0
+missing_30__test__c1,missing_30,missing,G1,target,test,1,15,Adaptive Trend-Deriv-Var,,,0
+missing_30__test__c1,missing_30,missing,G1,target,test,1,15,Isolation Forest,,,0
+missing_30__test__c1,missing_30,missing,G1,target,test,1,15,Local-Vol Corridor Consensus,,,0
+missing_30__test__c1,missing_30,missing,G1,target,test,1,20,Median / MAD,0.8071672354948806,0.058333333333333334,14
+missing_30__test__c1,missing_30,missing,G1,target,test,1,20,AR,0.5947098976109215,0.046357615894039736,14
+missing_30__test__c1,missing_30,missing,G1,target,test,1,20,Quantile Thresholding,,,14
+missing_30__test__c1,missing_30,missing,G1,target,test,1,20,NMS,0.7090443686006827,0.059574468085106386,14
+missing_30__test__c1,missing_30,missing,G1,target,test,1,20,Robust Dyn-Dur,0.2354948805460751,0.023333333333333334,14
+missing_30__test__c1,missing_30,missing,G1,target,test,1,20,Adaptive Trend-Deriv-Var,0.3817649926864944,0.02256967990958139,14
+missing_30__test__c1,missing_30,missing,G1,target,test,1,20,Isolation Forest,0.6663822525597269,0.05054151624548736,14
+missing_30__test__c1,missing_30,missing,G1,target,test,1,20,Local-Vol Corridor Consensus,0.24573378839590443,0.023333333333333334,14
+missing_30__test__c1,missing_30,missing,G1,target,test,1,23,Median / MAD,0.8263069139966273,0.03286384976525822,7
+missing_30__test__c1,missing_30,missing,G1,target,test,1,23,AR,0.7925801011804385,0.04697986577181208,7
+missing_30__test__c1,missing_30,missing,G1,target,test,1,23,Quantile Thresholding,,,7
+missing_30__test__c1,missing_30,missing,G1,target,test,1,23,NMS,0.8836424957841484,0.07368421052631578,7
+missing_30__test__c1,missing_30,missing,G1,target,test,1,23,Robust Dyn-Dur,0.7900505902192243,0.05185185185185185,7
+missing_30__test__c1,missing_30,missing,G1,target,test,1,23,Adaptive Trend-Deriv-Var,0.8222115152975187,0.033092284406822166,7
+missing_30__test__c1,missing_30,missing,G1,target,test,1,23,Isolation Forest,0.8566610455311974,0.058823529411764705,7
+missing_30__test__c1,missing_30,missing,G1,target,test,1,23,Local-Vol Corridor Consensus,0.8414839797639123,0.03920264138871282,7
+missing_30__test__c3,missing_30,missing,G1,target,test,3,5,Median / MAD,,,0
+missing_30__test__c3,missing_30,missing,G1,target,test,3,5,AR,,,0
+missing_30__test__c3,missing_30,missing,G1,target,test,3,5,Quantile Thresholding,,,0
+missing_30__test__c3,missing_30,missing,G1,target,test,3,5,NMS,,,0
+missing_30__test__c3,missing_30,missing,G1,target,test,3,5,Robust Dyn-Dur,,,0
+missing_30__test__c3,missing_30,missing,G1,target,test,3,5,Adaptive Trend-Deriv-Var,,,0
+missing_30__test__c3,missing_30,missing,G1,target,test,3,5,Isolation Forest,,,0
+missing_30__test__c3,missing_30,missing,G1,target,test,3,5,Local-Vol Corridor Consensus,,,0
+missing_30__test__c3,missing_30,missing,G1,target,test,3,10,Median / MAD,0.21717171717171718,0.01,6
+missing_30__test__c3,missing_30,missing,G1,target,test,3,10,AR,0.1607744107744108,0.010084033613445379,6
+missing_30__test__c3,missing_30,missing,G1,target,test,3,10,Quantile Thresholding,,,6
+missing_30__test__c3,missing_30,missing,G1,target,test,3,10,NMS,0.1607744107744108,0.010084033613445379,6
+missing_30__test__c3,missing_30,missing,G1,target,test,3,10,Robust Dyn-Dur,0.218013468013468,0.01,6
+missing_30__test__c3,missing_30,missing,G1,target,test,3,10,Adaptive Trend-Deriv-Var,0.25757575757575757,0.01,6
+missing_30__test__c3,missing_30,missing,G1,target,test,3,10,Isolation Forest,0.32996632996632996,0.01,6
+missing_30__test__c3,missing_30,missing,G1,target,test,3,10,Local-Vol Corridor Consensus,0.20707070707070707,0.01,6
+missing_30__test__c3,missing_30,missing,G1,target,test,3,15,Median / MAD,0.31618887015177066,0.011666666666666667,7
+missing_30__test__c3,missing_30,missing,G1,target,test,3,15,AR,0.22344013490725123,0.011764705882352941,7
+missing_30__test__c3,missing_30,missing,G1,target,test,3,15,Quantile Thresholding,0.4991568296795953,0.011666666666666667,7
+missing_30__test__c3,missing_30,missing,G1,target,test,3,15,NMS,0.21500843170320405,0.011666666666666667,7
+missing_30__test__c3,missing_30,missing,G1,target,test,3,15,Robust Dyn-Dur,0.19260419176102142,0.009387220234628504,7
+missing_30__test__c3,missing_30,missing,G1,target,test,3,15,Adaptive Trend-Deriv-Var,0.2976391231028668,0.011666666666666667,7
+missing_30__test__c3,missing_30,missing,G1,target,test,3,15,Isolation Forest,0.2799325463743676,0.011666666666666667,7
+missing_30__test__c3,missing_30,missing,G1,target,test,3,15,Local-Vol Corridor Consensus,0.25463743676222594,0.010434216239687367,7
+missing_30__test__c3,missing_30,missing,G1,target,test,3,20,Median / MAD,0.7069565217391305,0.0748502994011976,25
+missing_30__test__c3,missing_30,missing,G1,target,test,3,20,AR,0.38608695652173913,0.0589622641509434,25
+missing_30__test__c3,missing_30,missing,G1,target,test,3,20,Quantile Thresholding,0.4756521739130435,0.041666666666666664,25
+missing_30__test__c3,missing_30,missing,G1,target,test,3,20,NMS,0.4260869565217391,0.06234413965087282,25
+missing_30__test__c3,missing_30,missing,G1,target,test,3,20,Robust Dyn-Dur,0.10695652173913045,0.041666666666666664,25
+missing_30__test__c3,missing_30,missing,G1,target,test,3,20,Adaptive Trend-Deriv-Var,0.22737391304347832,0.039059234106772305,25
+missing_30__test__c3,missing_30,missing,G1,target,test,3,20,Isolation Forest,0.2834782608695652,0.041666666666666664,25
+missing_30__test__c3,missing_30,missing,G1,target,test,3,20,Local-Vol Corridor Consensus,0.20695652173913043,0.041666666666666664,25
+missing_30__test__c3,missing_30,missing,G1,target,test,3,23,Median / MAD,0.627318718381113,0.01891891891891892,7
+missing_30__test__c3,missing_30,missing,G1,target,test,3,23,AR,0.3178752107925801,0.015184381778741865,7
+missing_30__test__c3,missing_30,missing,G1,target,test,3,23,Quantile Thresholding,,,7
+missing_30__test__c3,missing_30,missing,G1,target,test,3,23,NMS,0.31618887015177066,0.015151515151515152,7
+missing_30__test__c3,missing_30,missing,G1,target,test,3,23,Robust Dyn-Dur,0.15008431703204045,0.011666666666666667,7
+missing_30__test__c3,missing_30,missing,G1,target,test,3,23,Adaptive Trend-Deriv-Var,0.23693086003372682,0.011666666666666667,7
+missing_30__test__c3,missing_30,missing,G1,target,test,3,23,Isolation Forest,0.25379426644182124,0.011666666666666667,7
+missing_30__test__c3,missing_30,missing,G1,target,test,3,23,Local-Vol Corridor Consensus,0.23271500843170323,0.011666666666666667,7
+missing_120__test__c1,missing_120,missing,G1,target,test,1,5,Median / MAD,0.23076923076923078,0.09,54
+missing_120__test__c1,missing_120,missing,G1,target,test,1,5,AR,0.17582417582417587,0.09137055837563451,54
+missing_120__test__c1,missing_120,missing,G1,target,test,1,5,Quantile Thresholding,0.4826007326007326,0.09,54
+missing_120__test__c1,missing_120,missing,G1,target,test,1,5,NMS,0.17399267399267399,0.09121621621621621,54
+missing_120__test__c1,missing_120,missing,G1,target,test,1,5,Robust Dyn-Dur,0.24123253289919955,0.07571969939365036,54
+missing_120__test__c1,missing_120,missing,G1,target,test,1,5,Adaptive Trend-Deriv-Var,0.40869624202957533,0.07510823911208984,54
+missing_120__test__c1,missing_120,missing,G1,target,test,1,5,Isolation Forest,0.326007326007326,0.09,54
+missing_120__test__c1,missing_120,missing,G1,target,test,1,5,Local-Vol Corridor Consensus,0.21182675349342014,0.07984993013730367,54
+missing_120__test__c1,missing_120,missing,G1,target,test,1,10,Median / MAD,0.29086115992970124,0.051666666666666666,31
+missing_120__test__c1,missing_120,missing,G1,target,test,1,10,AR,0.2460456942003515,0.052364864864864864,31
+missing_120__test__c1,missing_120,missing,G1,target,test,1,10,Quantile Thresholding,0.4859402460456942,0.051666666666666666,31
+missing_120__test__c1,missing_120,missing,G1,target,test,1,10,NMS,0.24077328646748686,0.052100840336134456,31
+missing_120__test__c1,missing_120,missing,G1,target,test,1,10,Robust Dyn-Dur,0.22495606326889278,0.04728805168771867,31
+missing_120__test__c1,missing_120,missing,G1,target,test,1,10,Adaptive Trend-Deriv-Var,0.3203979817449969,0.044801724220866826,31
+missing_120__test__c1,missing_120,missing,G1,target,test,1,10,Isolation Forest,0.2557117750439367,0.051666666666666666,31
+missing_120__test__c1,missing_120,missing,G1,target,test,1,10,Local-Vol Corridor Consensus,0.23405521854980438,0.050103391232423494,31
+missing_120__test__c1,missing_120,missing,G1,target,test,1,15,Median / MAD,0.22193436960276336,0.035,21
+missing_120__test__c1,missing_120,missing,G1,target,test,1,15,AR,0.17012089810017267,0.03529411764705882,21
+missing_120__test__c1,missing_120,missing,G1,target,test,1,15,Quantile Thresholding,,,21
+missing_120__test__c1,missing_120,missing,G1,target,test,1,15,NMS,0.1632124352331606,0.035058430717863104,21
+missing_120__test__c1,missing_120,missing,G1,target,test,1,15,Robust Dyn-Dur,0.4214162348877375,0.031363975589518776,21
+missing_120__test__c1,missing_120,missing,G1,target,test,1,15,Adaptive Trend-Deriv-Var,0.5796529319845382,0.038492496671817575,21
+missing_120__test__c1,missing_120,missing,G1,target,test,1,15,Isolation Forest,0.35837651122625214,0.035,21
+missing_120__test__c1,missing_120,missing,G1,target,test,1,15,Local-Vol Corridor Consensus,0.4563697672505963,0.029865049502515374,21
+missing_120__test__c1,missing_120,missing,G1,target,test,1,20,Median / MAD,0.7706237424547284,0.31212121212121213,103
+missing_120__test__c1,missing_120,missing,G1,target,test,1,20,AR,0.5543259557344065,0.27034120734908135,103
+missing_120__test__c1,missing_120,missing,G1,target,test,1,20,Quantile Thresholding,0.49899396378269617,0.17166666666666666,103
+missing_120__test__c1,missing_120,missing,G1,target,test,1,20,NMS,0.5583501006036218,0.2717678100263852,103
+missing_120__test__c1,missing_120,missing,G1,target,test,1,20,Robust Dyn-Dur,0.29123283389658333,0.15243579256593398,103
+missing_120__test__c1,missing_120,missing,G1,target,test,1,20,Adaptive Trend-Deriv-Var,0.36515207751362544,0.15677829769688714,103
+missing_120__test__c1,missing_120,missing,G1,target,test,1,20,Isolation Forest,0.386317907444668,0.17166666666666666,103
+missing_120__test__c1,missing_120,missing,G1,target,test,1,20,Local-Vol Corridor Consensus,0.16398390342052316,0.17166666666666666,103
+missing_120__test__c1,missing_120,missing,G1,target,test,1,23,Median / MAD,0.8046875,0.3055555555555556,88
+missing_120__test__c1,missing_120,missing,G1,target,test,1,23,AR,0.654296875,0.2716049382716049,88
+missing_120__test__c1,missing_120,missing,G1,target,test,1,23,Quantile Thresholding,,,88
+missing_120__test__c1,missing_120,missing,G1,target,test,1,23,NMS,0.736328125,0.3120567375886525,88
+missing_120__test__c1,missing_120,missing,G1,target,test,1,23,Robust Dyn-Dur,0.271484375,0.14666666666666667,88
+missing_120__test__c1,missing_120,missing,G1,target,test,1,23,Adaptive Trend-Deriv-Var,0.3213556463068182,0.14382116620752985,88
+missing_120__test__c1,missing_120,missing,G1,target,test,1,23,Isolation Forest,0.4013671875,0.14666666666666667,88
+missing_120__test__c1,missing_120,missing,G1,target,test,1,23,Local-Vol Corridor Consensus,0.3349609375,0.14666666666666667,88
+missing_120__test__c3,missing_120,missing,G1,target,test,3,5,Median / MAD,0.30876494023904383,0.16333333333333333,98
+missing_120__test__c3,missing_120,missing,G1,target,test,3,5,AR,0.23804780876494025,0.16666666666666666,98
+missing_120__test__c3,missing_120,missing,G1,target,test,3,5,Quantile Thresholding,0.49800796812749004,0.16333333333333333,98
+missing_120__test__c3,missing_120,missing,G1,target,test,3,5,NMS,0.2260956175298805,0.16498316498316498,98
+missing_120__test__c3,missing_120,missing,G1,target,test,3,5,Robust Dyn-Dur,0.13645418326693226,0.16333333333333333,98
+missing_120__test__c3,missing_120,missing,G1,target,test,3,5,Adaptive Trend-Deriv-Var,0.3237051792828685,0.16333333333333333,98
+missing_120__test__c3,missing_120,missing,G1,target,test,3,5,Isolation Forest,0.2689243027888446,0.16333333333333333,98
+missing_120__test__c3,missing_120,missing,G1,target,test,3,5,Local-Vol Corridor Consensus,0.1892430278884462,0.16333333333333333,98
+missing_120__test__c3,missing_120,missing,G1,target,test,3,10,Median / MAD,0.7173507462686567,0.17438692098092642,64
+missing_120__test__c3,missing_120,missing,G1,target,test,3,10,AR,0.48600746268656714,0.15165876777251186,64
+missing_120__test__c3,missing_120,missing,G1,target,test,3,10,Quantile Thresholding,,,64
+missing_120__test__c3,missing_120,missing,G1,target,test,3,10,NMS,0.5195895522388059,0.15841584158415842,64
+missing_120__test__c3,missing_120,missing,G1,target,test,3,10,Robust Dyn-Dur,0.2164179104477612,0.10666666666666667,64
+missing_120__test__c3,missing_120,missing,G1,target,test,3,10,Adaptive Trend-Deriv-Var,0.2770376632462687,0.10390785407500525,64
+missing_120__test__c3,missing_120,missing,G1,target,test,3,10,Isolation Forest,0.35261194029850745,0.10666666666666667,64
+missing_120__test__c3,missing_120,missing,G1,target,test,3,10,Local-Vol Corridor Consensus,0.3199626865671642,0.10666666666666667,64
+missing_120__test__c3,missing_120,missing,G1,target,test,3,15,Median / MAD,0.32608695652173914,0.041666666666666664,25
+missing_120__test__c3,missing_120,missing,G1,target,test,3,15,AR,0.26782608695652177,0.04208754208754209,25
+missing_120__test__c3,missing_120,missing,G1,target,test,3,15,Quantile Thresholding,0.4991304347826087,0.041666666666666664,25
+missing_120__test__c3,missing_120,missing,G1,target,test,3,15,NMS,0.25913043478260867,0.041736227045075125,25
+missing_120__test__c3,missing_120,missing,G1,target,test,3,15,Robust Dyn-Dur,0.2173913043478261,0.041666666666666664,25
+missing_120__test__c3,missing_120,missing,G1,target,test,3,15,Adaptive Trend-Deriv-Var,0.30695652173913046,0.041666666666666664,25
+missing_120__test__c3,missing_120,missing,G1,target,test,3,15,Isolation Forest,0.2973913043478261,0.041666666666666664,25
+missing_120__test__c3,missing_120,missing,G1,target,test,3,15,Local-Vol Corridor Consensus,0.2569391304347826,0.04013745704467353,25
+missing_120__test__c3,missing_120,missing,G1,target,test,3,20,Median / MAD,0.17885375494071148,0.15666666666666668,94
+missing_120__test__c3,missing_120,missing,G1,target,test,3,20,AR,0.2984189723320158,0.188,94
+missing_120__test__c3,missing_120,missing,G1,target,test,3,20,Quantile Thresholding,0.4723320158102767,0.15666666666666668,94
+missing_120__test__c3,missing_120,missing,G1,target,test,3,20,NMS,0.10276679841897235,0.15692821368948248,94
+missing_120__test__c3,missing_120,missing,G1,target,test,3,20,Robust Dyn-Dur,0.1119544193087209,0.15029633372020285,94
+missing_120__test__c3,missing_120,missing,G1,target,test,3,20,Adaptive Trend-Deriv-Var,0.20553359683794464,0.15666666666666668,94
+missing_120__test__c3,missing_120,missing,G1,target,test,3,20,Isolation Forest,0.2608695652173913,0.15666666666666668,94
+missing_120__test__c3,missing_120,missing,G1,target,test,3,20,Local-Vol Corridor Consensus,0.20229585400723235,0.15187629568872266,94
+missing_120__test__c3,missing_120,missing,G1,target,test,3,23,Median / MAD,0.22443181818181818,0.12,72
+missing_120__test__c3,missing_120,missing,G1,target,test,3,23,AR,0.16193181818181823,0.12100840336134454,72
+missing_120__test__c3,missing_120,missing,G1,target,test,3,23,Quantile Thresholding,,,72
+missing_120__test__c3,missing_120,missing,G1,target,test,3,23,NMS,0.15246212121212122,0.12,72
+missing_120__test__c3,missing_120,missing,G1,target,test,3,23,Robust Dyn-Dur,0.24129313973063973,0.1034419055654069,72
+missing_120__test__c3,missing_120,missing,G1,target,test,3,23,Adaptive Trend-Deriv-Var,0.29450757575757575,0.12,72
+missing_120__test__c3,missing_120,missing,G1,target,test,3,23,Isolation Forest,0.2755681818181818,0.12,72
+missing_120__test__c3,missing_120,missing,G1,target,test,3,23,Local-Vol Corridor Consensus,0.21967066498316495,0.1183843954248366,72
+noise_sd1__test__c1,noise_sd1,noise,G1,target,test,1,5,Median / MAD,0.6849990287490288,0.4400834975138381,132
+noise_sd1__test__c1,noise_sd1,noise,G1,target,test,1,5,AR,0.8879985754985754,0.7510865908832698,132
+noise_sd1__test__c1,noise_sd1,noise,G1,target,test,1,5,Quantile Thresholding,0.5454545454545454,0.2909090909090909,132
+noise_sd1__test__c1,noise_sd1,noise,G1,target,test,1,5,NMS,0.8767158767158767,0.7351694341125258,132
+noise_sd1__test__c1,noise_sd1,noise,G1,target,test,1,5,Robust Dyn-Dur,0.8673837736337736,0.7077385830415348,132
+noise_sd1__test__c1,noise_sd1,noise,G1,target,test,1,5,Adaptive Trend-Deriv-Var,0.913275382025382,0.7374250543056666,132
+noise_sd1__test__c1,noise_sd1,noise,G1,target,test,1,5,Isolation Forest,0.8769020331520332,0.7175790796261843,132
+noise_sd1__test__c1,noise_sd1,noise,G1,target,test,1,5,Local-Vol Corridor Consensus,0.8446807821807822,0.6214636243480433,132
+noise_sd1__test__c1,noise_sd1,noise,G1,target,test,1,10,Median / MAD,0.7362777530900771,0.42195912614517267,129
+noise_sd1__test__c1,noise_sd1,noise,G1,target,test,1,10,AR,0.9515956483813097,0.8838918836153224,129
+noise_sd1__test__c1,noise_sd1,noise,G1,target,test,1,10,Quantile Thresholding,0.5465116279069767,0.2880232558139535,129
+noise_sd1__test__c1,noise_sd1,noise,G1,target,test,1,10,NMS,0.9435803749238796,0.8402918535178332,129
+noise_sd1__test__c1,noise_sd1,noise,G1,target,test,1,10,Robust Dyn-Dur,0.8833588439572738,0.7358426806331352,129
+noise_sd1__test__c1,noise_sd1,noise,G1,target,test,1,10,Adaptive Trend-Deriv-Var,0.9030267120920357,0.6868666521512379,129
+noise_sd1__test__c1,noise_sd1,noise,G1,target,test,1,10,Isolation Forest,0.9207853980480258,0.7598867269220064,129
+noise_sd1__test__c1,noise_sd1,noise,G1,target,test,1,10,Local-Vol Corridor Consensus,0.9080136276107243,0.7210408249309127,129
+noise_sd1__test__c1,noise_sd1,noise,G1,target,test,1,15,Median / MAD,0.7102736842105263,0.47395238095238096,125
+noise_sd1__test__c1,noise_sd1,noise,G1,target,test,1,15,AR,0.9404463157894736,0.8372654263391831,125
+noise_sd1__test__c1,noise_sd1,noise,G1,target,test,1,15,Quantile Thresholding,0.648,0.44266666666666665,125
+noise_sd1__test__c1,noise_sd1,noise,G1,target,test,1,15,NMS,0.9340294736842105,0.8514416297305579,125
+noise_sd1__test__c1,noise_sd1,noise,G1,target,test,1,15,Robust Dyn-Dur,0.902357894736842,0.7346226739134639,125
+noise_sd1__test__c1,noise_sd1,noise,G1,target,test,1,15,Adaptive Trend-Deriv-Var,0.93424,0.7881887387368477,125
+noise_sd1__test__c1,noise_sd1,noise,G1,target,test,1,15,Isolation Forest,0.9136842105263157,0.7721024466669937,125
+noise_sd1__test__c1,noise_sd1,noise,G1,target,test,1,15,Local-Vol Corridor Consensus,0.9201094736842106,0.7789137225479833,125
+noise_sd1__test__c1,noise_sd1,noise,G1,target,test,1,20,Median / MAD,0.7922036241544462,0.5397332924109745,129
+noise_sd1__test__c1,noise_sd1,noise,G1,target,test,1,20,AR,0.92997745190013,0.8596527228282074,129
+noise_sd1__test__c1,noise_sd1,noise,G1,target,test,1,20,Quantile Thresholding,0.5581395348837209,0.3062790697674419,129
+noise_sd1__test__c1,noise_sd1,noise,G1,target,test,1,20,NMS,0.9071330996231012,0.8373822568107201,129
+noise_sd1__test__c1,noise_sd1,noise,G1,target,test,1,20,Robust Dyn-Dur,0.9167283859181357,0.7770238886600835,129
+noise_sd1__test__c1,noise_sd1,noise,G1,target,test,1,20,Adaptive Trend-Deriv-Var,0.932240491120657,0.8648399956590658,129
+noise_sd1__test__c1,noise_sd1,noise,G1,target,test,1,20,Isolation Forest,0.9361164601129051,0.7937639620789332,129
+noise_sd1__test__c1,noise_sd1,noise,G1,target,test,1,20,Local-Vol Corridor Consensus,0.9526489902730461,0.8644900648671416,129
+noise_sd1__test__c1,noise_sd1,noise,G1,target,test,1,23,Median / MAD,0.8181770833333334,0.539142685851319,120
+noise_sd1__test__c1,noise_sd1,noise,G1,target,test,1,23,AR,0.9247829861111111,0.8472466642884463,120
+noise_sd1__test__c1,noise_sd1,noise,G1,target,test,1,23,Quantile Thresholding,0.6416666666666666,0.42666666666666664,120
+noise_sd1__test__c1,noise_sd1,noise,G1,target,test,1,23,NMS,0.9237586805555557,0.8487624667770913,120
+noise_sd1__test__c1,noise_sd1,noise,G1,target,test,1,23,Robust Dyn-Dur,0.9301996527777777,0.7794905573564758,120
+noise_sd1__test__c1,noise_sd1,noise,G1,target,test,1,23,Adaptive Trend-Deriv-Var,0.931935763888889,0.8168801986204024,120
+noise_sd1__test__c1,noise_sd1,noise,G1,target,test,1,23,Isolation Forest,0.93359375,0.7767729463335026,120
+noise_sd1__test__c1,noise_sd1,noise,G1,target,test,1,23,Local-Vol Corridor Consensus,0.9428819444444445,0.8372717360606892,120
+noise_sd1__test__c3,noise_sd1,noise,G1,target,test,3,5,Median / MAD,0.7225538742904467,0.3988591740124462,121
+noise_sd1__test__c3,noise_sd1,noise,G1,target,test,3,5,AR,0.9003002122189825,0.7997580407129696,121
+noise_sd1__test__c3,noise_sd1,noise,G1,target,test,3,5,Quantile Thresholding,0.5413223140495868,0.26764462809917355,121
+noise_sd1__test__c3,noise_sd1,noise,G1,target,test,3,5,NMS,0.8847892475715593,0.7696538554406702,121
+noise_sd1__test__c3,noise_sd1,noise,G1,target,test,3,5,Robust Dyn-Dur,0.8451836643144292,0.6479434030166391,121
+noise_sd1__test__c3,noise_sd1,noise,G1,target,test,3,5,Adaptive Trend-Deriv-Var,0.8820804361703964,0.6500789117947492,121
+noise_sd1__test__c3,noise_sd1,noise,G1,target,test,3,5,Isolation Forest,0.8754550630618196,0.6899310105354309,121
+noise_sd1__test__c3,noise_sd1,noise,G1,target,test,3,5,Local-Vol Corridor Consensus,0.869528459773288,0.6654546059160205,121
+noise_sd1__test__c3,noise_sd1,noise,G1,target,test,3,10,Median / MAD,0.7565865525630187,0.5837514201064801,121
+noise_sd1__test__c3,noise_sd1,noise,G1,target,test,3,10,AR,0.9360668748598148,0.8542197124504606,121
+noise_sd1__test__c3,noise_sd1,noise,G1,target,test,3,10,Quantile Thresholding,0.5826446280991735,0.33362258953168045,121
+noise_sd1__test__c3,noise_sd1,noise,G1,target,test,3,10,NMS,0.9368260321951726,0.8667050717537107,121
+noise_sd1__test__c3,noise_sd1,noise,G1,target,test,3,10,Robust Dyn-Dur,0.9033368415604134,0.7176303135293791,121
+noise_sd1__test__c3,noise_sd1,noise,G1,target,test,3,10,Adaptive Trend-Deriv-Var,0.9378094860159769,0.7492930691687394,121
+noise_sd1__test__c3,noise_sd1,noise,G1,target,test,3,10,Isolation Forest,0.9410704118428543,0.8067552380658289,121
+noise_sd1__test__c3,noise_sd1,noise,G1,target,test,3,10,Local-Vol Corridor Consensus,0.9347901102503494,0.8376551793802015,121
+noise_sd1__test__c3,noise_sd1,noise,G1,target,test,3,15,Median / MAD,0.7823686647216059,0.5291723962312197,119
+noise_sd1__test__c3,noise_sd1,noise,G1,target,test,3,15,AR,0.9126557067733538,0.8165723925699624,119
+noise_sd1__test__c3,noise_sd1,noise,G1,target,test,3,15,Quantile Thresholding,0.6628697216932511,0.453921568627451,119
+noise_sd1__test__c3,noise_sd1,noise,G1,target,test,3,15,NMS,0.8906951554010378,0.7940635002094685,119
+noise_sd1__test__c3,noise_sd1,noise,G1,target,test,3,15,Robust Dyn-Dur,0.9156169744405038,0.7979941241818567,119
+noise_sd1__test__c3,noise_sd1,noise,G1,target,test,3,15,Adaptive Trend-Deriv-Var,0.9141581788640611,0.7432828699584231,119
+noise_sd1__test__c3,noise_sd1,noise,G1,target,test,3,15,Isolation Forest,0.9221422456716575,0.8170990410203118,119
+noise_sd1__test__c3,noise_sd1,noise,G1,target,test,3,15,Local-Vol Corridor Consensus,0.8980764863117805,0.7612427289471947,119
+noise_sd1__test__c3,noise_sd1,noise,G1,target,test,3,20,Median / MAD,0.7536910752118644,0.5045137285358345,128
+noise_sd1__test__c3,noise_sd1,noise,G1,target,test,3,20,AR,0.8813062764830507,0.7755494893909187,128
+noise_sd1__test__c3,noise_sd1,noise,G1,target,test,3,20,Quantile Thresholding,0.5859375,0.34854166666666664,128
+noise_sd1__test__c3,noise_sd1,noise,G1,target,test,3,20,NMS,0.8790883209745762,0.7717542859204929,128
+noise_sd1__test__c3,noise_sd1,noise,G1,target,test,3,20,Robust Dyn-Dur,0.8686109639830508,0.670501757910108,128
+noise_sd1__test__c3,noise_sd1,noise,G1,target,test,3,20,Adaptive Trend-Deriv-Var,0.8746027542372882,0.6803640809337095,128
+noise_sd1__test__c3,noise_sd1,noise,G1,target,test,3,20,Isolation Forest,0.8971795550847457,0.7583736535528032,128
+noise_sd1__test__c3,noise_sd1,noise,G1,target,test,3,20,Local-Vol Corridor Consensus,0.882026284427966,0.6975050486110845,128
+noise_sd1__test__c3,noise_sd1,noise,G1,target,test,3,23,Median / MAD,0.6689784163135593,0.3609613747605874,128
+noise_sd1__test__c3,noise_sd1,noise,G1,target,test,3,23,AR,0.9104376324152542,0.8152344190287315,128
+noise_sd1__test__c3,noise_sd1,noise,G1,target,test,3,23,Quantile Thresholding,0.58984375,0.35468750000000004,128
+noise_sd1__test__c3,noise_sd1,noise,G1,target,test,3,23,NMS,0.8919326006355931,0.8092974077270536,128
+noise_sd1__test__c3,noise_sd1,noise,G1,target,test,3,23,Robust Dyn-Dur,0.8970388638771186,0.7248649700917582,128
+noise_sd1__test__c3,noise_sd1,noise,G1,target,test,3,23,Adaptive Trend-Deriv-Var,0.9207908501059322,0.8006448135104036,128
+noise_sd1__test__c3,noise_sd1,noise,G1,target,test,3,23,Isolation Forest,0.9250860699152542,0.7764562559757842,128
+noise_sd1__test__c3,noise_sd1,noise,G1,target,test,3,23,Local-Vol Corridor Consensus,0.9451387049788136,0.8261054789372493,128
+noise_sd2__test__c1,noise_sd2,noise,G1,target,test,1,5,Median / MAD,0.8192336330832236,0.6956816630907225,158
+noise_sd2__test__c1,noise_sd2,noise,G1,target,test,1,5,AR,0.9123947534223036,0.8750482548383192,158
+noise_sd2__test__c1,noise_sd2,noise,G1,target,test,1,5,Quantile Thresholding,0.6107594936708861,0.4265189873417721,158
+noise_sd2__test__c1,noise_sd2,noise,G1,target,test,1,5,NMS,0.9067243255627471,0.8632511060002153,158
+noise_sd2__test__c1,noise_sd2,noise,G1,target,test,1,5,Robust Dyn-Dur,0.9765307291368348,0.9260815727548746,158
+noise_sd2__test__c1,noise_sd2,noise,G1,target,test,1,5,Adaptive Trend-Deriv-Var,0.9193825534108482,0.858798639996401,158
+noise_sd2__test__c1,noise_sd2,noise,G1,target,test,1,5,Isolation Forest,0.9484434961910763,0.8963580312900262,158
+noise_sd2__test__c1,noise_sd2,noise,G1,target,test,1,5,Local-Vol Corridor Consensus,0.8988558909444985,0.8042999425862031,158
+noise_sd2__test__c1,noise_sd2,noise,G1,target,test,1,10,Median / MAD,0.8058640198789853,0.6532146399535235,163
+noise_sd2__test__c1,noise_sd2,noise,G1,target,test,1,10,AR,0.9095758869031743,0.8703172545784122,163
+noise_sd2__test__c1,noise_sd2,noise,G1,target,test,1,10,Quantile Thresholding,0.6134969325153374,0.43699386503067483,163
+noise_sd2__test__c1,noise_sd2,noise,G1,target,test,1,10,NMS,0.8937260462439106,0.8493182642225581,163
+noise_sd2__test__c1,noise_sd2,noise,G1,target,test,1,10,Robust Dyn-Dur,0.9358565792983392,0.8567341482904459,163
+noise_sd2__test__c1,noise_sd2,noise,G1,target,test,1,10,Adaptive Trend-Deriv-Var,0.8775603318779746,0.8160001597492521,163
+noise_sd2__test__c1,noise_sd2,noise,G1,target,test,1,10,Isolation Forest,0.9362847636562732,0.8684065316138354,163
+noise_sd2__test__c1,noise_sd2,noise,G1,target,test,1,10,Local-Vol Corridor Consensus,0.9177815838609594,0.8251961604040466,163
+noise_sd2__test__c1,noise_sd2,noise,G1,target,test,1,15,Median / MAD,0.7796930114638447,0.6661411789385357,168
+noise_sd2__test__c1,noise_sd2,noise,G1,target,test,1,15,AR,0.8965222663139328,0.8770314667177541,168
+noise_sd2__test__c1,noise_sd2,noise,G1,target,test,1,15,Quantile Thresholding,0.5982142857142857,0.4214285714285715,168
+noise_sd2__test__c1,noise_sd2,noise,G1,target,test,1,15,NMS,0.8994571208112876,0.8827365510320864,168
+noise_sd2__test__c1,noise_sd2,noise,G1,target,test,1,15,Robust Dyn-Dur,0.9474619708994709,0.853431166264402,168
+noise_sd2__test__c1,noise_sd2,noise,G1,target,test,1,15,Adaptive Trend-Deriv-Var,0.9506655092592593,0.906136591158601,168
+noise_sd2__test__c1,noise_sd2,noise,G1,target,test,1,15,Isolation Forest,0.9674823633156966,0.9253126521226307,168
+noise_sd2__test__c1,noise_sd2,noise,G1,target,test,1,15,Local-Vol Corridor Consensus,0.933586860670194,0.8576797140377403,168
+noise_sd2__test__c1,noise_sd2,noise,G1,target,test,1,20,Median / MAD,0.8913235883890417,0.7790282707516034,167
+noise_sd2__test__c1,noise_sd2,noise,G1,target,test,1,20,AR,0.9371050047710584,0.9017840573181323,167
+noise_sd2__test__c1,noise_sd2,noise,G1,target,test,1,20,Quantile Thresholding,0.5958083832335329,0.41661676646706586,167
+noise_sd2__test__c1,noise_sd2,noise,G1,target,test,1,20,NMS,0.9481406701608331,0.9162931718133072,167
+noise_sd2__test__c1,noise_sd2,noise,G1,target,test,1,20,Robust Dyn-Dur,0.9475736748212582,0.877211382982025,167
+noise_sd2__test__c1,noise_sd2,noise,G1,target,test,1,20,Adaptive Trend-Deriv-Var,0.9655446612548575,0.9368685500028417,167
+noise_sd2__test__c1,noise_sd2,noise,G1,target,test,1,20,Isolation Forest,0.9624953326603144,0.9165169288054862,167
+noise_sd2__test__c1,noise_sd2,noise,G1,target,test,1,20,Local-Vol Corridor Consensus,0.9435839637122982,0.8746814442079155,167
+noise_sd2__test__c1,noise_sd2,noise,G1,target,test,1,23,Median / MAD,0.9011789772727272,0.8187845849802373,160
+noise_sd2__test__c1,noise_sd2,noise,G1,target,test,1,23,AR,0.9684659090909092,0.9487968254760062,160
+noise_sd2__test__c1,noise_sd2,noise,G1,target,test,1,23,Quantile Thresholding,0.59375,0.4041666666666667,160
+noise_sd2__test__c1,noise_sd2,noise,G1,target,test,1,23,NMS,0.9575568181818183,0.9316739193370607,160
+noise_sd2__test__c1,noise_sd2,noise,G1,target,test,1,23,Robust Dyn-Dur,0.95109375,0.8606893428515663,160
+noise_sd2__test__c1,noise_sd2,noise,G1,target,test,1,23,Adaptive Trend-Deriv-Var,0.9438849431818181,0.8938446002678107,160
+noise_sd2__test__c1,noise_sd2,noise,G1,target,test,1,23,Isolation Forest,0.972088068181818,0.9131928838354209,160
+noise_sd2__test__c1,noise_sd2,noise,G1,target,test,1,23,Local-Vol Corridor Consensus,0.9689488636363637,0.9328453299504067,160
+noise_sd2__test__c3,noise_sd2,noise,G1,target,test,3,5,Median / MAD,0.8554516054516055,0.7108062488849964,156
+noise_sd2__test__c3,noise_sd2,noise,G1,target,test,3,5,AR,0.9187889812889812,0.8883665527461673,156
+noise_sd2__test__c3,noise_sd2,noise,G1,target,test,3,5,Quantile Thresholding,0.6057692307692307,0.41653846153846147,156
+noise_sd2__test__c3,noise_sd2,noise,G1,target,test,3,5,NMS,0.9227592977592978,0.8808839493963455,156
+noise_sd2__test__c3,noise_sd2,noise,G1,target,test,3,5,Robust Dyn-Dur,0.9306421806421806,0.8516029330481465,156
+noise_sd2__test__c3,noise_sd2,noise,G1,target,test,3,5,Adaptive Trend-Deriv-Var,0.947757854007854,0.8884026653903436,156
+noise_sd2__test__c3,noise_sd2,noise,G1,target,test,3,5,Isolation Forest,0.9513600138600138,0.891213839011888,156
+noise_sd2__test__c3,noise_sd2,noise,G1,target,test,3,5,Local-Vol Corridor Consensus,0.9010885885885886,0.8133258641008813,156
+noise_sd2__test__c3,noise_sd2,noise,G1,target,test,3,10,Median / MAD,0.8145068145068145,0.7219674421854259,156
+noise_sd2__test__c3,noise_sd2,noise,G1,target,test,3,10,AR,0.9422427234927235,0.9076040283382376,156
+noise_sd2__test__c3,noise_sd2,noise,G1,target,test,3,10,Quantile Thresholding,0.6378205128205128,0.46397435897435896,156
+noise_sd2__test__c3,noise_sd2,noise,G1,target,test,3,10,NMS,0.9189983252483253,0.8955534408879696,156
+noise_sd2__test__c3,noise_sd2,noise,G1,target,test,3,10,Robust Dyn-Dur,0.9271194271194271,0.8150901393274395,156
+noise_sd2__test__c3,noise_sd2,noise,G1,target,test,3,10,Adaptive Trend-Deriv-Var,0.9684395934395934,0.925840557356543,156
+noise_sd2__test__c3,noise_sd2,noise,G1,target,test,3,10,Isolation Forest,0.9504937629937631,0.8822747391374426,156
+noise_sd2__test__c3,noise_sd2,noise,G1,target,test,3,10,Local-Vol Corridor Consensus,0.9334719334719335,0.8646743388169058,156
+noise_sd2__test__c3,noise_sd2,noise,G1,target,test,3,15,Median / MAD,0.8625263515329873,0.7406486803487456,161
+noise_sd2__test__c3,noise_sd2,noise,G1,target,test,3,15,AR,0.9352282856293949,0.89873254026418,161
+noise_sd2__test__c3,noise_sd2,noise,G1,target,test,3,15,Quantile Thresholding,0.6335403726708074,0.46374741200828157,161
+noise_sd2__test__c3,noise_sd2,noise,G1,target,test,3,15,NMS,0.9281540485858601,0.8916086160926824,161
+noise_sd2__test__c3,noise_sd2,noise,G1,target,test,3,15,Robust Dyn-Dur,0.9355324778222669,0.8605394405077238,161
+noise_sd2__test__c3,noise_sd2,noise,G1,target,test,3,15,Adaptive Trend-Deriv-Var,0.9298164942910907,0.8697937885539571,161
+noise_sd2__test__c3,noise_sd2,noise,G1,target,test,3,15,Isolation Forest,0.9470847069143593,0.8856218203206195,161
+noise_sd2__test__c3,noise_sd2,noise,G1,target,test,3,15,Local-Vol Corridor Consensus,0.9029414677627018,0.8239429376964289,161
+noise_sd2__test__c3,noise_sd2,noise,G1,target,test,3,20,Median / MAD,0.8231154117122687,0.665744840068219,157
+noise_sd2__test__c3,noise_sd2,noise,G1,target,test,3,20,AR,0.888197150292591,0.8388112568772209,157
+noise_sd2__test__c3,noise_sd2,noise,G1,target,test,3,20,Quantile Thresholding,0.6019108280254777,0.41215498938428874,157
+noise_sd2__test__c3,noise_sd2,noise,G1,target,test,3,20,NMS,0.8967376457563515,0.8331435579588369,157
+noise_sd2__test__c3,noise_sd2,noise,G1,target,test,3,20,Robust Dyn-Dur,0.970381446708171,0.9116048218715944,157
+noise_sd2__test__c3,noise_sd2,noise,G1,target,test,3,20,Adaptive Trend-Deriv-Var,0.9319995399059683,0.855018361238656,157
+noise_sd2__test__c3,noise_sd2,noise,G1,target,test,3,20,Isolation Forest,0.929447455823784,0.8638143734028301,157
+noise_sd2__test__c3,noise_sd2,noise,G1,target,test,3,20,Local-Vol Corridor Consensus,0.9020215381518598,0.8047008488740243,157
+noise_sd2__test__c3,noise_sd2,noise,G1,target,test,3,23,Median / MAD,0.7839931153184166,0.6273703751257196,166
+noise_sd2__test__c3,noise_sd2,noise,G1,target,test,3,23,AR,0.935310365887513,0.9100954022368377,166
+noise_sd2__test__c3,noise_sd2,noise,G1,target,test,3,23,Quantile Thresholding,0.6114457831325302,0.43789156626506026,166
+noise_sd2__test__c3,noise_sd2,noise,G1,target,test,3,23,NMS,0.901011881627894,0.8706643446578748,166
+noise_sd2__test__c3,noise_sd2,noise,G1,target,test,3,23,Robust Dyn-Dur,0.9797207262228638,0.9444702500031125,166
+noise_sd2__test__c3,noise_sd2,noise,G1,target,test,3,23,Adaptive Trend-Deriv-Var,0.9474140802842708,0.9063841762687492,166
+noise_sd2__test__c3,noise_sd2,noise,G1,target,test,3,23,Isolation Forest,0.9532160901671201,0.9060638735510795,166
+noise_sd2__test__c3,noise_sd2,noise,G1,target,test,3,23,Local-Vol Corridor Consensus,0.9222142024318473,0.8529173919206433,166
+osc_a2p20__test__c1,osc_a2p20,osc,G2,target,test,1,5,Median / MAD,0.7879513888888889,0.7127981145067542,240
+osc_a2p20__test__c1,osc_a2p20,osc,G2,target,test,1,5,AR,0.5846701388888889,0.44638573157669215,240
+osc_a2p20__test__c1,osc_a2p20,osc,G2,target,test,1,5,Quantile Thresholding,0.5833333333333334,0.5,240
+osc_a2p20__test__c1,osc_a2p20,osc,G2,target,test,1,5,NMS,0.7480266203703705,0.618894034567546,240
+osc_a2p20__test__c1,osc_a2p20,osc,G2,target,test,1,5,Robust Dyn-Dur,0.9406828703703703,0.9195867403867484,240
+osc_a2p20__test__c1,osc_a2p20,osc,G2,target,test,1,5,Adaptive Trend-Deriv-Var,0.624369212962963,0.4567894627034793,240
+osc_a2p20__test__c1,osc_a2p20,osc,G2,target,test,1,5,Isolation Forest,0.7784432870370369,0.7061649624679878,240
+osc_a2p20__test__c1,osc_a2p20,osc,G2,target,test,1,5,Local-Vol Corridor Consensus,0.7301562500000001,0.6270831166525461,240
+osc_a2p20__test__c1,osc_a2p20,osc,G2,target,test,1,10,Median / MAD,0.7933838383838383,0.762589065255732,270
+osc_a2p20__test__c1,osc_a2p20,osc,G2,target,test,1,10,AR,0.5983726150392817,0.5344398327360936,270
+osc_a2p20__test__c1,osc_a2p20,osc,G2,target,test,1,10,Quantile Thresholding,0.55,0.505,270
+osc_a2p20__test__c1,osc_a2p20,osc,G2,target,test,1,10,NMS,0.7598092031425365,0.6732386234913383,270
+osc_a2p20__test__c1,osc_a2p20,osc,G2,target,test,1,10,Robust Dyn-Dur,0.9516835016835017,0.9386082890529777,270
+osc_a2p20__test__c1,osc_a2p20,osc,G2,target,test,1,10,Adaptive Trend-Deriv-Var,0.5774298540965208,0.4647109920465839,270
+osc_a2p20__test__c1,osc_a2p20,osc,G2,target,test,1,10,Isolation Forest,0.7700392817059484,0.7339316270909494,270
+osc_a2p20__test__c1,osc_a2p20,osc,G2,target,test,1,10,Local-Vol Corridor Consensus,0.6559259259259259,0.5805693775076755,270
+osc_a2p20__test__c1,osc_a2p20,osc,G2,target,test,1,15,Median / MAD,0.7995679012345679,0.7780759573132454,270
+osc_a2p20__test__c1,osc_a2p20,osc,G2,target,test,1,15,AR,0.6604994388327722,0.6169139605164644,270
+osc_a2p20__test__c1,osc_a2p20,osc,G2,target,test,1,15,Quantile Thresholding,0.5703703703703704,0.5274074074074074,270
+osc_a2p20__test__c1,osc_a2p20,osc,G2,target,test,1,15,NMS,0.8594219977553311,0.8076936182565433,270
+osc_a2p20__test__c1,osc_a2p20,osc,G2,target,test,1,15,Robust Dyn-Dur,0.9522109988776656,0.9344229359280336,270
+osc_a2p20__test__c1,osc_a2p20,osc,G2,target,test,1,15,Adaptive Trend-Deriv-Var,0.7611223344556677,0.602836142805275,270
+osc_a2p20__test__c1,osc_a2p20,osc,G2,target,test,1,15,Isolation Forest,0.8318294051627384,0.7798852139803988,270
+osc_a2p20__test__c1,osc_a2p20,osc,G2,target,test,1,15,Local-Vol Corridor Consensus,0.7603310886644219,0.670512759674244,270
+osc_a2p20__test__c1,osc_a2p20,osc,G2,target,test,1,20,Median / MAD,0.8882696759259259,0.8291523400191021,240
+osc_a2p20__test__c1,osc_a2p20,osc,G2,target,test,1,20,AR,0.6669560185185184,0.49808443212530823,240
+osc_a2p20__test__c1,osc_a2p20,osc,G2,target,test,1,20,Quantile Thresholding,0.5020833333333333,0.4025,240
+osc_a2p20__test__c1,osc_a2p20,osc,G2,target,test,1,20,NMS,0.8794328703703703,0.7886878078939129,240
+osc_a2p20__test__c1,osc_a2p20,osc,G2,target,test,1,20,Robust Dyn-Dur,0.9649305555555555,0.9454867205243985,240
+osc_a2p20__test__c1,osc_a2p20,osc,G2,target,test,1,20,Adaptive Trend-Deriv-Var,0.7666493055555555,0.5699951434546952,240
+osc_a2p20__test__c1,osc_a2p20,osc,G2,target,test,1,20,Isolation Forest,0.8623263888888889,0.7765662383173972,240
+osc_a2p20__test__c1,osc_a2p20,osc,G2,target,test,1,20,Local-Vol Corridor Consensus,0.8451273148148148,0.673053639082662,240
+osc_a2p20__test__c1,osc_a2p20,osc,G2,target,test,1,23,Median / MAD,0.8773063973063974,0.8290411091719992,270
+osc_a2p20__test__c1,osc_a2p20,osc,G2,target,test,1,23,AR,0.714287317620651,0.6442473622720801,270
+osc_a2p20__test__c1,osc_a2p20,osc,G2,target,test,1,23,Quantile Thresholding,0.5407407407407407,0.4948148148148148,270
+osc_a2p20__test__c1,osc_a2p20,osc,G2,target,test,1,23,NMS,0.8891245791245791,0.834662441039134,270
+osc_a2p20__test__c1,osc_a2p20,osc,G2,target,test,1,23,Robust Dyn-Dur,0.9595061728395062,0.9444260641059322,270
+osc_a2p20__test__c1,osc_a2p20,osc,G2,target,test,1,23,Adaptive Trend-Deriv-Var,0.6661560044893379,0.5298991184692668,270
+osc_a2p20__test__c1,osc_a2p20,osc,G2,target,test,1,23,Isolation Forest,0.839287317620651,0.7932952200631771,270
+osc_a2p20__test__c1,osc_a2p20,osc,G2,target,test,1,23,Local-Vol Corridor Consensus,0.8533894500561165,0.746831527162987,270
+osc_a2p20__test__c3,osc_a2p20,osc,G2,target,test,3,5,Median / MAD,0.8450841750841751,0.8079906204906204,270
+osc_a2p20__test__c3,osc_a2p20,osc,G2,target,test,3,5,AR,0.6482716049382715,0.5552335267717003,270
+osc_a2p20__test__c3,osc_a2p20,osc,G2,target,test,3,5,Quantile Thresholding,0.512962962962963,0.46425925925925926,270
+osc_a2p20__test__c3,osc_a2p20,osc,G2,target,test,3,5,NMS,0.830729517396184,0.7598652801173928,270
+osc_a2p20__test__c3,osc_a2p20,osc,G2,target,test,3,5,Robust Dyn-Dur,0.9245230078563412,0.9015058199713187,270
+osc_a2p20__test__c3,osc_a2p20,osc,G2,target,test,3,5,Adaptive Trend-Deriv-Var,0.7006621773288441,0.5632324955593284,270
+osc_a2p20__test__c3,osc_a2p20,osc,G2,target,test,3,5,Isolation Forest,0.7811503928170594,0.7246845648921885,270
+osc_a2p20__test__c3,osc_a2p20,osc,G2,target,test,3,5,Local-Vol Corridor Consensus,0.6284231200897867,0.5589849516030505,270
+osc_a2p20__test__c3,osc_a2p20,osc,G2,target,test,3,10,Median / MAD,0.7916947250280584,0.7582238057534969,270
+osc_a2p20__test__c3,osc_a2p20,osc,G2,target,test,3,10,AR,0.6756228956228956,0.6058970611934411,270
+osc_a2p20__test__c3,osc_a2p20,osc,G2,target,test,3,10,Quantile Thresholding,0.5796296296296296,0.5375925925925926,270
+osc_a2p20__test__c3,osc_a2p20,osc,G2,target,test,3,10,NMS,0.8405162738496071,0.7844697990005611,270
+osc_a2p20__test__c3,osc_a2p20,osc,G2,target,test,3,10,Robust Dyn-Dur,0.9443209876543209,0.9179588121284183,270
+osc_a2p20__test__c3,osc_a2p20,osc,G2,target,test,3,10,Adaptive Trend-Deriv-Var,0.8271212121212119,0.7080650897578427,270
+osc_a2p20__test__c3,osc_a2p20,osc,G2,target,test,3,10,Isolation Forest,0.8425252525252526,0.8015003648867628,270
+osc_a2p20__test__c3,osc_a2p20,osc,G2,target,test,3,10,Local-Vol Corridor Consensus,0.7036868686868687,0.6317758435997142,270
+osc_a2p20__test__c3,osc_a2p20,osc,G2,target,test,3,15,Median / MAD,0.8665972222222222,0.8015702802674634,240
+osc_a2p20__test__c3,osc_a2p20,osc,G2,target,test,3,15,AR,0.7439467592592592,0.615711070806251,240
+osc_a2p20__test__c3,osc_a2p20,osc,G2,target,test,3,15,Quantile Thresholding,0.5395833333333333,0.44750000000000006,240
+osc_a2p20__test__c3,osc_a2p20,osc,G2,target,test,3,15,NMS,0.8704050925925927,0.7869617993115111,240
+osc_a2p20__test__c3,osc_a2p20,osc,G2,target,test,3,15,Robust Dyn-Dur,0.9514293981481482,0.9252862144204925,240
+osc_a2p20__test__c3,osc_a2p20,osc,G2,target,test,3,15,Adaptive Trend-Deriv-Var,0.9557754629629629,0.9401874225287181,240
+osc_a2p20__test__c3,osc_a2p20,osc,G2,target,test,3,15,Isolation Forest,0.8552256944444445,0.7699990360584397,240
+osc_a2p20__test__c3,osc_a2p20,osc,G2,target,test,3,15,Local-Vol Corridor Consensus,0.8511689814814813,0.7802703069525293,240
+osc_a2p20__test__c3,osc_a2p20,osc,G2,target,test,3,20,Median / MAD,0.7746576879910213,0.705880510822481,270
+osc_a2p20__test__c3,osc_a2p20,osc,G2,target,test,3,20,AR,0.6399046015712682,0.5599155567134926,270
+osc_a2p20__test__c3,osc_a2p20,osc,G2,target,test,3,20,Quantile Thresholding,0.5666666666666667,0.5233333333333333,270
+osc_a2p20__test__c3,osc_a2p20,osc,G2,target,test,3,20,NMS,0.7762233445566779,0.6917994716940015,270
+osc_a2p20__test__c3,osc_a2p20,osc,G2,target,test,3,20,Robust Dyn-Dur,0.9351739618406286,0.9184519615130694,270
+osc_a2p20__test__c3,osc_a2p20,osc,G2,target,test,3,20,Adaptive Trend-Deriv-Var,0.7327441077441077,0.5625794683989267,270
+osc_a2p20__test__c3,osc_a2p20,osc,G2,target,test,3,20,Isolation Forest,0.7663748597081931,0.7226717039468614,270
+osc_a2p20__test__c3,osc_a2p20,osc,G2,target,test,3,20,Local-Vol Corridor Consensus,0.6989674523007857,0.6189355867936368,270
+osc_a2p20__test__c3,osc_a2p20,osc,G2,target,test,3,23,Median / MAD,0.7037822671156004,0.6363120188161007,270
+osc_a2p20__test__c3,osc_a2p20,osc,G2,target,test,3,23,AR,0.6530920314253646,0.5991383631916374,270
+osc_a2p20__test__c3,osc_a2p20,osc,G2,target,test,3,23,Quantile Thresholding,0.5166666666666667,0.4683333333333333,270
+osc_a2p20__test__c3,osc_a2p20,osc,G2,target,test,3,23,NMS,0.7330134680134679,0.6950202731849096,270
+osc_a2p20__test__c3,osc_a2p20,osc,G2,target,test,3,23,Robust Dyn-Dur,0.9490796857463524,0.9244489477289697,270
+osc_a2p20__test__c3,osc_a2p20,osc,G2,target,test,3,23,Adaptive Trend-Deriv-Var,0.7258641975308642,0.5841906485048874,270
+osc_a2p20__test__c3,osc_a2p20,osc,G2,target,test,3,23,Isolation Forest,0.8075589225589226,0.7403578949829711,270
+osc_a2p20__test__c3,osc_a2p20,osc,G2,target,test,3,23,Local-Vol Corridor Consensus,0.8128507295173962,0.7160462829501149,270
+offset_p2__test__c1,offset_p2,offset,G2,target,test,1,5,Median / MAD,0.2790611111111111,0.4145529252185622,300
+offset_p2__test__c1,offset_p2,offset,G2,target,test,1,5,AR,0.5190666666666667,0.5118581343688907,300
+offset_p2__test__c1,offset_p2,offset,G2,target,test,1,5,Quantile Thresholding,0.4683333333333333,0.5,300
+offset_p2__test__c1,offset_p2,offset,G2,target,test,1,5,NMS,0.38143333333333335,0.45809610993075145,300
+offset_p2__test__c1,offset_p2,offset,G2,target,test,1,5,Robust Dyn-Dur,0.37655000000000005,0.47276033255226213,300
+offset_p2__test__c1,offset_p2,offset,G2,target,test,1,5,Adaptive Trend-Deriv-Var,0.43112222222222224,0.46169794278645343,300
+offset_p2__test__c1,offset_p2,offset,G2,target,test,1,5,Isolation Forest,0.6185333333333333,0.590653067777074,300
+offset_p2__test__c1,offset_p2,offset,G2,target,test,1,5,Local-Vol Corridor Consensus,0.45775,0.4836382694985071,300
+offset_p2__test__c1,offset_p2,offset,G2,target,test,1,10,Median / MAD,0.16686666666666664,0.41816933638443937,300
+offset_p2__test__c1,offset_p2,offset,G2,target,test,1,10,AR,0.5755333333333335,0.5694874992579573,300
+offset_p2__test__c1,offset_p2,offset,G2,target,test,1,10,Quantile Thresholding,0.47333333333333333,0.5,300
+offset_p2__test__c1,offset_p2,offset,G2,target,test,1,10,NMS,0.32408888888888887,0.4640922157199083,300
+offset_p2__test__c1,offset_p2,offset,G2,target,test,1,10,Robust Dyn-Dur,0.3923333333333333,0.4561584355511448,300
+offset_p2__test__c1,offset_p2,offset,G2,target,test,1,10,Adaptive Trend-Deriv-Var,0.3813666666666667,0.45164922843409583,300
+offset_p2__test__c1,offset_p2,offset,G2,target,test,1,10,Isolation Forest,0.5279222222222222,0.5398828465024454,300
+offset_p2__test__c1,offset_p2,offset,G2,target,test,1,10,Local-Vol Corridor Consensus,0.4837555555555555,0.48534788276745366,300
+offset_p2__test__c1,offset_p2,offset,G2,target,test,1,15,Median / MAD,0.5827388888888889,0.5469660690939209,300
+offset_p2__test__c1,offset_p2,offset,G2,target,test,1,15,AR,0.7390444444444444,0.7030676498443136,300
+offset_p2__test__c1,offset_p2,offset,G2,target,test,1,15,Quantile Thresholding,,,300
+offset_p2__test__c1,offset_p2,offset,G2,target,test,1,15,NMS,0.7277666666666666,0.6938039152631847,300
+offset_p2__test__c1,offset_p2,offset,G2,target,test,1,15,Robust Dyn-Dur,0.6673611111111111,0.6546940755484452,300
+offset_p2__test__c1,offset_p2,offset,G2,target,test,1,15,Adaptive Trend-Deriv-Var,0.6743000000000001,0.6660999467116822,300
+offset_p2__test__c1,offset_p2,offset,G2,target,test,1,15,Isolation Forest,0.5364166666666667,0.5596261747586383,300
+offset_p2__test__c1,offset_p2,offset,G2,target,test,1,15,Local-Vol Corridor Consensus,0.8440277777777778,0.7599960406679974,300
+offset_p2__test__c1,offset_p2,offset,G2,target,test,1,20,Median / MAD,0.35953333333333337,0.47243243243243244,300
+offset_p2__test__c1,offset_p2,offset,G2,target,test,1,20,AR,0.5870555555555556,0.6077689812750504,300
+offset_p2__test__c1,offset_p2,offset,G2,target,test,1,20,Quantile Thresholding,0.49833333333333335,0.5,300
+offset_p2__test__c1,offset_p2,offset,G2,target,test,1,20,NMS,0.5750000000000001,0.5959940757715737,300
+offset_p2__test__c1,offset_p2,offset,G2,target,test,1,20,Robust Dyn-Dur,0.5371722222222222,0.5475106391284102,300
+offset_p2__test__c1,offset_p2,offset,G2,target,test,1,20,Adaptive Trend-Deriv-Var,0.5387333333333333,0.5161793925574144,300
+offset_p2__test__c1,offset_p2,offset,G2,target,test,1,20,Isolation Forest,0.4264222222222222,0.5016496571059236,300
+offset_p2__test__c1,offset_p2,offset,G2,target,test,1,20,Local-Vol Corridor Consensus,0.7415055555555555,0.649911929175099,300
+offset_p2__test__c1,offset_p2,offset,G2,target,test,1,23,Median / MAD,0.5999777777777778,0.5611497014708023,300
+offset_p2__test__c1,offset_p2,offset,G2,target,test,1,23,AR,0.78815,0.7583022517629857,300
+offset_p2__test__c1,offset_p2,offset,G2,target,test,1,23,Quantile Thresholding,0.5266666666666666,0.5184126984126984,300
+offset_p2__test__c1,offset_p2,offset,G2,target,test,1,23,NMS,0.7876722222222222,0.763369666240233,300
+offset_p2__test__c1,offset_p2,offset,G2,target,test,1,23,Robust Dyn-Dur,0.6083055555555557,0.572534504504294,300
+offset_p2__test__c1,offset_p2,offset,G2,target,test,1,23,Adaptive Trend-Deriv-Var,0.5316666666666667,0.5288926602775761,300
+offset_p2__test__c1,offset_p2,offset,G2,target,test,1,23,Isolation Forest,0.3645666666666667,0.5496499746008237,300
+offset_p2__test__c1,offset_p2,offset,G2,target,test,1,23,Local-Vol Corridor Consensus,0.4401722222222222,0.5328116091885783,300
+offset_p2__test__c3,offset_p2,offset,G2,target,test,3,5,Median / MAD,0.32838888888888884,0.44950678473874356,300
+offset_p2__test__c3,offset_p2,offset,G2,target,test,3,5,AR,0.47990000000000005,0.5274183965159317,300
+offset_p2__test__c3,offset_p2,offset,G2,target,test,3,5,Quantile Thresholding,0.4716666666666667,0.49546666666666667,300
+offset_p2__test__c3,offset_p2,offset,G2,target,test,3,5,NMS,0.4522333333333334,0.5067741994902177,300
+offset_p2__test__c3,offset_p2,offset,G2,target,test,3,5,Robust Dyn-Dur,0.4434666666666666,0.4597188401455692,300
+offset_p2__test__c3,offset_p2,offset,G2,target,test,3,5,Adaptive Trend-Deriv-Var,0.5060833333333334,0.5096707347943377,300
+offset_p2__test__c3,offset_p2,offset,G2,target,test,3,5,Isolation Forest,0.5326333333333334,0.5225370684053888,300
+offset_p2__test__c3,offset_p2,offset,G2,target,test,3,5,Local-Vol Corridor Consensus,0.21651111111111107,0.4328979695416022,300
+offset_p2__test__c3,offset_p2,offset,G2,target,test,3,10,Median / MAD,0.5310555555555556,0.5183462030297068,300
+offset_p2__test__c3,offset_p2,offset,G2,target,test,3,10,AR,0.5674888888888889,0.6112019121132667,300
+offset_p2__test__c3,offset_p2,offset,G2,target,test,3,10,Quantile Thresholding,,,300
+offset_p2__test__c3,offset_p2,offset,G2,target,test,3,10,NMS,0.5542666666666667,0.5946568352532076,300
+offset_p2__test__c3,offset_p2,offset,G2,target,test,3,10,Robust Dyn-Dur,0.6241555555555556,0.5977795045669047,300
+offset_p2__test__c3,offset_p2,offset,G2,target,test,3,10,Adaptive Trend-Deriv-Var,0.5457111111111111,0.571487674579723,300
+offset_p2__test__c3,offset_p2,offset,G2,target,test,3,10,Isolation Forest,0.5340666666666667,0.5573970885655791,300
+offset_p2__test__c3,offset_p2,offset,G2,target,test,3,10,Local-Vol Corridor Consensus,0.5906777777777777,0.5879862490701842,300
+offset_p2__test__c3,offset_p2,offset,G2,target,test,3,15,Median / MAD,0.6056,0.5666351232394367,300
+offset_p2__test__c3,offset_p2,offset,G2,target,test,3,15,AR,0.6732444444444445,0.6356352270881968,300
+offset_p2__test__c3,offset_p2,offset,G2,target,test,3,15,Quantile Thresholding,,,300
+offset_p2__test__c3,offset_p2,offset,G2,target,test,3,15,NMS,0.6864555555555556,0.6519885146344164,300
+offset_p2__test__c3,offset_p2,offset,G2,target,test,3,15,Robust Dyn-Dur,0.48579999999999995,0.5068957989258098,300
+offset_p2__test__c3,offset_p2,offset,G2,target,test,3,15,Adaptive Trend-Deriv-Var,0.4292055555555555,0.4803617921482126,300
+offset_p2__test__c3,offset_p2,offset,G2,target,test,3,15,Isolation Forest,0.5118999999999999,0.5148270192793487,300
+offset_p2__test__c3,offset_p2,offset,G2,target,test,3,15,Local-Vol Corridor Consensus,0.6774222222222223,0.633627000077891,300
+offset_p2__test__c3,offset_p2,offset,G2,target,test,3,20,Median / MAD,0.3801,0.46172439759036144,300
+offset_p2__test__c3,offset_p2,offset,G2,target,test,3,20,AR,0.4710944444444445,0.5064743399083407,300
+offset_p2__test__c3,offset_p2,offset,G2,target,test,3,20,Quantile Thresholding,0.4866666666666667,0.49523809523809526,300
+offset_p2__test__c3,offset_p2,offset,G2,target,test,3,20,NMS,0.4449388888888889,0.48553409764032174,300
+offset_p2__test__c3,offset_p2,offset,G2,target,test,3,20,Robust Dyn-Dur,0.4671111111111111,0.46592040013944636,300
+offset_p2__test__c3,offset_p2,offset,G2,target,test,3,20,Adaptive Trend-Deriv-Var,0.43833333333333335,0.4630423460911018,300
+offset_p2__test__c3,offset_p2,offset,G2,target,test,3,20,Isolation Forest,0.41912777777777777,0.481783844831925,300
+offset_p2__test__c3,offset_p2,offset,G2,target,test,3,20,Local-Vol Corridor Consensus,0.4412055555555556,0.4879715240034296,300
+offset_p2__test__c3,offset_p2,offset,G2,target,test,3,23,Median / MAD,0.2673333333333333,0.4726600985221675,300
+offset_p2__test__c3,offset_p2,offset,G2,target,test,3,23,AR,0.6356111111111111,0.6478479140210319,300
+offset_p2__test__c3,offset_p2,offset,G2,target,test,3,23,Quantile Thresholding,,,300
+offset_p2__test__c3,offset_p2,offset,G2,target,test,3,23,NMS,0.5328,0.5621399735193808,300
+offset_p2__test__c3,offset_p2,offset,G2,target,test,3,23,Robust Dyn-Dur,0.669611111111111,0.6076056549291979,300
+offset_p2__test__c3,offset_p2,offset,G2,target,test,3,23,Adaptive Trend-Deriv-Var,0.6432499999999999,0.6141409880806787,300
+offset_p2__test__c3,offset_p2,offset,G2,target,test,3,23,Isolation Forest,0.6338499999999999,0.5790056815806351,300
+offset_p2__test__c3,offset_p2,offset,G2,target,test,3,23,Local-Vol Corridor Consensus,0.48900000000000005,0.5559066979349748,300
+drift_p4__test__c1,drift_p4,drift,G2,target,test,1,5,Median / MAD,0.11413333333333332,0.7979722246257679,525
+drift_p4__test__c1,drift_p4,drift,G2,target,test,1,5,AR,0.2993904761904762,0.8294190029274708,525
+drift_p4__test__c1,drift_p4,drift,G2,target,test,1,5,Quantile Thresholding,0.35904761904761906,0.858982683982684,525
+drift_p4__test__c1,drift_p4,drift,G2,target,test,1,5,NMS,0.224215873015873,0.8068935244197019,525
+drift_p4__test__c1,drift_p4,drift,G2,target,test,1,5,Robust Dyn-Dur,0.3117079365079365,0.8282150682484044,525
+drift_p4__test__c1,drift_p4,drift,G2,target,test,1,5,Adaptive Trend-Deriv-Var,0.3048888888888889,0.8279659896409293,525
+drift_p4__test__c1,drift_p4,drift,G2,target,test,1,5,Isolation Forest,0.25031111111111104,0.8072001337700273,525
+drift_p4__test__c1,drift_p4,drift,G2,target,test,1,5,Local-Vol Corridor Consensus,0.3242285714285715,0.8074829061819059,525
+drift_p4__test__c1,drift_p4,drift,G2,target,test,1,10,Median / MAD,0.051301587301587286,0.7915225287161474,525
+drift_p4__test__c1,drift_p4,drift,G2,target,test,1,10,AR,0.3054349206349206,0.841279362402837,525
+drift_p4__test__c1,drift_p4,drift,G2,target,test,1,10,Quantile Thresholding,0.5133333333333333,0.8783333333333333,525
+drift_p4__test__c1,drift_p4,drift,G2,target,test,1,10,NMS,0.21024761904761902,0.8135367535280198,525
+drift_p4__test__c1,drift_p4,drift,G2,target,test,1,10,Robust Dyn-Dur,0.30387301587301585,0.8353965929104376,525
+drift_p4__test__c1,drift_p4,drift,G2,target,test,1,10,Adaptive Trend-Deriv-Var,0.20054603174603172,0.8149731171553924,525
+drift_p4__test__c1,drift_p4,drift,G2,target,test,1,10,Isolation Forest,0.16609523809523807,0.826776234356814,525
+drift_p4__test__c1,drift_p4,drift,G2,target,test,1,10,Local-Vol Corridor Consensus,0.38798730158730155,0.8393235392447196,525
+drift_p4__test__c1,drift_p4,drift,G2,target,test,1,15,Median / MAD,0.3506920634920635,0.8452884086660069,525
+drift_p4__test__c1,drift_p4,drift,G2,target,test,1,15,AR,0.41782857142857144,0.8931156432400268,525
+drift_p4__test__c1,drift_p4,drift,G2,target,test,1,15,Quantile Thresholding,0.5076190476190475,0.8767857142857143,525
+drift_p4__test__c1,drift_p4,drift,G2,target,test,1,15,NMS,0.3402920634920635,0.8728399891779665,525
+drift_p4__test__c1,drift_p4,drift,G2,target,test,1,15,Robust Dyn-Dur,0.793447619047619,0.95142538718169,525
+drift_p4__test__c1,drift_p4,drift,G2,target,test,1,15,Adaptive Trend-Deriv-Var,0.7823365079365079,0.9447946643008878,525
+drift_p4__test__c1,drift_p4,drift,G2,target,test,1,15,Isolation Forest,0.24261587301587303,0.8586134708593736,525
+drift_p4__test__c1,drift_p4,drift,G2,target,test,1,15,Local-Vol Corridor Consensus,0.8222222222222222,0.9497117959342916,525
+drift_p4__test__c1,drift_p4,drift,G2,target,test,1,20,Median / MAD,0.3740952380952381,0.851130336192448,525
+drift_p4__test__c1,drift_p4,drift,G2,target,test,1,20,AR,0.5045079365079366,0.888787730523897,525
+drift_p4__test__c1,drift_p4,drift,G2,target,test,1,20,Quantile Thresholding,,,525
+drift_p4__test__c1,drift_p4,drift,G2,target,test,1,20,NMS,0.4839873015873016,0.8830451591838745,525
+drift_p4__test__c1,drift_p4,drift,G2,target,test,1,20,Robust Dyn-Dur,0.7128507936507935,0.9208795573163367,525
+drift_p4__test__c1,drift_p4,drift,G2,target,test,1,20,Adaptive Trend-Deriv-Var,0.6382857142857145,0.8918065647783094,525
+drift_p4__test__c1,drift_p4,drift,G2,target,test,1,20,Isolation Forest,0.5877460317460317,0.893327980400683,525
+drift_p4__test__c1,drift_p4,drift,G2,target,test,1,20,Local-Vol Corridor Consensus,0.7157714285714286,0.9256344087150953,525
+drift_p4__test__c1,drift_p4,drift,G2,target,test,1,23,Median / MAD,0.14182857142857144,0.8003531998279406,525
+drift_p4__test__c1,drift_p4,drift,G2,target,test,1,23,AR,0.2698666666666667,0.844882410814839,525
+drift_p4__test__c1,drift_p4,drift,G2,target,test,1,23,Quantile Thresholding,,,525
+drift_p4__test__c1,drift_p4,drift,G2,target,test,1,23,NMS,0.10534603174603176,0.7743272487548966,525
+drift_p4__test__c1,drift_p4,drift,G2,target,test,1,23,Robust Dyn-Dur,0.5247111111111111,0.887796722786927,525
+drift_p4__test__c1,drift_p4,drift,G2,target,test,1,23,Adaptive Trend-Deriv-Var,0.46956190476190474,0.8743645569459413,525
+drift_p4__test__c1,drift_p4,drift,G2,target,test,1,23,Isolation Forest,0.17127619047619047,0.8380982369088984,525
+drift_p4__test__c1,drift_p4,drift,G2,target,test,1,23,Local-Vol Corridor Consensus,0.38506666666666667,0.8444293997631809,525
+drift_p4__test__c3,drift_p4,drift,G2,target,test,3,5,Median / MAD,0.29432380952380954,0.8306470609552801,525
+drift_p4__test__c3,drift_p4,drift,G2,target,test,3,5,AR,0.5581968253968254,0.8951053690610347,525
+drift_p4__test__c3,drift_p4,drift,G2,target,test,3,5,Quantile Thresholding,,,525
+drift_p4__test__c3,drift_p4,drift,G2,target,test,3,5,NMS,0.5212698412698412,0.8848002622154766,525
+drift_p4__test__c3,drift_p4,drift,G2,target,test,3,5,Robust Dyn-Dur,0.6496761904761905,0.9166118245617373,525
+drift_p4__test__c3,drift_p4,drift,G2,target,test,3,5,Adaptive Trend-Deriv-Var,0.5137142857142857,0.8704943730483132,525
+drift_p4__test__c3,drift_p4,drift,G2,target,test,3,5,Isolation Forest,0.5153650793650795,0.8749843271839522,525
+drift_p4__test__c3,drift_p4,drift,G2,target,test,3,5,Local-Vol Corridor Consensus,0.4595301587301587,0.8678186596878807,525
+drift_p4__test__c3,drift_p4,drift,G2,target,test,3,10,Median / MAD,0.34914285714285714,0.8429333114513544,525
+drift_p4__test__c3,drift_p4,drift,G2,target,test,3,10,AR,0.42904126984126983,0.8878546342218452,525
+drift_p4__test__c3,drift_p4,drift,G2,target,test,3,10,Quantile Thresholding,0.43714285714285717,0.8705102040816326,525
+drift_p4__test__c3,drift_p4,drift,G2,target,test,3,10,NMS,0.3407365079365079,0.8674540523883403,525
+drift_p4__test__c3,drift_p4,drift,G2,target,test,3,10,Robust Dyn-Dur,0.7687873015873016,0.9516692963522639,525
+drift_p4__test__c3,drift_p4,drift,G2,target,test,3,10,Adaptive Trend-Deriv-Var,0.6430857142857143,0.9099608196570683,525
+drift_p4__test__c3,drift_p4,drift,G2,target,test,3,10,Isolation Forest,0.6152507936507936,0.9023312243715615,525
+drift_p4__test__c3,drift_p4,drift,G2,target,test,3,10,Local-Vol Corridor Consensus,0.5235428571428572,0.9120977776244472,525
+drift_p4__test__c3,drift_p4,drift,G2,target,test,3,15,Median / MAD,0.15033650793650793,0.800427682436611,525
+drift_p4__test__c3,drift_p4,drift,G2,target,test,3,15,AR,0.33046349206349207,0.8467268060395576,525
+drift_p4__test__c3,drift_p4,drift,G2,target,test,3,15,Quantile Thresholding,,,525
+drift_p4__test__c3,drift_p4,drift,G2,target,test,3,15,NMS,0.244215873015873,0.8243206396946599,525
+drift_p4__test__c3,drift_p4,drift,G2,target,test,3,15,Robust Dyn-Dur,0.3262984126984127,0.8338845972551766,525
+drift_p4__test__c3,drift_p4,drift,G2,target,test,3,15,Adaptive Trend-Deriv-Var,0.35306666666666664,0.8525905178165483,525
+drift_p4__test__c3,drift_p4,drift,G2,target,test,3,15,Isolation Forest,0.16256507936507936,0.8145080122557736,525
+drift_p4__test__c3,drift_p4,drift,G2,target,test,3,15,Local-Vol Corridor Consensus,0.48614603174603166,0.8837808906406996,525
+drift_p4__test__c3,drift_p4,drift,G2,target,test,3,20,Median / MAD,0.27790476190476193,0.8268710002519526,525
+drift_p4__test__c3,drift_p4,drift,G2,target,test,3,20,AR,0.6636825396825395,0.9319511288435733,525
+drift_p4__test__c3,drift_p4,drift,G2,target,test,3,20,Quantile Thresholding,,,525
+drift_p4__test__c3,drift_p4,drift,G2,target,test,3,20,NMS,0.5721777777777778,0.9101730668570673,525
+drift_p4__test__c3,drift_p4,drift,G2,target,test,3,20,Robust Dyn-Dur,0.722336507936508,0.9355036938208809,525
+drift_p4__test__c3,drift_p4,drift,G2,target,test,3,20,Adaptive Trend-Deriv-Var,0.6167492063492063,0.9171436844034453,525
+drift_p4__test__c3,drift_p4,drift,G2,target,test,3,20,Isolation Forest,0.6775238095238095,0.9103155685354939,525
+drift_p4__test__c3,drift_p4,drift,G2,target,test,3,20,Local-Vol Corridor Consensus,0.5874666666666667,0.9128839957925177,525
+drift_p4__test__c3,drift_p4,drift,G2,target,test,3,23,Median / MAD,0.8276190476190477,0.9569047619047619,525
+drift_p4__test__c3,drift_p4,drift,G2,target,test,3,23,AR,0.9057777777777778,0.9771812297854389,525
+drift_p4__test__c3,drift_p4,drift,G2,target,test,3,23,Quantile Thresholding,,,525
+drift_p4__test__c3,drift_p4,drift,G2,target,test,3,23,NMS,0.9075555555555556,0.9774435449268731,525
+drift_p4__test__c3,drift_p4,drift,G2,target,test,3,23,Robust Dyn-Dur,0.9304761904761905,0.9826190476190477,525
+drift_p4__test__c3,drift_p4,drift,G2,target,test,3,23,Adaptive Trend-Deriv-Var,0.8504761904761905,0.9626190476190477,525
+drift_p4__test__c3,drift_p4,drift,G2,target,test,3,23,Isolation Forest,0.7733333333333333,0.9433333333333334,525
+drift_p4__test__c3,drift_p4,drift,G2,target,test,3,23,Local-Vol Corridor Consensus,0.7971428571428572,0.9492857142857143,525
+replay_l2w__test__c1,replay_l2w,replay,G2,target,test,1,5,Median / MAD,0.43166666666666664,0.4725110016552949,300
+replay_l2w__test__c1,replay_l2w,replay,G2,target,test,1,5,AR,0.4791444444444445,0.5088759648704797,300
+replay_l2w__test__c1,replay_l2w,replay,G2,target,test,1,5,Quantile Thresholding,0.4683333333333333,0.5,300
+replay_l2w__test__c1,replay_l2w,replay,G2,target,test,1,5,NMS,0.46804444444444454,0.5032218956224365,300
+replay_l2w__test__c1,replay_l2w,replay,G2,target,test,1,5,Robust Dyn-Dur,0.44442777777777775,0.4893428617404166,300
+replay_l2w__test__c1,replay_l2w,replay,G2,target,test,1,5,Adaptive Trend-Deriv-Var,0.4402777777777778,0.5032024874135541,300
+replay_l2w__test__c1,replay_l2w,replay,G2,target,test,1,5,Isolation Forest,0.5551833333333333,0.5586701292075282,300
+replay_l2w__test__c1,replay_l2w,replay,G2,target,test,1,5,Local-Vol Corridor Consensus,0.5324666666666666,0.5062254960166976,300
+replay_l2w__test__c1,replay_l2w,replay,G2,target,test,1,10,Median / MAD,0.5502722222222222,0.5405371229743127,300
+replay_l2w__test__c1,replay_l2w,replay,G2,target,test,1,10,AR,0.5594888888888889,0.5630424631267782,300
+replay_l2w__test__c1,replay_l2w,replay,G2,target,test,1,10,Quantile Thresholding,0.47333333333333333,0.5,300
+replay_l2w__test__c1,replay_l2w,replay,G2,target,test,1,10,NMS,0.5631333333333334,0.5656402003722649,300
+replay_l2w__test__c1,replay_l2w,replay,G2,target,test,1,10,Robust Dyn-Dur,0.37721666666666664,0.4567757969750327,300
+replay_l2w__test__c1,replay_l2w,replay,G2,target,test,1,10,Adaptive Trend-Deriv-Var,0.37447777777777774,0.43436584008192447,300
+replay_l2w__test__c1,replay_l2w,replay,G2,target,test,1,10,Isolation Forest,0.636888888888889,0.6184349697376483,300
+replay_l2w__test__c1,replay_l2w,replay,G2,target,test,1,10,Local-Vol Corridor Consensus,0.6370833333333333,0.5685219316270568,300
+replay_l2w__test__c1,replay_l2w,replay,G2,target,test,1,15,Median / MAD,0.4359722222222222,0.46747771836007135,300
+replay_l2w__test__c1,replay_l2w,replay,G2,target,test,1,15,AR,0.6834111111111111,0.6802370461082771,300
+replay_l2w__test__c1,replay_l2w,replay,G2,target,test,1,15,Quantile Thresholding,,,300
+replay_l2w__test__c1,replay_l2w,replay,G2,target,test,1,15,NMS,0.6635888888888889,0.6613250491977608,300
+replay_l2w__test__c1,replay_l2w,replay,G2,target,test,1,15,Robust Dyn-Dur,0.7079722222222222,0.694645300406203,300
+replay_l2w__test__c1,replay_l2w,replay,G2,target,test,1,15,Adaptive Trend-Deriv-Var,0.654988888888889,0.640310677162766,300
+replay_l2w__test__c1,replay_l2w,replay,G2,target,test,1,15,Isolation Forest,0.5522111111111111,0.5903644078149595,300
+replay_l2w__test__c1,replay_l2w,replay,G2,target,test,1,15,Local-Vol Corridor Consensus,0.8630555555555556,0.7780953802759932,300
+replay_l2w__test__c1,replay_l2w,replay,G2,target,test,1,20,Median / MAD,0.5687722222222222,0.5484683094879677,300
+replay_l2w__test__c1,replay_l2w,replay,G2,target,test,1,20,AR,0.6903055555555556,0.6497924749858951,300
+replay_l2w__test__c1,replay_l2w,replay,G2,target,test,1,20,Quantile Thresholding,0.49833333333333335,0.5,300
+replay_l2w__test__c1,replay_l2w,replay,G2,target,test,1,20,NMS,0.6827722222222222,0.6459288873920559,300
+replay_l2w__test__c1,replay_l2w,replay,G2,target,test,1,20,Robust Dyn-Dur,0.5208055555555555,0.5281138598658975,300
+replay_l2w__test__c1,replay_l2w,replay,G2,target,test,1,20,Adaptive Trend-Deriv-Var,0.5307777777777778,0.5323862637052025,300
+replay_l2w__test__c1,replay_l2w,replay,G2,target,test,1,20,Isolation Forest,0.5534222222222223,0.5614387667267908,300
+replay_l2w__test__c1,replay_l2w,replay,G2,target,test,1,20,Local-Vol Corridor Consensus,0.7852055555555556,0.6810620569652055,300
+replay_l2w__test__c1,replay_l2w,replay,G2,target,test,1,23,Median / MAD,0.8344222222222222,0.8026668561144266,300
+replay_l2w__test__c1,replay_l2w,replay,G2,target,test,1,23,AR,0.7438888888888889,0.7411989725799972,300
+replay_l2w__test__c1,replay_l2w,replay,G2,target,test,1,23,Quantile Thresholding,0.49666666666666665,0.5,300
+replay_l2w__test__c1,replay_l2w,replay,G2,target,test,1,23,NMS,0.7650444444444445,0.7667157037472321,300
+replay_l2w__test__c1,replay_l2w,replay,G2,target,test,1,23,Robust Dyn-Dur,0.6463777777777777,0.6139889620457228,300
+replay_l2w__test__c1,replay_l2w,replay,G2,target,test,1,23,Adaptive Trend-Deriv-Var,0.5600944444444445,0.59921334548985,300
+replay_l2w__test__c1,replay_l2w,replay,G2,target,test,1,23,Isolation Forest,0.7524722222222222,0.7028736866634349,300
+replay_l2w__test__c1,replay_l2w,replay,G2,target,test,1,23,Local-Vol Corridor Consensus,0.6725611111111109,0.6416796702562413,300
+replay_l2w__test__c3,replay_l2w,replay,G2,target,test,3,5,Median / MAD,0.4239777777777778,0.466459343611024,300
+replay_l2w__test__c3,replay_l2w,replay,G2,target,test,3,5,AR,0.5913444444444445,0.5798425720613278,300
+replay_l2w__test__c3,replay_l2w,replay,G2,target,test,3,5,Quantile Thresholding,0.46499999999999997,0.5,300
+replay_l2w__test__c3,replay_l2w,replay,G2,target,test,3,5,NMS,0.5806666666666667,0.5677512005641453,300
+replay_l2w__test__c3,replay_l2w,replay,G2,target,test,3,5,Robust Dyn-Dur,0.48724444444444437,0.4862129673174249,300
+replay_l2w__test__c3,replay_l2w,replay,G2,target,test,3,5,Adaptive Trend-Deriv-Var,0.503311111111111,0.5297187126699942,300
+replay_l2w__test__c3,replay_l2w,replay,G2,target,test,3,5,Isolation Forest,0.5139,0.5337273821194555,300
+replay_l2w__test__c3,replay_l2w,replay,G2,target,test,3,5,Local-Vol Corridor Consensus,0.21837777777777778,0.4516371898714506,300
+replay_l2w__test__c3,replay_l2w,replay,G2,target,test,3,10,Median / MAD,0.6408722222222223,0.587395632334559,300
+replay_l2w__test__c3,replay_l2w,replay,G2,target,test,3,10,AR,0.5817666666666667,0.6212356151399303,300
+replay_l2w__test__c3,replay_l2w,replay,G2,target,test,3,10,Quantile Thresholding,,,300
+replay_l2w__test__c3,replay_l2w,replay,G2,target,test,3,10,NMS,0.5789888888888889,0.6172195226567314,300
+replay_l2w__test__c3,replay_l2w,replay,G2,target,test,3,10,Robust Dyn-Dur,0.5417777777777778,0.5653938191651252,300
+replay_l2w__test__c3,replay_l2w,replay,G2,target,test,3,10,Adaptive Trend-Deriv-Var,0.5207888888888889,0.5117643052931489,300
+replay_l2w__test__c3,replay_l2w,replay,G2,target,test,3,10,Isolation Forest,0.5475444444444445,0.5699085543959156,300
+replay_l2w__test__c3,replay_l2w,replay,G2,target,test,3,10,Local-Vol Corridor Consensus,0.5734000000000001,0.5733305709199004,300
+replay_l2w__test__c3,replay_l2w,replay,G2,target,test,3,15,Median / MAD,0.17721666666666666,0.39864021164021163,300
+replay_l2w__test__c3,replay_l2w,replay,G2,target,test,3,15,AR,0.6056888888888889,0.5989225132262509,300
+replay_l2w__test__c3,replay_l2w,replay,G2,target,test,3,15,Quantile Thresholding,,,300
+replay_l2w__test__c3,replay_l2w,replay,G2,target,test,3,15,NMS,0.38199999999999995,0.4947676536423791,300
+replay_l2w__test__c3,replay_l2w,replay,G2,target,test,3,15,Robust Dyn-Dur,0.4841,0.4942389835483775,300
+replay_l2w__test__c3,replay_l2w,replay,G2,target,test,3,15,Adaptive Trend-Deriv-Var,0.5259944444444444,0.5053089548550866,300
+replay_l2w__test__c3,replay_l2w,replay,G2,target,test,3,15,Isolation Forest,0.47130000000000005,0.5063343400711542,300
+replay_l2w__test__c3,replay_l2w,replay,G2,target,test,3,15,Local-Vol Corridor Consensus,0.520688888888889,0.5151486577703026,300
+replay_l2w__test__c3,replay_l2w,replay,G2,target,test,3,20,Median / MAD,0.6743722222222223,0.6431540088219507,300
+replay_l2w__test__c3,replay_l2w,replay,G2,target,test,3,20,AR,0.6593888888888889,0.6319927556025399,300
+replay_l2w__test__c3,replay_l2w,replay,G2,target,test,3,20,Quantile Thresholding,0.4533333333333333,0.5,300
+replay_l2w__test__c3,replay_l2w,replay,G2,target,test,3,20,NMS,0.6579111111111111,0.6298218306783969,300
+replay_l2w__test__c3,replay_l2w,replay,G2,target,test,3,20,Robust Dyn-Dur,0.3797055555555555,0.44070953125334833,300
+replay_l2w__test__c3,replay_l2w,replay,G2,target,test,3,20,Adaptive Trend-Deriv-Var,0.4394888888888888,0.46521390015693004,300
+replay_l2w__test__c3,replay_l2w,replay,G2,target,test,3,20,Isolation Forest,0.36945555555555554,0.47522397743881606,300
+replay_l2w__test__c3,replay_l2w,replay,G2,target,test,3,20,Local-Vol Corridor Consensus,0.3476166666666667,0.4646689787072605,300
+replay_l2w__test__c3,replay_l2w,replay,G2,target,test,3,23,Median / MAD,0.21387777777777778,0.4526433691756272,300
+replay_l2w__test__c3,replay_l2w,replay,G2,target,test,3,23,AR,0.5493666666666667,0.5765022496738043,300
+replay_l2w__test__c3,replay_l2w,replay,G2,target,test,3,23,Quantile Thresholding,,,300
+replay_l2w__test__c3,replay_l2w,replay,G2,target,test,3,23,NMS,0.39298888888888894,0.49867619186227613,300
+replay_l2w__test__c3,replay_l2w,replay,G2,target,test,3,23,Robust Dyn-Dur,0.48590000000000005,0.47511101794949484,300
+replay_l2w__test__c3,replay_l2w,replay,G2,target,test,3,23,Adaptive Trend-Deriv-Var,0.5493000000000001,0.5189752857957274,300
+replay_l2w__test__c3,replay_l2w,replay,G2,target,test,3,23,Isolation Forest,0.47901111111111117,0.5088378020963732,300
+replay_l2w__test__c3,replay_l2w,replay,G2,target,test,3,23,Local-Vol Corridor Consensus,0.3300277777777778,0.4756417269157725,300
+volt_5000__test__c1,volt_5000,voltspike,G1,voltage,test,1,5,Median / MAD,,,0
+volt_5000__test__c1,volt_5000,voltspike,G1,voltage,test,1,5,AR,,,0
+volt_5000__test__c1,volt_5000,voltspike,G1,voltage,test,1,5,Quantile Thresholding,,,0
+volt_5000__test__c1,volt_5000,voltspike,G1,voltage,test,1,5,NMS,,,0
+volt_5000__test__c1,volt_5000,voltspike,G1,voltage,test,1,5,Robust Dyn-Dur,,,0
+volt_5000__test__c1,volt_5000,voltspike,G1,voltage,test,1,5,Adaptive Trend-Deriv-Var,,,0
+volt_5000__test__c1,volt_5000,voltspike,G1,voltage,test,1,5,Isolation Forest,,,0
+volt_5000__test__c1,volt_5000,voltspike,G1,voltage,test,1,5,Local-Vol Corridor Consensus,,,0
+volt_5000__test__c1,volt_5000,voltspike,G1,voltage,test,1,10,Median / MAD,,,0
+volt_5000__test__c1,volt_5000,voltspike,G1,voltage,test,1,10,AR,,,0
+volt_5000__test__c1,volt_5000,voltspike,G1,voltage,test,1,10,Quantile Thresholding,,,0
+volt_5000__test__c1,volt_5000,voltspike,G1,voltage,test,1,10,NMS,,,0
+volt_5000__test__c1,volt_5000,voltspike,G1,voltage,test,1,10,Robust Dyn-Dur,,,0
+volt_5000__test__c1,volt_5000,voltspike,G1,voltage,test,1,10,Adaptive Trend-Deriv-Var,,,0
+volt_5000__test__c1,volt_5000,voltspike,G1,voltage,test,1,10,Isolation Forest,,,0
+volt_5000__test__c1,volt_5000,voltspike,G1,voltage,test,1,10,Local-Vol Corridor Consensus,,,0
+volt_5000__test__c1,volt_5000,voltspike,G1,voltage,test,1,15,Median / MAD,,,0
+volt_5000__test__c1,volt_5000,voltspike,G1,voltage,test,1,15,AR,,,0
+volt_5000__test__c1,volt_5000,voltspike,G1,voltage,test,1,15,Quantile Thresholding,,,0
+volt_5000__test__c1,volt_5000,voltspike,G1,voltage,test,1,15,NMS,,,0
+volt_5000__test__c1,volt_5000,voltspike,G1,voltage,test,1,15,Robust Dyn-Dur,,,0
+volt_5000__test__c1,volt_5000,voltspike,G1,voltage,test,1,15,Adaptive Trend-Deriv-Var,,,0
+volt_5000__test__c1,volt_5000,voltspike,G1,voltage,test,1,15,Isolation Forest,,,0
+volt_5000__test__c1,volt_5000,voltspike,G1,voltage,test,1,15,Local-Vol Corridor Consensus,,,0
+volt_5000__test__c1,volt_5000,voltspike,G1,voltage,test,1,20,Median / MAD,,,0
+volt_5000__test__c1,volt_5000,voltspike,G1,voltage,test,1,20,AR,,,0
+volt_5000__test__c1,volt_5000,voltspike,G1,voltage,test,1,20,Quantile Thresholding,,,0
+volt_5000__test__c1,volt_5000,voltspike,G1,voltage,test,1,20,NMS,,,0
+volt_5000__test__c1,volt_5000,voltspike,G1,voltage,test,1,20,Robust Dyn-Dur,,,0
+volt_5000__test__c1,volt_5000,voltspike,G1,voltage,test,1,20,Adaptive Trend-Deriv-Var,,,0
+volt_5000__test__c1,volt_5000,voltspike,G1,voltage,test,1,20,Isolation Forest,,,0
+volt_5000__test__c1,volt_5000,voltspike,G1,voltage,test,1,20,Local-Vol Corridor Consensus,,,0
+volt_5000__test__c1,volt_5000,voltspike,G1,voltage,test,1,23,Median / MAD,,,0
+volt_5000__test__c1,volt_5000,voltspike,G1,voltage,test,1,23,AR,,,0
+volt_5000__test__c1,volt_5000,voltspike,G1,voltage,test,1,23,Quantile Thresholding,,,0
+volt_5000__test__c1,volt_5000,voltspike,G1,voltage,test,1,23,NMS,,,0
+volt_5000__test__c1,volt_5000,voltspike,G1,voltage,test,1,23,Robust Dyn-Dur,,,0
+volt_5000__test__c1,volt_5000,voltspike,G1,voltage,test,1,23,Adaptive Trend-Deriv-Var,,,0
+volt_5000__test__c1,volt_5000,voltspike,G1,voltage,test,1,23,Isolation Forest,,,0
+volt_5000__test__c1,volt_5000,voltspike,G1,voltage,test,1,23,Local-Vol Corridor Consensus,,,0
+volt_5000__test__c3,volt_5000,voltspike,G1,voltage,test,3,5,Median / MAD,,,0
+volt_5000__test__c3,volt_5000,voltspike,G1,voltage,test,3,5,AR,,,0
+volt_5000__test__c3,volt_5000,voltspike,G1,voltage,test,3,5,Quantile Thresholding,,,0
+volt_5000__test__c3,volt_5000,voltspike,G1,voltage,test,3,5,NMS,,,0
+volt_5000__test__c3,volt_5000,voltspike,G1,voltage,test,3,5,Robust Dyn-Dur,,,0
+volt_5000__test__c3,volt_5000,voltspike,G1,voltage,test,3,5,Adaptive Trend-Deriv-Var,,,0
+volt_5000__test__c3,volt_5000,voltspike,G1,voltage,test,3,5,Isolation Forest,,,0
+volt_5000__test__c3,volt_5000,voltspike,G1,voltage,test,3,5,Local-Vol Corridor Consensus,,,0
+volt_5000__test__c3,volt_5000,voltspike,G1,voltage,test,3,10,Median / MAD,,,0
+volt_5000__test__c3,volt_5000,voltspike,G1,voltage,test,3,10,AR,,,0
+volt_5000__test__c3,volt_5000,voltspike,G1,voltage,test,3,10,Quantile Thresholding,,,0
+volt_5000__test__c3,volt_5000,voltspike,G1,voltage,test,3,10,NMS,,,0
+volt_5000__test__c3,volt_5000,voltspike,G1,voltage,test,3,10,Robust Dyn-Dur,,,0
+volt_5000__test__c3,volt_5000,voltspike,G1,voltage,test,3,10,Adaptive Trend-Deriv-Var,,,0
+volt_5000__test__c3,volt_5000,voltspike,G1,voltage,test,3,10,Isolation Forest,,,0
+volt_5000__test__c3,volt_5000,voltspike,G1,voltage,test,3,10,Local-Vol Corridor Consensus,,,0
+volt_5000__test__c3,volt_5000,voltspike,G1,voltage,test,3,15,Median / MAD,,,0
+volt_5000__test__c3,volt_5000,voltspike,G1,voltage,test,3,15,AR,,,0
+volt_5000__test__c3,volt_5000,voltspike,G1,voltage,test,3,15,Quantile Thresholding,,,0
+volt_5000__test__c3,volt_5000,voltspike,G1,voltage,test,3,15,NMS,,,0
+volt_5000__test__c3,volt_5000,voltspike,G1,voltage,test,3,15,Robust Dyn-Dur,,,0
+volt_5000__test__c3,volt_5000,voltspike,G1,voltage,test,3,15,Adaptive Trend-Deriv-Var,,,0
+volt_5000__test__c3,volt_5000,voltspike,G1,voltage,test,3,15,Isolation Forest,,,0
+volt_5000__test__c3,volt_5000,voltspike,G1,voltage,test,3,15,Local-Vol Corridor Consensus,,,0
+volt_5000__test__c3,volt_5000,voltspike,G1,voltage,test,3,20,Median / MAD,,,0
+volt_5000__test__c3,volt_5000,voltspike,G1,voltage,test,3,20,AR,,,0
+volt_5000__test__c3,volt_5000,voltspike,G1,voltage,test,3,20,Quantile Thresholding,,,0
+volt_5000__test__c3,volt_5000,voltspike,G1,voltage,test,3,20,NMS,,,0
+volt_5000__test__c3,volt_5000,voltspike,G1,voltage,test,3,20,Robust Dyn-Dur,,,0
+volt_5000__test__c3,volt_5000,voltspike,G1,voltage,test,3,20,Adaptive Trend-Deriv-Var,,,0
+volt_5000__test__c3,volt_5000,voltspike,G1,voltage,test,3,20,Isolation Forest,,,0
+volt_5000__test__c3,volt_5000,voltspike,G1,voltage,test,3,20,Local-Vol Corridor Consensus,,,0
+volt_5000__test__c3,volt_5000,voltspike,G1,voltage,test,3,23,Median / MAD,,,0
+volt_5000__test__c3,volt_5000,voltspike,G1,voltage,test,3,23,AR,,,0
+volt_5000__test__c3,volt_5000,voltspike,G1,voltage,test,3,23,Quantile Thresholding,,,0
+volt_5000__test__c3,volt_5000,voltspike,G1,voltage,test,3,23,NMS,,,0
+volt_5000__test__c3,volt_5000,voltspike,G1,voltage,test,3,23,Robust Dyn-Dur,,,0
+volt_5000__test__c3,volt_5000,voltspike,G1,voltage,test,3,23,Adaptive Trend-Deriv-Var,,,0
+volt_5000__test__c3,volt_5000,voltspike,G1,voltage,test,3,23,Isolation Forest,,,0
+volt_5000__test__c3,volt_5000,voltspike,G1,voltage,test,3,23,Local-Vol Corridor Consensus,,,0
+volt_10000__test__c1,volt_10000,voltspike,G1,voltage,test,1,5,Median / MAD,,,0
+volt_10000__test__c1,volt_10000,voltspike,G1,voltage,test,1,5,AR,,,0
+volt_10000__test__c1,volt_10000,voltspike,G1,voltage,test,1,5,Quantile Thresholding,,,0
+volt_10000__test__c1,volt_10000,voltspike,G1,voltage,test,1,5,NMS,,,0
+volt_10000__test__c1,volt_10000,voltspike,G1,voltage,test,1,5,Robust Dyn-Dur,,,0
+volt_10000__test__c1,volt_10000,voltspike,G1,voltage,test,1,5,Adaptive Trend-Deriv-Var,,,0
+volt_10000__test__c1,volt_10000,voltspike,G1,voltage,test,1,5,Isolation Forest,,,0
+volt_10000__test__c1,volt_10000,voltspike,G1,voltage,test,1,5,Local-Vol Corridor Consensus,,,0
+volt_10000__test__c1,volt_10000,voltspike,G1,voltage,test,1,10,Median / MAD,,,0
+volt_10000__test__c1,volt_10000,voltspike,G1,voltage,test,1,10,AR,,,0
+volt_10000__test__c1,volt_10000,voltspike,G1,voltage,test,1,10,Quantile Thresholding,,,0
+volt_10000__test__c1,volt_10000,voltspike,G1,voltage,test,1,10,NMS,,,0
+volt_10000__test__c1,volt_10000,voltspike,G1,voltage,test,1,10,Robust Dyn-Dur,,,0
+volt_10000__test__c1,volt_10000,voltspike,G1,voltage,test,1,10,Adaptive Trend-Deriv-Var,,,0
+volt_10000__test__c1,volt_10000,voltspike,G1,voltage,test,1,10,Isolation Forest,,,0
+volt_10000__test__c1,volt_10000,voltspike,G1,voltage,test,1,10,Local-Vol Corridor Consensus,,,0
+volt_10000__test__c1,volt_10000,voltspike,G1,voltage,test,1,15,Median / MAD,,,0
+volt_10000__test__c1,volt_10000,voltspike,G1,voltage,test,1,15,AR,,,0
+volt_10000__test__c1,volt_10000,voltspike,G1,voltage,test,1,15,Quantile Thresholding,,,0
+volt_10000__test__c1,volt_10000,voltspike,G1,voltage,test,1,15,NMS,,,0
+volt_10000__test__c1,volt_10000,voltspike,G1,voltage,test,1,15,Robust Dyn-Dur,,,0
+volt_10000__test__c1,volt_10000,voltspike,G1,voltage,test,1,15,Adaptive Trend-Deriv-Var,,,0
+volt_10000__test__c1,volt_10000,voltspike,G1,voltage,test,1,15,Isolation Forest,,,0
+volt_10000__test__c1,volt_10000,voltspike,G1,voltage,test,1,15,Local-Vol Corridor Consensus,,,0
+volt_10000__test__c1,volt_10000,voltspike,G1,voltage,test,1,20,Median / MAD,,,0
+volt_10000__test__c1,volt_10000,voltspike,G1,voltage,test,1,20,AR,,,0
+volt_10000__test__c1,volt_10000,voltspike,G1,voltage,test,1,20,Quantile Thresholding,,,0
+volt_10000__test__c1,volt_10000,voltspike,G1,voltage,test,1,20,NMS,,,0
+volt_10000__test__c1,volt_10000,voltspike,G1,voltage,test,1,20,Robust Dyn-Dur,,,0
+volt_10000__test__c1,volt_10000,voltspike,G1,voltage,test,1,20,Adaptive Trend-Deriv-Var,,,0
+volt_10000__test__c1,volt_10000,voltspike,G1,voltage,test,1,20,Isolation Forest,,,0
+volt_10000__test__c1,volt_10000,voltspike,G1,voltage,test,1,20,Local-Vol Corridor Consensus,,,0
+volt_10000__test__c1,volt_10000,voltspike,G1,voltage,test,1,23,Median / MAD,,,0
+volt_10000__test__c1,volt_10000,voltspike,G1,voltage,test,1,23,AR,,,0
+volt_10000__test__c1,volt_10000,voltspike,G1,voltage,test,1,23,Quantile Thresholding,,,0
+volt_10000__test__c1,volt_10000,voltspike,G1,voltage,test,1,23,NMS,,,0
+volt_10000__test__c1,volt_10000,voltspike,G1,voltage,test,1,23,Robust Dyn-Dur,,,0
+volt_10000__test__c1,volt_10000,voltspike,G1,voltage,test,1,23,Adaptive Trend-Deriv-Var,,,0
+volt_10000__test__c1,volt_10000,voltspike,G1,voltage,test,1,23,Isolation Forest,,,0
+volt_10000__test__c1,volt_10000,voltspike,G1,voltage,test,1,23,Local-Vol Corridor Consensus,,,0
+volt_10000__test__c3,volt_10000,voltspike,G1,voltage,test,3,5,Median / MAD,,,0
+volt_10000__test__c3,volt_10000,voltspike,G1,voltage,test,3,5,AR,,,0
+volt_10000__test__c3,volt_10000,voltspike,G1,voltage,test,3,5,Quantile Thresholding,,,0
+volt_10000__test__c3,volt_10000,voltspike,G1,voltage,test,3,5,NMS,,,0
+volt_10000__test__c3,volt_10000,voltspike,G1,voltage,test,3,5,Robust Dyn-Dur,,,0
+volt_10000__test__c3,volt_10000,voltspike,G1,voltage,test,3,5,Adaptive Trend-Deriv-Var,,,0
+volt_10000__test__c3,volt_10000,voltspike,G1,voltage,test,3,5,Isolation Forest,,,0
+volt_10000__test__c3,volt_10000,voltspike,G1,voltage,test,3,5,Local-Vol Corridor Consensus,,,0
+volt_10000__test__c3,volt_10000,voltspike,G1,voltage,test,3,10,Median / MAD,,,0
+volt_10000__test__c3,volt_10000,voltspike,G1,voltage,test,3,10,AR,,,0
+volt_10000__test__c3,volt_10000,voltspike,G1,voltage,test,3,10,Quantile Thresholding,,,0
+volt_10000__test__c3,volt_10000,voltspike,G1,voltage,test,3,10,NMS,,,0
+volt_10000__test__c3,volt_10000,voltspike,G1,voltage,test,3,10,Robust Dyn-Dur,,,0
+volt_10000__test__c3,volt_10000,voltspike,G1,voltage,test,3,10,Adaptive Trend-Deriv-Var,,,0
+volt_10000__test__c3,volt_10000,voltspike,G1,voltage,test,3,10,Isolation Forest,,,0
+volt_10000__test__c3,volt_10000,voltspike,G1,voltage,test,3,10,Local-Vol Corridor Consensus,,,0
+volt_10000__test__c3,volt_10000,voltspike,G1,voltage,test,3,15,Median / MAD,,,0
+volt_10000__test__c3,volt_10000,voltspike,G1,voltage,test,3,15,AR,,,0
+volt_10000__test__c3,volt_10000,voltspike,G1,voltage,test,3,15,Quantile Thresholding,,,0
+volt_10000__test__c3,volt_10000,voltspike,G1,voltage,test,3,15,NMS,,,0
+volt_10000__test__c3,volt_10000,voltspike,G1,voltage,test,3,15,Robust Dyn-Dur,,,0
+volt_10000__test__c3,volt_10000,voltspike,G1,voltage,test,3,15,Adaptive Trend-Deriv-Var,,,0
+volt_10000__test__c3,volt_10000,voltspike,G1,voltage,test,3,15,Isolation Forest,,,0
+volt_10000__test__c3,volt_10000,voltspike,G1,voltage,test,3,15,Local-Vol Corridor Consensus,,,0
+volt_10000__test__c3,volt_10000,voltspike,G1,voltage,test,3,20,Median / MAD,,,0
+volt_10000__test__c3,volt_10000,voltspike,G1,voltage,test,3,20,AR,,,0
+volt_10000__test__c3,volt_10000,voltspike,G1,voltage,test,3,20,Quantile Thresholding,,,0
+volt_10000__test__c3,volt_10000,voltspike,G1,voltage,test,3,20,NMS,,,0
+volt_10000__test__c3,volt_10000,voltspike,G1,voltage,test,3,20,Robust Dyn-Dur,,,0
+volt_10000__test__c3,volt_10000,voltspike,G1,voltage,test,3,20,Adaptive Trend-Deriv-Var,,,0
+volt_10000__test__c3,volt_10000,voltspike,G1,voltage,test,3,20,Isolation Forest,,,0
+volt_10000__test__c3,volt_10000,voltspike,G1,voltage,test,3,20,Local-Vol Corridor Consensus,,,0
+volt_10000__test__c3,volt_10000,voltspike,G1,voltage,test,3,23,Median / MAD,,,0
+volt_10000__test__c3,volt_10000,voltspike,G1,voltage,test,3,23,AR,,,0
+volt_10000__test__c3,volt_10000,voltspike,G1,voltage,test,3,23,Quantile Thresholding,,,0
+volt_10000__test__c3,volt_10000,voltspike,G1,voltage,test,3,23,NMS,,,0
+volt_10000__test__c3,volt_10000,voltspike,G1,voltage,test,3,23,Robust Dyn-Dur,,,0
+volt_10000__test__c3,volt_10000,voltspike,G1,voltage,test,3,23,Adaptive Trend-Deriv-Var,,,0
+volt_10000__test__c3,volt_10000,voltspike,G1,voltage,test,3,23,Isolation Forest,,,0
+volt_10000__test__c3,volt_10000,voltspike,G1,voltage,test,3,23,Local-Vol Corridor Consensus,,,0

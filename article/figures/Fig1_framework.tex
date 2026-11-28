@@ -1,0 +1,140 @@
+% Figure 1: framework of the study. Drawn at the MDPI text width (13.86 cm) in the article font (Palatino, 8 pt),
+% so \includegraphics[width=\linewidth] keeps it at scale 1 and its text matches the article.
+% Build Fig1_framework.pdf with `make fig1` in the repository root, or with `pdflatex Fig1_framework.tex` in Fig/.
+\documentclass[10pt]{article} % the page is cropped to the picture at the end (no standalone class needed)
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{mathpazo}
+\usepackage{tikz}
+\usetikzlibrary{positioning,arrows.meta}
+
+\definecolor{navy}{HTML}{1F2F4A}
+\definecolor{slate}{HTML}{5B6676}
+\definecolor{chipline}{HTML}{C3C9D2}
+\definecolor{cardline}{HTML}{B9B4D6}
+\definecolor{tint0}{HTML}{F1F2F4}
+\definecolor{tint1}{HTML}{E9F0F8}
+\definecolor{tint2}{HTML}{E7F1EB}
+\definecolor{tint3}{HTML}{EEEDF7}
+\definecolor{tint4}{HTML}{F8F0E1}
+\definecolor{tint5}{HTML}{EEF0F3}
+\definecolor{tint6}{HTML}{E7F1EB}
+
+% geometry (cm)
+\def\W{13.80}  % total width; with the 1 pt border the PDF is 13.87 cm wide (text width 13.86 cm)
+\def\LW{2.45}  % stage-label column
+\def\Pad{0.12} % padding inside a stage
+\def\Gap{0.32} % vertical gap between stages
+\pgfmathsetmacro{\X}{\LW+\Pad}        % left edge of the stage content
+\pgfmathsetmacro{\CW}{\W-\LW-2*\Pad}  % width of the stage content
+\def\Y{0}
+
+% \stage[outline options]{height}{label colour}{fill}{label}: draws a stage below the previous one and sets
+% \C (vertical centre) and \chipH (height of the boxes in a single-row stage)
+\newcommand{\stage}[5][]{%
+  \pgfmathsetmacro{\B}{\Y-#2}\xdef\B{\B}%
+  \pgfmathsetmacro{\C}{\Y-#2/2}\xdef\C{\C}%
+  \pgfmathsetmacro{\chipH}{#2-2*\Pad}\xdef\chipH{\chipH}%
+  \ifdim\Y pt<0pt \draw[-{Stealth[length=4pt]}, navy, line width=0.8pt] (\LW/2,\Y+\Gap) -- (\LW/2,\Y); \fi
+  \begin{scope}
+    \clip[rounded corners=3pt] (0,\Y) rectangle (\W,\B);
+    \fill[#4] (0,\Y) rectangle (\W,\B);
+    \fill[#3] (0,\Y) rectangle (\LW,\B);
+  \end{scope}
+  \draw[navy, line width=0.5pt, rounded corners=3pt, #1] (0,\Y) rectangle (\W,\B);
+  \node[text width=\LW cm-0.24cm, align=center, text=white, font=\footnotesize\bfseries\linespread{0.95}\selectfont]
+    at (\LW/2,\C) {#5};
+  \pgfmathsetmacro{\Ynext}{\B-\Gap}\xdef\Y{\Ynext}%
+}
+
+\tikzset{
+  chip/.style={draw=chipline, line width=0.4pt, fill=white, rounded corners=2pt, align=center,
+               font=\footnotesize\linespread{0.95}\selectfont, inner xsep=3pt, inner ysep=2pt,
+               minimum height=\chipH cm, text width=#1cm-6pt},
+  to/.style={-{Stealth[length=3.5pt]}, navy, line width=0.6pt},
+  card/.style={draw=cardline, line width=0.4pt, fill=white, rounded corners=2pt},
+}
+
+\begin{document}
+\hyphenpenalty=10000 \exhyphenpenalty=10000 % no hyphenation in the boxes
+\newsavebox\figbox
+\sbox\figbox{\begin{tikzpicture}[x=1cm, y=1cm, node distance=0.42cm]
+
+% ---------------------------------------------------------------- 0 injection (evaluation only)
+\stage[dashed, dash pattern=on 2.5pt off 1.5pt]{1.25}{slate}{tint0}%
+  {0~~Anomaly and attack injection\\[1pt]{\scriptsize\mdseries\itshape evaluation only}}
+\node[chip=\CW, inner xsep=2pt, text width=\CW cm-4pt, anchor=west, align=left] at (\X,\C) {%
+  \begin{tabular}{@{}l@{\enspace}l@{}}
+    \textbf{Attack scenarios} & point $\cdot$ block $\cdot$ drift $\cdot$ mixed\\
+    \textbf{Anomaly types}    & short-term $\cdot$ long-term $\cdot$ combined $\cdot$ voltage channel faults (controls)
+  \end{tabular}\\[1pt]
+  {\scriptsize\itshape\color{slate} Overlays on copies of the battery-level or cell-voltage stream; the labels are used only for scoring.}};
+
+% ---------------------------------------------------------------- 1 input
+\stage{1.0}{navy}{tint1}{1~~Input and preprocessing}
+\pgfmathsetmacro{\w}{(\CW-0.84)/3}
+\node[chip=\w, anchor=west] (i1) at (\X,\C) {Battery level and auxiliary cell voltage};
+\node[chip=\w, right=of i1] (i2) {Cleaning, alignment and normalization};
+\node[chip=\w, right=of i2] (i3) {Windowing and feature preparation};
+\draw[to] (i1) -- (i2); \draw[to] (i2) -- (i3);
+
+% ---------------------------------------------------------------- 2 neural networks
+\stage{1.0}{navy}{tint2}{2~~Neural network analysis}
+\node[chip=\CW, anchor=west] at (\X,\C) {Model-derived representations and reconstruction information};
+
+% ---------------------------------------------------------------- 3 parallel detection (four cards)
+% only the methods of the comparative evaluation; the additional procedures of Section 2.6 are not shown
+\def\SH{2.6}
+\stage{\SH}{navy}{tint3}{3~~Parallel anomaly detection\\[1pt]{\scriptsize\mdseries\itshape independent branches A--D}}
+\pgfmathsetmacro{\cw}{(\CW-3*0.08)/4} % four cards of equal width
+\xdef\xl{\X}
+\foreach \g/\name/\methods [count=\i from 0] in {%
+  A/Statistical/{Median/MAD\\[2pt] Quantile Thresholding},
+  B/Model-based and machine learning/{Autoregressive model (AR)\\[2pt] Isolation Forest},
+  C/Modified and adaptive/{Robust Dyn-Dur\\[2pt] Adaptive TDV\\[2pt] LVCC},
+  D/Cross-sensor consistency/{Voltage Cross-Check\\[2pt] {\scriptsize\itshape battery level vs.\ level implied by the cell voltage}}} {
+  \draw[card] (\xl,\C+\SH/2-\Pad) rectangle (\xl+\cw,\C-\SH/2+\Pad);
+  \node[anchor=north, text width=\cw cm-0.1cm, minimum height=0.68cm, align=center, inner sep=0pt,
+        font=\footnotesize\bfseries\linespread{0.95}\selectfont, text=navy]
+    at (\xl+\cw/2,\C+\SH/2-\Pad-0.07) {\g\enspace\name};
+  \draw[cardline, line width=0.4pt] (\xl+0.1,\C+\SH/2-\Pad-0.82) -- (\xl+\cw-0.1,\C+\SH/2-\Pad-0.82);
+  \node[anchor=north, text width=\cw cm-0.1cm, align=center, inner sep=0pt,
+        font=\footnotesize\linespread{0.95}\selectfont]
+    at (\xl+\cw/2,\C+\SH/2-\Pad-0.92) {\methods};
+  \pgfmathsetmacro{\xn}{\xl+\cw+0.08}\xdef\xl{\xn}
+}
+
+% ---------------------------------------------------------------- 4 score integration
+\stage{1.0}{navy}{tint4}{4~~Score integration and confirmation}
+\node[chip=\w, anchor=west] (s1) at (\X,\C) {Candidate scores and anomaly indications};
+\node[chip=\w, right=of s1] (s2) {Score integration and confirmation logic};
+\node[chip=\w, right=of s2] (s3) {Confirmed anomaly candidates};
+\draw[to] (s1) -- (s2); \draw[to] (s2) -- (s3);
+
+% ---------------------------------------------------------------- 5 temporal post-processing
+\stage{1.0}{navy}{tint5}{5~~Temporal post-processing}
+\pgfmathsetmacro{\wt}{(\CW-0.84-4.8)/2}
+\node[chip=\wt, anchor=west] (t1) at (\X,\C) {Score handling};
+\node[chip=4.8, right=of t1] (t2) {Non-Maximum Suppression (NMS), where applied};
+\node[chip=\wt, right=of t2] (t3) {Temporal localization};
+\draw[to] (t1) -- (t2); \draw[to] (t2) -- (t3);
+
+% ---------------------------------------------------------------- 6 final handling
+\stage{1.25}{navy}{tint6}{6~~Final anomaly handling}
+\pgfmathsetmacro{\wm}{6.15}
+\pgfmathsetmacro{\ws}{(\CW-0.84-\wm)/2}
+\node[chip=\ws, anchor=west] (f1) at (\X,\C) {Anomaly identification};
+\node[chip=\wm, right=of f1] (f2)
+  {\textbf{Combined correction policy}\\[1pt]
+   Quantile Thresholding $\rightarrow$ interpolation repair\\
+   Voltage Cross-Check $\rightarrow$ voltage reconstruction};
+\node[chip=\ws, right=of f2] (f3) {Performance evaluation};
+\draw[to] (f1) -- (f2); \draw[to] (f2) -- (f3);
+
+\end{tikzpicture}}
+% page = picture + 1 pt border
+\pdfpagewidth=\dimexpr\wd\figbox+2pt\relax
+\pdfpageheight=\dimexpr\ht\figbox+\dp\figbox+2pt\relax
+\pdfhorigin=1pt \pdfvorigin=1pt \hoffset=0pt \voffset=0pt
+\shipout\box\figbox
+\end{document}

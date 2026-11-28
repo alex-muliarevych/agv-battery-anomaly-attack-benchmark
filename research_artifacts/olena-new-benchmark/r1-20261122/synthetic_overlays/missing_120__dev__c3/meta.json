@@ -1,0 +1,50 @@
+{
+ "scenario_id": "missing_120__dev__c3",
+ "key": "missing_120",
+ "family": "missing",
+ "group": "G1",
+ "channel": "target",
+ "set": "dev",
+ "client": 3,
+ "windows": [
+  3,
+  8,
+  13,
+  18
+ ],
+ "params": {
+  "len": 120
+ },
+ "family_id": 4,
+ "severity_id": 1,
+ "unit": "samples(s)",
+ "source": "src/agv_fl_security/forecast13/faults.py:inject F3 / src/agv_fl_security/olena18/scenarios.py:generate F02 (NaN)",
+ "rng": "default_rng([29, 4, 1, <window>, 3])",
+ "n_effective_target": 221,
+ "n_nominal_target": 480,
+ "n_effective_voltage": 0,
+ "events": [
+  {
+   "start": 1618,
+   "end": 1738,
+   "window": 3
+  },
+  {
+   "start": 4313,
+   "end": 4433,
+   "window": 8
+  },
+  {
+   "start": 7617,
+   "end": 7737,
+   "window": 13
+  },
+  {
+   "start": 10421,
+   "end": 10541,
+   "window": 18
+  }
+ ],
+ "sha256": "c747fa0a3c95338b7bc155bbbd16a1351f8aad12df00cf8bef30405d11362bd6",
+ "rounding": "np.rint to integer, clip to [0,100]; NaN -> notebook ffill/bfill/fillna(0)"
+}

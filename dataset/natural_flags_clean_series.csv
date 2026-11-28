@@ -1,0 +1,10 @@
+method,rows,flagged_rows,stream_pct
+Median/MAD,45000,9086,20.191
+AR,45000,6169,13.709
+Quantile Thresholding,45000,533,1.184
+NMS,45000,1431,3.180
+Robust Dyn-Dur,45000,1315,2.922
+Adaptive TDV,45000,6009,13.353
+Isolation Forest,45000,2422,5.382
+LVCC,45000,3866,8.591
+Voltage Cross-Check,45000,0,0.000

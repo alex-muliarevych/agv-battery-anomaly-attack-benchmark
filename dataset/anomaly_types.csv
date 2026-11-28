@@ -1,0 +1,22 @@
+anomaly_type,category,typical_origin,definition,in_test_set,in_final_confirmation_set
+Spike ±3,Short-term,Sensor fault or attack,"Six isolated spikes of +/-3 levels per window, random sign, minimum gap 20 samples",True,True
+Spike ±8,Short-term,Sensor fault or attack,"Six isolated spikes of +/-8 levels per window, random sign, minimum gap 20 samples",True,True
+Dropout to 0,Short-term,Sensor fault or attack,Three runs of 3-10 samples set to zero,True,True
+Step ±5,Long-term: level shift,Sensor fault or attack,"Jump of +/-5 levels from a random onset in [60, 300) to the end of the window",True,True
+Offset +2,Long-term: level shift,Attack,Offset of +2 levels for 300 samples,True,True
+Drift 0→+4,Long-term: level shift,Attack,Linear ramp from 0 to +4 levels over the whole window,True,True
+Missing 30,Long-term: held value,Sensor fault or attack,"Block of 30 missing samples, then the forward filling of the pipeline",True,True
+Missing 120,Long-term: held value,Sensor fault or attack,"Block of 120 missing samples, then the forward filling of the pipeline",True,True
+Stuck 60,Long-term: held value,Sensor fault or attack,Value at the block start held for 60 samples,True,True
+Stuck 300,Long-term: held value,Sensor fault or attack,Value at the block start held for 300 samples,True,True
+Noise sd 1,"Long-term: noise, oscillation, replay",Sensor fault or attack,Gaussian noise with standard deviation 1 level on a 200-sample block,True,True
+Noise sd 2,"Long-term: noise, oscillation, replay",Sensor fault or attack,Gaussian noise with standard deviation 2 levels on a 200-sample block,True,True
+Oscillation,"Long-term: noise, oscillation, replay",Attack,Sinusoid with amplitude 2 levels and period 20 samples on a 300-sample block,True,True
+Replay,"Long-term: noise, oscillation, replay",Attack,300-sample segment replaced by the same client's signal recorded 1200 samples earlier,True,True
+Step + spike,Combined,Attack,Step of +/-5 levels followed by spikes of +/-8 levels,False,True
+Drift + dropout,Combined,Attack,Drift from 0 to +4 levels followed by zero dropouts,False,True
+Voltage spikes ±5000 mV,Voltage channel fault,Sensor fault or attack,Six isolated voltage spikes of +/-5000 mV per window; battery level untouched,True,True
+Voltage spikes ±10000 mV,Voltage channel fault,Sensor fault or attack,Six isolated voltage spikes of +/-10000 mV per window; battery level untouched,True,True
+Voltage step,Voltage channel fault,Sensor fault or attack,Voltage step of +/-1150 mV (about 5 levels); battery level untouched,False,True
+Voltage offset,Voltage channel fault,Sensor fault or attack,Voltage offset of +460 mV (about 2 levels) for 300 samples; battery level untouched,False,True
+Voltage drift,Voltage channel fault,Sensor fault or attack,Voltage ramp from 0 to +/-920 mV (about 4 levels); battery level untouched,False,True

@@ -1,0 +1,807 @@
+{
+  "files": {
+    "cell0_source.py": "dc4056f3e4141d280474c8ec84f1b1b4779d3ffed69dff39bed630662d2b3774",
+    "Anomaly&FL.ipynb": "7c181f9ce581a2b82b8b1eedbfc14250832862337a35c85ee6d55c870c7e7916",
+    "out_client1.csv": "6d9264f21096a0b69fc412813c249d2f6bb7c86154e067afef21bc029e5c3a09",
+    "out_client2.csv": "a05cf6c432f7fc4b5d15b07e438d59e0108fd80813e0d4a80451a6fd6e221f4e",
+    "out_client3.csv": "19121ad1a35df1ce9b715c0a3c22c827c664393a42543f62769ed9b6765c1390",
+    "var_list.txt": "bd12b9c7fe8c150606726e68294126da64bf71ad0bb1fcdb5a9ebc25e59afad6"
+  },
+  "var_list_lines": 219,
+  "var_list_lines_skipped_TMP_or_ScannerWarning": 6,
+  "columns_built": 230,
+  "column_construction": {
+    "function": "build_col_names (notebook l.~245)",
+    "first_col": "timestamp",
+    "names": "f'{clean(x)}_{i}' with i=enumerate(kept_names,1) (index counts ONLY kept lines)",
+    "insert_at_34": [
+      "unlisted_fh_id_6000_35",
+      "unlisted_fh_id_6000_36",
+      "unlisted_fh_id_6000_37",
+      "unlisted_fh_id_6000_38",
+      "unlisted_fh_id_6000_39"
+    ],
+    "insert_at_174": [
+      "unlisted_navigation_command_175",
+      "unlisted_navigation_command_176",
+      "unlisted_navigation_command_177",
+      "unlisted_navigation_command_178",
+      "unlisted_navigation_command_179",
+      "unlisted_navigation_command_180",
+      "unlisted_navigation_command_181",
+      "unlisted_navigation_command_182",
+      "unlisted_navigation_command_183",
+      "unlisted_navigation_command_184",
+      "unlisted_navigation_command_185"
+    ],
+    "assert_in_load_client": "len(cols) == number of CSV columns of each file"
+  },
+  "target_col": "fh6000ens_energy_signalsbattery_value_64",
+  "voltage_col": "fh6000ens_energy_signalsbattery_cell_voltage_63",
+  "target_col_index_in_cols": 69,
+  "voltage_col_index_in_cols": 68,
+  "target_var_list_line_guess": null,
+  "pipeline": [
+    "pd.read_csv(header=None,names=cols)",
+    "to_datetime(errors='coerce') -> dropna(timestamp) -> set_index -> sort_index",
+    "select_dtypes('number')",
+    "trim first 1000 rows (iloc[1000:])",
+    "min_len across clients; usable_len = window_size + floor((min_len-window_size)/step)*step",
+    "truncate each client to usable_len; THEN ffill().bfill().fillna(0.0) (after truncation)",
+    "signals_1d/voltages_1d = plain float64 arrays (timestamp index discarded)"
+  ],
+  "target_name_in_var_list": [
+    "FH.6000.[CRENS] - Collaborative Robot Energy Signals.CR Battery value",
+    "FH.6000.[ENS] - Energy Signals.Battery value"
+  ],
+  "voltage_name_in_var_list": [
+    "FH.6000.[CRENS] - Collaborative Robot Energy Signals.CR Battery cell voltage",
+    "FH.6000.[ENS] - Energy Signals.Battery cell voltage"
+  ],
+  "min_len_after_trim": 15187,
+  "usable_len_formula_result": 15000,
+  "n_windows": 25,
+  "truncation_note": "after trim, usable_len = min(min_len, 600 + (n_steps-1)*600): inspect reg['usable_len_formula_result']",
+  "per_client": {
+    "1": {
+      "rows_raw": 20466,
+      "bad_timestamp_rows": 0,
+      "rows_after_dropna_ts": 20466,
+      "timestamps_already_sorted": true,
+      "duplicate_timestamps_after_sort": 0,
+      "numeric_columns_after_select": 55,
+      "rows_after_trim_1000": 19466,
+      "rows_used": 15000,
+      "first_ts_used": "2025-07-26 12:00:40.995000",
+      "last_ts_used": "2025-07-26 16:10:48.578000",
+      "median_dt_s": 1.044,
+      "min_dt_s": 0.034,
+      "max_dt_s": 2.136,
+      "n_gaps_gt_2s": 3,
+      "gaps_gt_2s": [
+        {
+          "idx": 6775,
+          "dt_s": 2.136,
+          "prev_ts": "2025-07-26 13:53:36.377000",
+          "ts": "2025-07-26 13:53:38.513000"
+        },
+        {
+          "idx": 7258,
+          "dt_s": 2.013,
+          "prev_ts": "2025-07-26 14:01:40.690000",
+          "ts": "2025-07-26 14:01:42.703000"
+        },
+        {
+          "idx": 11197,
+          "dt_s": 2.01,
+          "prev_ts": "2025-07-26 15:07:23.381000",
+          "ts": "2025-07-26 15:07:25.391000"
+        }
+      ],
+      "gap_index_note": "a gap at idx i means rows i-1 and i are dt_s apart; windows (600-row blocks) treat them as adjacent",
+      "target_nan_in_used_before_fill": 0,
+      "voltage_nan_in_used_before_fill": 0,
+      "target": {
+        "min": 49.0,
+        "max": 81.0,
+        "mean": 65.823,
+        "std": 9.354696022141322,
+        "median": 66.0,
+        "p01": 49.0,
+        "p99": 81.0
+      },
+      "voltage": {
+        "min": 41515.0,
+        "max": 48973.0,
+        "mean": 45473.06533333333,
+        "std": 2138.329532726786,
+        "median": 45526.0,
+        "p01": 41727.0,
+        "p99": 48868.0
+      },
+      "target_unique_values": 33,
+      "target_all_integer": true,
+      "target_abs_diff_max": 2.0,
+      "target_frac_diff_zero": 0.9120608040536036,
+      "voltage_all_integer": true
+    },
+    "2": {
+      "rows_raw": 16187,
+      "bad_timestamp_rows": 0,
+      "rows_after_dropna_ts": 16187,
+      "timestamps_already_sorted": true,
+      "duplicate_timestamps_after_sort": 0,
+      "numeric_columns_after_select": 55,
+      "rows_after_trim_1000": 15187,
+      "rows_used": 15000,
+      "first_ts_used": "2025-07-28 15:41:40.688000",
+      "last_ts_used": "2025-07-28 19:55:19.032000",
+      "median_dt_s": 1.046,
+      "min_dt_s": 0.032,
+      "max_dt_s": 213.67,
+      "n_gaps_gt_2s": 4,
+      "gaps_gt_2s": [
+        {
+          "idx": 5571,
+          "dt_s": 2.145,
+          "prev_ts": "2025-07-28 17:14:30.431000",
+          "ts": "2025-07-28 17:14:32.576000"
+        },
+        {
+          "idx": 5707,
+          "dt_s": 2.023,
+          "prev_ts": "2025-07-28 17:16:47.511000",
+          "ts": "2025-07-28 17:16:49.534000"
+        },
+        {
+          "idx": 7136,
+          "dt_s": 2.078,
+          "prev_ts": "2025-07-28 17:40:40.793000",
+          "ts": "2025-07-28 17:40:42.871000"
+        },
+        {
+          "idx": 14984,
+          "dt_s": 213.67,
+          "prev_ts": "2025-07-28 19:51:30.335000",
+          "ts": "2025-07-28 19:55:04.005000"
+        }
+      ],
+      "gap_index_note": "a gap at idx i means rows i-1 and i are dt_s apart; windows (600-row blocks) treat them as adjacent",
+      "target_nan_in_used_before_fill": 0,
+      "voltage_nan_in_used_before_fill": 0,
+      "target": {
+        "min": 1.0,
+        "max": 75.0,
+        "mean": 54.5942,
+        "std": 14.158603733890335,
+        "median": 57.0,
+        "p01": 11.990000000000009,
+        "p99": 74.0
+      },
+      "voltage": {
+        "min": 30575.0,
+        "max": 47565.0,
+        "mean": 42902.44326666667,
+        "std": 3241.4534487450733,
+        "median": 43412.0,
+        "p01": 33069.48,
+        "p99": 47355.0
+      },
+      "target_unique_values": 75,
+      "target_all_integer": true,
+      "target_abs_diff_max": 2.0,
+      "target_frac_diff_zero": 0.8800586705780385,
+      "voltage_all_integer": true
+    },
+    "3": {
+      "rows_raw": 19645,
+      "bad_timestamp_rows": 0,
+      "rows_after_dropna_ts": 19645,
+      "timestamps_already_sorted": true,
+      "duplicate_timestamps_after_sort": 0,
+      "numeric_columns_after_select": 55,
+      "rows_after_trim_1000": 18645,
+      "rows_used": 15000,
+      "first_ts_used": "2025-07-29 10:00:40.406000",
+      "last_ts_used": "2025-07-29 14:10:41.262000",
+      "median_dt_s": 0.989,
+      "min_dt_s": 0.016,
+      "max_dt_s": 2.156,
+      "n_gaps_gt_2s": 1,
+      "gaps_gt_2s": [
+        {
+          "idx": 4228,
+          "dt_s": 2.156,
+          "prev_ts": "2025-07-29 11:11:08.740000",
+          "ts": "2025-07-29 11:11:10.896000"
+        }
+      ],
+      "gap_index_note": "a gap at idx i means rows i-1 and i are dt_s apart; windows (600-row blocks) treat them as adjacent",
+      "target_nan_in_used_before_fill": 0,
+      "voltage_nan_in_used_before_fill": 0,
+      "target": {
+        "min": 46.0,
+        "max": 80.0,
+        "mean": 63.986666666666665,
+        "std": 9.701660797112122,
+        "median": 64.0,
+        "p01": 48.0,
+        "p99": 80.0
+      },
+      "voltage": {
+        "min": 41022.0,
+        "max": 48833.0,
+        "mean": 45050.376,
+        "std": 2223.618749986307,
+        "median": 45103.0,
+        "p01": 41305.0,
+        "p99": 48691.0
+      },
+      "target_unique_values": 35,
+      "target_all_integer": true,
+      "target_abs_diff_max": 2.0,
+      "target_frac_diff_zero": 0.8959930662044137,
+      "voltage_all_integer": true
+    }
+  },
+  "window_level_ranges": {
+    "1": {
+      "per_window_target_min_max_voltage_min_max": [
+        {
+          "window_id": 0,
+          "t_min": 79.0,
+          "t_max": 81.0,
+          "v_min": 48559.0,
+          "v_max": 48973.0
+        },
+        {
+          "window_id": 1,
+          "t_min": 79.0,
+          "t_max": 81.0,
+          "v_min": 48450.0,
+          "v_max": 48903.0
+        },
+        {
+          "window_id": 2,
+          "t_min": 78.0,
+          "t_max": 80.0,
+          "v_min": 48200.0,
+          "v_max": 48763.0
+        },
+        {
+          "window_id": 3,
+          "t_min": 76.0,
+          "t_max": 79.0,
+          "v_min": 47918.0,
+          "v_max": 48480.0
+        },
+        {
+          "window_id": 4,
+          "t_min": 75.0,
+          "t_max": 78.0,
+          "v_min": 47637.0,
+          "v_max": 48200.0
+        },
+        {
+          "window_id": 5,
+          "t_min": 74.0,
+          "t_max": 76.0,
+          "v_min": 47285.0,
+          "v_max": 47848.0
+        },
+        {
+          "window_id": 6,
+          "t_min": 72.0,
+          "t_max": 75.0,
+          "v_min": 46932.0,
+          "v_max": 47522.0
+        },
+        {
+          "window_id": 7,
+          "t_min": 71.0,
+          "t_max": 73.0,
+          "v_min": 46652.0,
+          "v_max": 47215.0
+        },
+        {
+          "window_id": 8,
+          "t_min": 69.0,
+          "t_max": 72.0,
+          "v_min": 46300.0,
+          "v_max": 46862.0
+        },
+        {
+          "window_id": 9,
+          "t_min": 68.0,
+          "t_max": 71.0,
+          "v_min": 46019.0,
+          "v_max": 46565.0
+        },
+        {
+          "window_id": 10,
+          "t_min": 67.0,
+          "t_max": 69.0,
+          "v_min": 45737.0,
+          "v_max": 46300.0
+        },
+        {
+          "window_id": 11,
+          "t_min": 66.0,
+          "t_max": 68.0,
+          "v_min": 45454.0,
+          "v_max": 46019.0
+        },
+        {
+          "window_id": 12,
+          "t_min": 65.0,
+          "t_max": 67.0,
+          "v_min": 45174.0,
+          "v_max": 45737.0
+        },
+        {
+          "window_id": 13,
+          "t_min": 63.0,
+          "t_max": 66.0,
+          "v_min": 44821.0,
+          "v_max": 45454.0
+        },
+        {
+          "window_id": 14,
+          "t_min": 62.0,
+          "t_max": 64.0,
+          "v_min": 44506.0,
+          "v_max": 45104.0
+        },
+        {
+          "window_id": 15,
+          "t_min": 60.0,
+          "t_max": 63.0,
+          "v_min": 44189.0,
+          "v_max": 44821.0
+        },
+        {
+          "window_id": 16,
+          "t_min": 59.0,
+          "t_max": 61.0,
+          "v_min": 43871.0,
+          "v_max": 44471.0
+        },
+        {
+          "window_id": 17,
+          "t_min": 58.0,
+          "t_max": 60.0,
+          "v_min": 43595.0,
+          "v_max": 44189.0
+        },
+        {
+          "window_id": 18,
+          "t_min": 57.0,
+          "t_max": 59.0,
+          "v_min": 43339.0,
+          "v_max": 43908.0
+        },
+        {
+          "window_id": 19,
+          "t_min": 55.0,
+          "t_max": 58.0,
+          "v_min": 43063.0,
+          "v_max": 43626.0
+        },
+        {
+          "window_id": 20,
+          "t_min": 54.0,
+          "t_max": 57.0,
+          "v_min": 42799.0,
+          "v_max": 43346.0
+        },
+        {
+          "window_id": 21,
+          "t_min": 53.0,
+          "t_max": 56.0,
+          "v_min": 42570.0,
+          "v_max": 43133.0
+        },
+        {
+          "window_id": 22,
+          "t_min": 52.0,
+          "t_max": 54.0,
+          "v_min": 42257.0,
+          "v_max": 42853.0
+        },
+        {
+          "window_id": 23,
+          "t_min": 50.0,
+          "t_max": 53.0,
+          "v_min": 41868.0,
+          "v_max": 42500.0
+        },
+        {
+          "window_id": 24,
+          "t_min": 49.0,
+          "t_max": 51.0,
+          "v_min": 41515.0,
+          "v_max": 42148.0
+        }
+      ],
+      "idx_target_min": 14673,
+      "idx_voltage_min": 14940,
+      "target_first_idx_le_5": null,
+      "max_single_step_target_drop": -2.0,
+      "idx_of_max_drop": 2035,
+      "max_single_step_voltage_drop": -347.0,
+      "idx_of_max_voltage_drop": 14683
+    },
+    "2": {
+      "per_window_target_min_max_voltage_min_max": [
+        {
+          "window_id": 0,
+          "t_min": 72.0,
+          "t_max": 75.0,
+          "v_min": 46932.0,
+          "v_max": 47565.0
+        },
+        {
+          "window_id": 1,
+          "t_min": 70.0,
+          "t_max": 73.0,
+          "v_min": 46510.0,
+          "v_max": 47147.0
+        },
+        {
+          "window_id": 2,
+          "t_min": 69.0,
+          "t_max": 72.0,
+          "v_min": 46229.0,
+          "v_max": 46792.0
+        },
+        {
+          "window_id": 3,
+          "t_min": 68.0,
+          "t_max": 70.0,
+          "v_min": 45893.0,
+          "v_max": 46440.0
+        },
+        {
+          "window_id": 4,
+          "t_min": 66.0,
+          "t_max": 69.0,
+          "v_min": 45605.0,
+          "v_max": 46159.0
+        },
+        {
+          "window_id": 5,
+          "t_min": 65.0,
+          "t_max": 68.0,
+          "v_min": 45380.0,
+          "v_max": 45947.0
+        },
+        {
+          "window_id": 6,
+          "t_min": 64.0,
+          "t_max": 66.0,
+          "v_min": 45034.0,
+          "v_max": 45597.0
+        },
+        {
+          "window_id": 7,
+          "t_min": 62.0,
+          "t_max": 65.0,
+          "v_min": 44681.0,
+          "v_max": 45308.0
+        },
+        {
+          "window_id": 8,
+          "t_min": 61.0,
+          "t_max": 64.0,
+          "v_min": 44401.0,
+          "v_max": 44964.0
+        },
+        {
+          "window_id": 9,
+          "t_min": 60.0,
+          "t_max": 62.0,
+          "v_min": 44036.0,
+          "v_max": 44681.0
+        },
+        {
+          "window_id": 10,
+          "t_min": 58.0,
+          "t_max": 61.0,
+          "v_min": 43696.0,
+          "v_max": 44329.0
+        },
+        {
+          "window_id": 11,
+          "t_min": 57.0,
+          "t_max": 59.0,
+          "v_min": 43346.0,
+          "v_max": 43978.0
+        },
+        {
+          "window_id": 12,
+          "t_min": 55.0,
+          "t_max": 58.0,
+          "v_min": 43063.0,
+          "v_max": 43679.0
+        },
+        {
+          "window_id": 13,
+          "t_min": 54.0,
+          "t_max": 57.0,
+          "v_min": 42818.0,
+          "v_max": 43416.0
+        },
+        {
+          "window_id": 14,
+          "t_min": 53.0,
+          "t_max": 55.0,
+          "v_min": 42434.0,
+          "v_max": 43063.0
+        },
+        {
+          "window_id": 15,
+          "t_min": 51.0,
+          "t_max": 54.0,
+          "v_min": 42148.0,
+          "v_max": 42783.0
+        },
+        {
+          "window_id": 16,
+          "t_min": 49.0,
+          "t_max": 53.0,
+          "v_min": 41727.0,
+          "v_max": 42430.0
+        },
+        {
+          "window_id": 17,
+          "t_min": 49.0,
+          "t_max": 51.0,
+          "v_min": 41515.0,
+          "v_max": 42043.0
+        },
+        {
+          "window_id": 18,
+          "t_min": 47.0,
+          "t_max": 50.0,
+          "v_min": 41165.0,
+          "v_max": 41795.0
+        },
+        {
+          "window_id": 19,
+          "t_min": 45.0,
+          "t_max": 49.0,
+          "v_min": 40672.0,
+          "v_max": 41515.0
+        },
+        {
+          "window_id": 20,
+          "t_min": 41.0,
+          "t_max": 46.0,
+          "v_min": 39827.0,
+          "v_max": 40952.0
+        },
+        {
+          "window_id": 21,
+          "t_min": 36.0,
+          "t_max": 42.0,
+          "v_min": 38633.0,
+          "v_max": 40109.0
+        },
+        {
+          "window_id": 22,
+          "t_min": 30.0,
+          "t_max": 37.0,
+          "v_min": 37297.0,
+          "v_max": 38911.0
+        },
+        {
+          "window_id": 23,
+          "t_min": 23.0,
+          "t_max": 32.0,
+          "v_min": 35766.0,
+          "v_max": 37646.0
+        },
+        {
+          "window_id": 24,
+          "t_min": 1.0,
+          "t_max": 24.0,
+          "v_min": 30575.0,
+          "v_max": 35958.0
+        }
+      ],
+      "idx_target_min": 14968,
+      "idx_voltage_min": 14982,
+      "target_first_idx_le_5": 14927,
+      "max_single_step_target_drop": -2.0,
+      "idx_of_max_drop": 14834,
+      "max_single_step_voltage_drop": -351.0,
+      "idx_of_max_voltage_drop": 14851
+    },
+    "3": {
+      "per_window_target_min_max_voltage_min_max": [
+        {
+          "window_id": 0,
+          "t_min": 79.0,
+          "t_max": 80.0,
+          "v_min": 48425.0,
+          "v_max": 48833.0
+        },
+        {
+          "window_id": 1,
+          "t_min": 78.0,
+          "t_max": 80.0,
+          "v_min": 48270.0,
+          "v_max": 48748.0
+        },
+        {
+          "window_id": 2,
+          "t_min": 76.0,
+          "t_max": 79.0,
+          "v_min": 47905.0,
+          "v_max": 48551.0
+        },
+        {
+          "window_id": 3,
+          "t_min": 75.0,
+          "t_max": 78.0,
+          "v_min": 47672.0,
+          "v_max": 48200.0
+        },
+        {
+          "window_id": 4,
+          "t_min": 73.0,
+          "t_max": 76.0,
+          "v_min": 47215.0,
+          "v_max": 47918.0
+        },
+        {
+          "window_id": 5,
+          "t_min": 72.0,
+          "t_max": 75.0,
+          "v_min": 46827.0,
+          "v_max": 47495.0
+        },
+        {
+          "window_id": 6,
+          "t_min": 70.0,
+          "t_max": 73.0,
+          "v_min": 46510.0,
+          "v_max": 47073.0
+        },
+        {
+          "window_id": 7,
+          "t_min": 69.0,
+          "t_max": 72.0,
+          "v_min": 46213.0,
+          "v_max": 46792.0
+        },
+        {
+          "window_id": 8,
+          "t_min": 68.0,
+          "t_max": 70.0,
+          "v_min": 45912.0,
+          "v_max": 46440.0
+        },
+        {
+          "window_id": 9,
+          "t_min": 67.0,
+          "t_max": 69.0,
+          "v_min": 45667.0,
+          "v_max": 46213.0
+        },
+        {
+          "window_id": 10,
+          "t_min": 65.0,
+          "t_max": 68.0,
+          "v_min": 45384.0,
+          "v_max": 45947.0
+        },
+        {
+          "window_id": 11,
+          "t_min": 64.0,
+          "t_max": 67.0,
+          "v_min": 45104.0,
+          "v_max": 45667.0
+        },
+        {
+          "window_id": 12,
+          "t_min": 63.0,
+          "t_max": 65.0,
+          "v_min": 44751.0,
+          "v_max": 45314.0
+        },
+        {
+          "window_id": 13,
+          "t_min": 61.0,
+          "t_max": 64.0,
+          "v_min": 44459.0,
+          "v_max": 45034.0
+        },
+        {
+          "window_id": 14,
+          "t_min": 60.0,
+          "t_max": 63.0,
+          "v_min": 44119.0,
+          "v_max": 44735.0
+        },
+        {
+          "window_id": 15,
+          "t_min": 58.0,
+          "t_max": 61.0,
+          "v_min": 43766.0,
+          "v_max": 44401.0
+        },
+        {
+          "window_id": 16,
+          "t_min": 57.0,
+          "t_max": 59.0,
+          "v_min": 43486.0,
+          "v_max": 43987.0
+        },
+        {
+          "window_id": 17,
+          "t_min": 56.0,
+          "t_max": 58.0,
+          "v_min": 43152.0,
+          "v_max": 43750.0
+        },
+        {
+          "window_id": 18,
+          "t_min": 55.0,
+          "t_max": 57.0,
+          "v_min": 42923.0,
+          "v_max": 43486.0
+        },
+        {
+          "window_id": 19,
+          "t_min": 53.0,
+          "t_max": 56.0,
+          "v_min": 42641.0,
+          "v_max": 43203.0
+        },
+        {
+          "window_id": 20,
+          "t_min": 52.0,
+          "t_max": 55.0,
+          "v_min": 42290.0,
+          "v_max": 42923.0
+        },
+        {
+          "window_id": 21,
+          "t_min": 50.0,
+          "t_max": 53.0,
+          "v_min": 41938.0,
+          "v_max": 42570.0
+        },
+        {
+          "window_id": 22,
+          "t_min": 49.0,
+          "t_max": 52.0,
+          "v_min": 41585.0,
+          "v_max": 42220.0
+        },
+        {
+          "window_id": 23,
+          "t_min": 48.0,
+          "t_max": 50.0,
+          "v_min": 41305.0,
+          "v_max": 41868.0
+        },
+        {
+          "window_id": 24,
+          "t_min": 46.0,
+          "t_max": 49.0,
+          "v_min": 41022.0,
+          "v_max": 41655.0
+        }
+      ],
+      "idx_target_min": 14952,
+      "idx_voltage_min": 14975,
+      "target_first_idx_le_5": null,
+      "max_single_step_target_drop": -2.0,
+      "idx_of_max_drop": 960,
+      "max_single_step_voltage_drop": -353.0,
+      "idx_of_max_voltage_drop": 12293
+    }
+  }
+}

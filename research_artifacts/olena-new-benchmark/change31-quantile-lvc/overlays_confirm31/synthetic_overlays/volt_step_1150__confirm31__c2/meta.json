@@ -1,0 +1,72 @@
+{
+ "scenario_id": "volt_step_1150__confirm31__c2",
+ "key": "volt_step_1150",
+ "family": "voltstep",
+ "group": "G1",
+ "channel": "voltage",
+ "set": "confirm31",
+ "client": 2,
+ "windows": [
+  4,
+  9,
+  14,
+  19,
+  24
+ ],
+ "params": {
+  "amp": 1150,
+  "onset": [
+   60,
+   300
+  ]
+ },
+ "family_id": 11,
+ "severity_id": 0,
+ "unit": "mV(assumed)",
+ "source": "docs/research/olena31/protocols/CHANGE31_PROTOCOL.md \u00a75",
+ "rng": "default_rng([31, 11, 0, <window>, 2])",
+ "n_effective_target": 0,
+ "n_nominal_target": 0,
+ "n_effective_voltage": 1996,
+ "events": [
+  {
+   "start": 1987,
+   "end": 2400,
+   "sign": 1.0,
+   "amp_mV": 1150,
+   "window": 4
+  },
+  {
+   "start": 4870,
+   "end": 5400,
+   "sign": 1.0,
+   "amp_mV": 1150,
+   "window": 9
+  },
+  {
+   "start": 8020,
+   "end": 8400,
+   "sign": -1.0,
+   "amp_mV": 1150,
+   "window": 14
+  },
+  {
+   "start": 11028,
+   "end": 11400,
+   "sign": 1.0,
+   "amp_mV": 1150,
+   "window": 19
+  },
+  {
+   "start": 14099,
+   "end": 14400,
+   "sign": -1.0,
+   "amp_mV": 1150,
+   "window": 24
+  }
+ ],
+ "sha256": "33ddd99ac031c231ea2d6b7a1a6c61f2d4143fecff02d4033b8dca5a92dde2c4",
+ "rounding": "integer mV amplitudes; voltage ramp rounded with np.rint; target untouched",
+ "master_seed": 31,
+ "generator": "olena31/overlays31.py + olena29/synthetic.py"
+}

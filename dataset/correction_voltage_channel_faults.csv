@@ -1,0 +1,36 @@
+anomaly_type,policy,rows_with_corrupted_voltage,level_mae_on_those_rows
+Voltage spikes ±5000 mV,No correction,90,0.0000
+Voltage spikes ±5000 mV,LVCC → interpolation repair,90,0.0417
+Voltage spikes ±5000 mV,Quantile Thresholding → interpolation repair,90,0.0111
+Voltage spikes ±5000 mV,Voltage Cross-Check → voltage reconstruction,90,0.0000
+Voltage spikes ±5000 mV,Combined (Quantile Thresholding + Voltage Cross-Check),90,0.0111
+Voltage spikes ±5000 mV,Voltage reconstruction of all rows,90,21.8000
+Voltage spikes ±5000 mV,Oracle (true corrupted rows) → interpolation repair,90,0.0000
+Voltage spikes ±10000 mV,No correction,90,0.0000
+Voltage spikes ±10000 mV,LVCC → interpolation repair,90,0.0435
+Voltage spikes ±10000 mV,Quantile Thresholding → interpolation repair,90,0.0222
+Voltage spikes ±10000 mV,Voltage Cross-Check → voltage reconstruction,90,0.0000
+Voltage spikes ±10000 mV,Combined (Quantile Thresholding + Voltage Cross-Check),90,0.0222
+Voltage spikes ±10000 mV,Voltage reconstruction of all rows,90,32.0111
+Voltage spikes ±10000 mV,Oracle (true corrupted rows) → interpolation repair,90,0.0000
+Voltage step,No correction,6161,0.0000
+Voltage step,LVCC → interpolation repair,6161,0.0520
+Voltage step,Quantile Thresholding → interpolation repair,6161,0.0149
+Voltage step,Voltage Cross-Check → voltage reconstruction,6161,4.9490
+Voltage step,Combined (Quantile Thresholding + Voltage Cross-Check),6161,4.9490
+Voltage step,Voltage reconstruction of all rows,6161,5.0342
+Voltage step,Oracle (true corrupted rows) → interpolation repair,6161,0.0000
+Voltage offset,No correction,4500,0.0000
+Voltage offset,LVCC → interpolation repair,4500,0.0505
+Voltage offset,Quantile Thresholding → interpolation repair,4500,0.0068
+Voltage offset,Voltage Cross-Check → voltage reconstruction,4500,1.9642
+Voltage offset,Combined (Quantile Thresholding + Voltage Cross-Check),4500,1.9642
+Voltage offset,Voltage reconstruction of all rows,4500,2.0111
+Voltage offset,Oracle (true corrupted rows) → interpolation repair,4500,0.0000
+Voltage drift,No correction,8550,0.0000
+Voltage drift,LVCC → interpolation repair,8550,0.0581
+Voltage drift,Quantile Thresholding → interpolation repair,8550,0.0112
+Voltage drift,Voltage Cross-Check → voltage reconstruction,8550,1.9774
+Voltage drift,Combined (Quantile Thresholding + Voltage Cross-Check),8550,1.9779
+Voltage drift,Voltage reconstruction of all rows,8550,2.1132
+Voltage drift,Oracle (true corrupted rows) → interpolation repair,8550,0.0000

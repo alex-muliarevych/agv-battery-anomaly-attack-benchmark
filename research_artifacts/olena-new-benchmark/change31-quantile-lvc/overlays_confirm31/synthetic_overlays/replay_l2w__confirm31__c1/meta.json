@@ -1,0 +1,64 @@
+{
+ "scenario_id": "replay_l2w__confirm31__c1",
+ "key": "replay_l2w",
+ "family": "replay",
+ "group": "G2",
+ "channel": "target",
+ "set": "confirm31",
+ "client": 1,
+ "windows": [
+  4,
+  9,
+  14,
+  19,
+  24
+ ],
+ "params": {
+  "len": 300,
+  "lag": 1200
+ },
+ "family_id": 9,
+ "severity_id": 0,
+ "unit": "samples(s)",
+ "source": "src/agv_fl_security/olena18/scenarios.py:generate A05 (replay)",
+ "rng": "default_rng([31, 9, 0, <window>, 1])",
+ "n_effective_target": 1477,
+ "n_nominal_target": 1500,
+ "n_effective_voltage": 0,
+ "events": [
+  {
+   "start": 1866,
+   "end": 2166,
+   "lag": 1200,
+   "window": 4
+  },
+  {
+   "start": 5026,
+   "end": 5326,
+   "lag": 1200,
+   "window": 9
+  },
+  {
+   "start": 8016,
+   "end": 8316,
+   "lag": 1200,
+   "window": 14
+  },
+  {
+   "start": 10992,
+   "end": 11292,
+   "lag": 1200,
+   "window": 19
+  },
+  {
+   "start": 13941,
+   "end": 14241,
+   "lag": 1200,
+   "window": 24
+  }
+ ],
+ "sha256": "5a810ef161d32890b983bd6121db1ae813bed00db844831f450451add3f1420e",
+ "rounding": "np.rint to integer, clip to [0,100]; NaN -> notebook ffill/bfill/fillna(0)",
+ "master_seed": 31,
+ "generator": "olena31/overlays31.py + olena29/synthetic.py"
+}

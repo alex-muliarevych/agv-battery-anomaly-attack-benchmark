@@ -1,0 +1,15 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "agv-battery-anomaly-attack-benchmark"
+version = "1.0.0"
+description = "Anomaly and attack benchmark, Voltage Cross-Check and correction experiments on AGV battery telemetry"
+authors = [{ name = "Oleksandr Muliarevych" }]
+license = { text = "MIT (code); CC BY 4.0 (data, results, figures)" }
+requires-python = ">=3.12"
+dependencies = ["numpy", "pandas", "pyarrow", "scipy", "scikit-learn", "torch", "matplotlib", "pillow"]
+
+[tool.setuptools.packages.find]
+where = ["src"]

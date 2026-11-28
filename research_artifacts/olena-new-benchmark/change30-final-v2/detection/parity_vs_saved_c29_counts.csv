@@ -1,0 +1,17 @@
+set,method,label,windows_compared,all_count_columns_equal,n_flag_total_equal
+dev,AR,UNCHANGED,128,128,128
+dev,Adaptive Trend-Deriv-Var,UNCHANGED,128,128,128
+dev,Isolation Forest,UNCHANGED,128,128,128
+dev,Local-Vol Corridor Consensus,MODIFIED,128,0,1
+dev,Median / MAD,UNCHANGED,128,128,128
+dev,NMS,MODIFIED,128,10,42
+dev,Quantile Thresholding,UNCHANGED,128,128,128
+dev,Robust Dyn-Dur,MODIFIED,128,0,27
+test,AR,UNCHANGED,160,160,160
+test,Adaptive Trend-Deriv-Var,UNCHANGED,160,160,160
+test,Isolation Forest,UNCHANGED,160,160,160
+test,Local-Vol Corridor Consensus,MODIFIED,160,0,2
+test,Median / MAD,UNCHANGED,160,160,160
+test,NMS,MODIFIED,160,31,60
+test,Quantile Thresholding,UNCHANGED,160,160,160
+test,Robust Dyn-Dur,MODIFIED,160,8,41

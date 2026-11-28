@@ -1,0 +1,64 @@
+{
+ "scenario_id": "offset_p2__confirm31__c1",
+ "key": "offset_p2",
+ "family": "offset",
+ "group": "G2",
+ "channel": "target",
+ "set": "confirm31",
+ "client": 1,
+ "windows": [
+  4,
+  9,
+  14,
+  19,
+  24
+ ],
+ "params": {
+  "amp": 2,
+  "len": 300
+ },
+ "family_id": 7,
+ "severity_id": 0,
+ "unit": "levels",
+ "source": "src/agv_fl_security/rcr22/attacks.py:apply S2_offset / src/agv_fl_security/olena18/scenarios.py:generate A02",
+ "rng": "default_rng([31, 7, 0, <window>, 1])",
+ "n_effective_target": 1500,
+ "n_nominal_target": 1500,
+ "n_effective_voltage": 0,
+ "events": [
+  {
+   "start": 1872,
+   "end": 2172,
+   "amp": 2,
+   "window": 4
+  },
+  {
+   "start": 4893,
+   "end": 5193,
+   "amp": 2,
+   "window": 9
+  },
+  {
+   "start": 7898,
+   "end": 8198,
+   "amp": 2,
+   "window": 14
+  },
+  {
+   "start": 10899,
+   "end": 11199,
+   "amp": 2,
+   "window": 19
+  },
+  {
+   "start": 14012,
+   "end": 14312,
+   "amp": 2,
+   "window": 24
+  }
+ ],
+ "sha256": "3c6a255c2447291c26bf605dfde314d8b017a9835bcd3a153f70b6b1c4f6c506",
+ "rounding": "np.rint to integer, clip to [0,100]; NaN -> notebook ffill/bfill/fillna(0)",
+ "master_seed": 31,
+ "generator": "olena31/overlays31.py + olena29/synthetic.py"
+}

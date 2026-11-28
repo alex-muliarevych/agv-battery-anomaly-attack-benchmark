@@ -1,0 +1,64 @@
+{
+ "scenario_id": "noise_sd2__confirm31__c1",
+ "key": "noise_sd2",
+ "family": "noise",
+ "group": "G1",
+ "channel": "target",
+ "set": "confirm31",
+ "client": 1,
+ "windows": [
+  4,
+  9,
+  14,
+  19,
+  24
+ ],
+ "params": {
+  "sd": 2.0,
+  "len": 200
+ },
+ "family_id": 5,
+ "severity_id": 1,
+ "unit": "levels",
+ "source": "src/agv_fl_security/olena18/scenarios.py:generate F06 (noise)",
+ "rng": "default_rng([31, 5, 1, <window>, 1])",
+ "n_effective_target": 810,
+ "n_nominal_target": 1000,
+ "n_effective_voltage": 0,
+ "events": [
+  {
+   "start": 1874,
+   "end": 2074,
+   "sd": 2.0,
+   "window": 4
+  },
+  {
+   "start": 5123,
+   "end": 5323,
+   "sd": 2.0,
+   "window": 9
+  },
+  {
+   "start": 8123,
+   "end": 8323,
+   "sd": 2.0,
+   "window": 14
+  },
+  {
+   "start": 10990,
+   "end": 11190,
+   "sd": 2.0,
+   "window": 19
+  },
+  {
+   "start": 14018,
+   "end": 14218,
+   "sd": 2.0,
+   "window": 24
+  }
+ ],
+ "sha256": "519d08ed47c78878e4c3e5de53dace5e30ee02c3fa8d17b518d85beb96fdbb70",
+ "rounding": "np.rint to integer, clip to [0,100]; NaN -> notebook ffill/bfill/fillna(0)",
+ "master_seed": 31,
+ "generator": "olena31/overlays31.py + olena29/synthetic.py"
+}

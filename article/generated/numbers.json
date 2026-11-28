@@ -1,0 +1,115 @@
+{
+ "macro_test": {
+  "Voltage Cross-Check": {
+   "precision": 0.6401,
+   "recall": 0.3863,
+   "f1": 0.4421,
+   "event_f1": 0.5485,
+   "event_lift": 0.4943,
+   "neg_fpr": 0.0,
+   "stream_pct": 0.0
+  },
+  "AR": {
+   "precision": 0.4206,
+   "recall": 0.3067,
+   "f1": 0.2181,
+   "event_f1": 0.5706,
+   "event_lift": -0.0813,
+   "neg_fpr": 0.2002,
+   "stream_pct": 13.7089
+  },
+  "Quantile Thresholding": {
+   "precision": 0.4526,
+   "recall": 0.2525,
+   "f1": 0.2159,
+   "event_f1": 0.5187,
+   "event_lift": 0.3985,
+   "neg_fpr": 0.017,
+   "stream_pct": 1.1844
+  },
+  "LVCC": {
+   "precision": 0.4305,
+   "recall": 0.294,
+   "f1": 0.2066,
+   "event_f1": 0.524,
+   "event_lift": -0.0411,
+   "neg_fpr": 0.0964,
+   "stream_pct": 8.5911
+  },
+  "Isolation Forest": {
+   "precision": 0.4382,
+   "recall": 0.272,
+   "f1": 0.1936,
+   "event_f1": 0.5441,
+   "event_lift": 0.145,
+   "neg_fpr": 0.0532,
+   "stream_pct": 5.3822
+  },
+  "Adaptive TDV": {
+   "precision": 0.3286,
+   "recall": 0.2696,
+   "f1": 0.1708,
+   "event_f1": 0.458,
+   "event_lift": -0.0801,
+   "neg_fpr": 0.133,
+   "stream_pct": 13.3533
+  },
+  "Robust Dyn-Dur": {
+   "precision": 0.4916,
+   "recall": 0.2092,
+   "f1": 0.1653,
+   "event_f1": 0.5976,
+   "event_lift": 0.1659,
+   "neg_fpr": 0.0249,
+   "stream_pct": 2.9222
+  },
+  "NMS": {
+   "precision": 0.4359,
+   "recall": 0.1783,
+   "f1": 0.1332,
+   "event_f1": 0.5317,
+   "event_lift": 0.0417,
+   "neg_fpr": 0.0285,
+   "stream_pct": 3.18
+  },
+  "Median/MAD": {
+   "precision": 0.2337,
+   "recall": 0.3062,
+   "f1": 0.127,
+   "event_f1": 0.4099,
+   "event_lift": 0.0944,
+   "neg_fpr": 0.2165,
+   "stream_pct": 20.1911
+  }
+ },
+ "clean_series": {
+  "RAW": {
+   "rows_changed_per_1000": 0.0,
+   "mae_vs_clean_all_rows": 0.0
+  },
+  "CONS": {
+   "rows_changed_per_1000": 78.1111,
+   "mae_vs_clean_all_rows": 0.0567
+  },
+  "QUANT": {
+   "rows_changed_per_1000": 11.8444,
+   "mae_vs_clean_all_rows": 0.0119
+  },
+  "LVCR": {
+   "rows_changed_per_1000": 0.0,
+   "mae_vs_clean_all_rows": 0.0
+  },
+  "C31": {
+   "rows_changed_per_1000": 11.8444,
+   "mae_vs_clean_all_rows": 0.0119
+  },
+  "VREC": {
+   "rows_changed_per_1000": 7.4889,
+   "mae_vs_clean_all_rows": 0.0075
+  },
+  "ORACLE": {
+   "rows_changed_per_1000": 0.0,
+   "mae_vs_clean_all_rows": 0.0
+  }
+ }
+}

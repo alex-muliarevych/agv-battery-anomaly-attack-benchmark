@@ -1,0 +1,8 @@
+policy,rows,rows_changed,rows_changed_per_1000,mae_against_recorded_level
+No correction,45000,0,0.0000,0.0000
+LVCC → interpolation repair,45000,3515,78.1111,0.0567
+Quantile Thresholding → interpolation repair,45000,533,11.8444,0.0119
+Voltage Cross-Check → voltage reconstruction,45000,0,0.0000,0.0000
+Combined (Quantile Thresholding + Voltage Cross-Check),45000,533,11.8444,0.0119
+Voltage reconstruction of all rows,45000,337,7.4889,0.0075
+Oracle (true corrupted rows) → interpolation repair,45000,0,0.0000,0.0000

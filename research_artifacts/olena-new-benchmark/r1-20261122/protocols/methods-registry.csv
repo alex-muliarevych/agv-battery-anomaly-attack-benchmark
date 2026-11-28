@@ -1,0 +1,17 @@
+method,enabled_default,native_function_line,inputs,lstm_dependent(mode/seed),carried_state,score_definition,threshold_rule,threshold_varies_in_window,future_samples_in_window
+Median / MAD,True,detect_enabled_methods l.1683,raw window,no,none,|x-med|/(1.4826 MAD+1e-4),level>mad_k=1.65,no,"window median/MAD (whole window)"
+Robust Z-Score,False,l.1686,raw window,no,none,|x-med|/IQR-scale,level>1.65,no,whole window
+AR,True,l.1689-1696,raw window (Ridge AR(5) lag fit),no,none,|AR residual|/robust scale,level>ar_thresh=3.1,no,"AR fit on whole window"
+Huber Regression,True,l.1698-1712,raw window lags + time,no,none,|Huber residual|/robust scale,level>huber_thresh=2.9,no,"fit on whole window; sklearn-version sensitive convergence"
+Static Conformal Prediction,True,l.1714-1718,LSTM pre_err; calibration errs from previous windows,yes,cal_errs (2 windows),err/conformal quantile,level>1,no,"no (calibration is past); pre_err uses window-fitted scaling"
+Quantile Thresholding,True,l.1720-1724,raw window,no,none,distance outside [q05,q95] / span,level>0 (>=10% of window by construction),no,whole-window quantiles
+CUSUM,False,l.1726-1743,raw window,no,within-window,two-sided CUSUM,level>cusum_h,no,window median
+NMS,True,l.1745-1748 + _nms_1d l.976,"0.25*(MAD level+AR level+Huber level+Conformal level)",yes (via conformal),none,peak_src kept at local maxima (radius 10),peak_src>=0.93 window quantile then NMS,no (window-constant quantile),whole-window quantile
+Robust Dyn-Dur,True,detect_robust_dyn_dur l.1500 (+l.1373 params; l.1460 peak cut),"raw window, LSTM pre_err (weight 0.35)",yes,none,"sqrt(.35 lvl^2+.40 slope^2+.25 var^2)*persistence*boost, elevated with LSTM",level>peak_thr (window quantile in [0.93;0.97]),no,"trailing rolling (causal) but window medians/quantiles"
+Robbins-Monro Adaptive,True,detect_robbins_monro_adaptive l.1574,MAD level of raw window,no,tau carried across windows,MAD level,"level>tau_i, tau_i updated each sample",YES (per index),"init uses window q85"
+Adaptive Conformal (ACI),True,detect_aci_adaptive l.1599,LSTM pre_err; calibration errs,yes,alpha carried across windows,err,"err>q_{1-alpha_i}(cal_errs), alpha_i recursive",YES (per index),no
+EWMA Adaptive Threshold,False,l.1630,raw window,no,none,EWMA deviation,time-varying curve,yes,n/a
+Adaptive Trend-Deriv-Var,True,l.1309,raw window,no,none,trend/derivative/variance blend,level>thr (window tail quantile/MAD) + NMS radius 2,no,"centred rolling (l.1321/1323)"
+Diff Corridor Hybrid,True,l.1251,raw window first differences (trailing smoothing),no,none (rng seeded per window for k calibration),|delta - med_d|/scale_d outside corridor,"level>0, k chosen by synthetic negative control per window",no,whole-window delta MAD
+Isolation Forest,True,_detect_isolation_forest l.1085,"raw value, diff, value-centred median(15)",no (random_state=seed),none,-decision_function robust z,contamination 6% label,no (label based),centred rolling median + whole-window fit
+Local-Vol Corridor Consensus,True,detect_corridor_consensus l.1165 (+corridor l.1114),"raw window, all 12 base scores (votes), LSTM pre_err, VOLTAGE window (regime gate)",yes,none,"max(.55 corr+.45 lstm, .8 max)*(.65+.35 vote ratio)","level>=1.15*instab*regime_gate_i AND votes>=3 AND stage-2 (corridor/LSTM)",YES (per index regime gate; corridor lower/upper per index),"centred rolling median(9)/MAD(25), centred trend(21) in regime gate"

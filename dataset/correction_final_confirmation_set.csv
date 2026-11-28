@@ -1,0 +1,113 @@
+anomaly_type,category,policy,corrupted_rows,mae_before_correction,mae_after_correction,rows_changed,rows_changed_outside_corruption
+Spike ±3,Short-term,No correction,90,3.0000,3.0000,0,0
+Spike ±3,Short-term,LVCC → interpolation repair,90,3.0000,0.1231,671,581
+Spike ±3,Short-term,Quantile Thresholding → interpolation repair,90,3.0000,0.4167,176,94
+Spike ±3,Short-term,Voltage Cross-Check → voltage reconstruction,90,3.0000,3.0000,0,0
+Spike ±3,Short-term,Combined (Quantile Thresholding + Voltage Cross-Check),90,3.0000,0.4167,176,94
+Spike ±3,Short-term,Voltage reconstruction of all rows,90,3.0000,0.0111,268,178
+Spike ±3,Short-term,Oracle (true corrupted rows) → interpolation repair,90,3.0000,0.1583,90,0
+Spike ±8,Short-term,No correction,90,8.0000,8.0000,0,0
+Spike ±8,Short-term,LVCC → interpolation repair,90,8.0000,0.1241,486,396
+Spike ±8,Short-term,Quantile Thresholding → interpolation repair,90,8.0000,0.1717,184,94
+Spike ±8,Short-term,Voltage Cross-Check → voltage reconstruction,90,8.0000,8.0000,0,0
+Spike ±8,Short-term,Combined (Quantile Thresholding + Voltage Cross-Check),90,8.0000,0.1717,184,94
+Spike ±8,Short-term,Voltage reconstruction of all rows,90,8.0000,0.0111,268,178
+Spike ±8,Short-term,Oracle (true corrupted rows) → interpolation repair,90,8.0000,0.1667,90,0
+Step ±5,Long-term: level shift,No correction,5882,5.0000,5.0000,0,0
+Step ±5,Long-term: level shift,LVCC → interpolation repair,5882,5.0000,4.9910,670,295
+Step ±5,Long-term: level shift,Quantile Thresholding → interpolation repair,5882,5.0000,4.9946,41,11
+Step ±5,Long-term: level shift,Voltage Cross-Check → voltage reconstruction,5882,5.0000,0.1149,5777,0
+Step ±5,Long-term: level shift,Combined (Quantile Thresholding + Voltage Cross-Check),5882,5.0000,0.1139,5790,11
+Step ±5,Long-term: level shift,Voltage reconstruction of all rows,5882,5.0000,0.0257,5910,28
+Step ±5,Long-term: level shift,Oracle (true corrupted rows) → interpolation repair,5882,5.0000,1.1437,5882,0
+Stuck 60,Long-term: held value,No correction,431,1.0650,1.0650,0,0
+Stuck 60,Long-term: held value,LVCC → interpolation repair,431,1.0650,1.0650,651,651
+Stuck 60,Long-term: held value,Quantile Thresholding → interpolation repair,431,1.0650,1.0650,95,95
+Stuck 60,Long-term: held value,Voltage Cross-Check → voltage reconstruction,431,1.0650,0.7332,125,0
+Stuck 60,Long-term: held value,Combined (Quantile Thresholding + Voltage Cross-Check),431,1.0650,0.7332,220,95
+Stuck 60,Long-term: held value,Voltage reconstruction of all rows,431,1.0650,0.0696,550,149
+Stuck 60,Long-term: held value,Oracle (true corrupted rows) → interpolation repair,431,1.0650,0.7880,357,0
+Stuck 300,Long-term: held value,No correction,2784,1.3082,1.3082,0,0
+Stuck 300,Long-term: held value,LVCC → interpolation repair,2784,1.3082,1.3082,1385,1385
+Stuck 300,Long-term: held value,Quantile Thresholding → interpolation repair,2784,1.3082,1.3082,124,124
+Stuck 300,Long-term: held value,Voltage Cross-Check → voltage reconstruction,2784,1.3082,0.5040,1409,0
+Stuck 300,Long-term: held value,Combined (Quantile Thresholding + Voltage Cross-Check),2784,1.3082,0.5040,1533,124
+Stuck 300,Long-term: held value,Voltage reconstruction of all rows,2784,1.3082,0.0284,2807,100
+Stuck 300,Long-term: held value,Oracle (true corrupted rows) → interpolation repair,2784,1.3082,0.9799,2545,0
+Dropout to 0,Short-term,No correction,296,60.2128,60.2128,0,0
+Dropout to 0,Short-term,LVCC → interpolation repair,296,60.2128,7.7120,555,274
+Dropout to 0,Short-term,Quantile Thresholding → interpolation repair,296,60.2128,2.1212,311,15
+Dropout to 0,Short-term,Voltage Cross-Check → voltage reconstruction,296,60.2128,53.0034,37,1
+Dropout to 0,Short-term,Combined (Quantile Thresholding + Voltage Cross-Check),296,60.2128,1.7402,312,16
+Dropout to 0,Short-term,Voltage reconstruction of all rows,296,60.2128,0.0236,468,172
+Dropout to 0,Short-term,Oracle (true corrupted rows) → interpolation repair,296,60.2128,2.1212,296,0
+Missing 30,Long-term: held value,No correction,131,1.1298,1.1298,0,0
+Missing 30,Long-term: held value,LVCC → interpolation repair,131,1.1298,1.1298,703,703
+Missing 30,Long-term: held value,Quantile Thresholding → interpolation repair,131,1.1298,1.1298,124,124
+Missing 30,Long-term: held value,Voltage Cross-Check → voltage reconstruction,131,1.1298,0.9313,14,0
+Missing 30,Long-term: held value,Combined (Quantile Thresholding + Voltage Cross-Check),131,1.1298,0.9313,138,124
+Missing 30,Long-term: held value,Voltage reconstruction of all rows,131,1.1298,0.0000,310,179
+Missing 30,Long-term: held value,Oracle (true corrupted rows) → interpolation repair,131,1.1298,0.8944,95,0
+Missing 120,Long-term: held value,No correction,967,1.1903,1.1903,0,0
+Missing 120,Long-term: held value,LVCC → interpolation repair,967,1.1903,1.1903,797,797
+Missing 120,Long-term: held value,Quantile Thresholding → interpolation repair,967,1.1903,1.1903,63,63
+Missing 120,Long-term: held value,Voltage Cross-Check → voltage reconstruction,967,1.1903,0.4043,604,0
+Missing 120,Long-term: held value,Combined (Quantile Thresholding + Voltage Cross-Check),967,1.1903,0.4043,667,63
+Missing 120,Long-term: held value,Voltage reconstruction of all rows,967,1.1903,0.0124,1133,167
+Missing 120,Long-term: held value,Oracle (true corrupted rows) → interpolation repair,967,1.1903,1.0685,884,0
+Noise sd 1,"Long-term: noise, oscillation, replay",No correction,1855,1.2296,1.2296,0,0
+Noise sd 1,"Long-term: noise, oscillation, replay",LVCC → interpolation repair,1855,1.2296,0.7958,829,101
+Noise sd 1,"Long-term: noise, oscillation, replay",Quantile Thresholding → interpolation repair,1855,1.2296,1.0033,328,16
+Noise sd 1,"Long-term: noise, oscillation, replay",Voltage Cross-Check → voltage reconstruction,1855,1.2296,1.1779,79,0
+Noise sd 1,"Long-term: noise, oscillation, replay",Combined (Quantile Thresholding + Voltage Cross-Check),1855,1.2296,0.9589,390,16
+Noise sd 1,"Long-term: noise, oscillation, replay",Voltage reconstruction of all rows,1855,1.2296,0.0102,2005,160
+Noise sd 1,"Long-term: noise, oscillation, replay",Oracle (true corrupted rows) → interpolation repair,1855,1.2296,0.2403,1831,0
+Noise sd 2,"Long-term: noise, oscillation, replay",No correction,2410,1.9863,1.9863,0,0
+Noise sd 2,"Long-term: noise, oscillation, replay",LVCC → interpolation repair,2410,1.9863,1.1606,797,9
+Noise sd 2,"Long-term: noise, oscillation, replay",Quantile Thresholding → interpolation repair,2410,1.9863,1.2773,637,19
+Noise sd 2,"Long-term: noise, oscillation, replay",Voltage Cross-Check → voltage reconstruction,2410,1.9863,1.7290,300,0
+Noise sd 2,"Long-term: noise, oscillation, replay",Combined (Quantile Thresholding + Voltage Cross-Check),2410,1.9863,1.1085,852,19
+Noise sd 2,"Long-term: noise, oscillation, replay",Voltage reconstruction of all rows,2410,1.9863,0.0033,2580,171
+Noise sd 2,"Long-term: noise, oscillation, replay",Oracle (true corrupted rows) → interpolation repair,2410,1.9863,0.3190,2400,0
+Oscillation,"Long-term: noise, oscillation, replay",No correction,3840,1.5703,1.5703,0,0
+Oscillation,"Long-term: noise, oscillation, replay",LVCC → interpolation repair,3840,1.5703,1.4676,407,55
+Oscillation,"Long-term: noise, oscillation, replay",Quantile Thresholding → interpolation repair,3840,1.5703,1.4857,279,19
+Oscillation,"Long-term: noise, oscillation, replay",Voltage Cross-Check → voltage reconstruction,3840,1.5703,1.0737,1271,2
+Oscillation,"Long-term: noise, oscillation, replay",Combined (Quantile Thresholding + Voltage Cross-Check),3840,1.5703,0.9960,1505,21
+Oscillation,"Long-term: noise, oscillation, replay",Voltage reconstruction of all rows,3840,1.5703,0.0068,3987,153
+Oscillation,"Long-term: noise, oscillation, replay",Oracle (true corrupted rows) → interpolation repair,3840,1.5703,0.3328,3826,0
+Offset +2,Long-term: level shift,No correction,4500,2.0000,2.0000,0,0
+Offset +2,Long-term: level shift,LVCC → interpolation repair,4500,2.0000,1.9935,643,333
+Offset +2,Long-term: level shift,Quantile Thresholding → interpolation repair,4500,2.0000,1.9960,62,48
+Offset +2,Long-term: level shift,Voltage Cross-Check → voltage reconstruction,4500,2.0000,0.0493,4395,0
+Offset +2,Long-term: level shift,Combined (Quantile Thresholding + Voltage Cross-Check),4500,2.0000,0.0473,4448,48
+Offset +2,Long-term: level shift,Voltage reconstruction of all rows,4500,2.0000,0.0033,4664,164
+Offset +2,Long-term: level shift,Oracle (true corrupted rows) → interpolation repair,4500,2.0000,0.5532,4500,0
+Drift 0→+4,Long-term: level shift,No correction,7875,2.2857,2.2857,0,0
+Drift 0→+4,Long-term: level shift,LVCC → interpolation repair,7875,2.2857,2.2822,708,72
+Drift 0→+4,Long-term: level shift,Quantile Thresholding → interpolation repair,7875,2.2857,2.2759,153,64
+Drift 0→+4,Long-term: level shift,Voltage Cross-Check → voltage reconstruction,7875,2.2857,0.1737,6705,0
+Drift 0→+4,Long-term: level shift,Combined (Quantile Thresholding + Voltage Cross-Check),7875,2.2857,0.1737,6769,64
+Drift 0→+4,Long-term: level shift,Voltage reconstruction of all rows,7875,2.2857,0.0213,7870,11
+Drift 0→+4,Long-term: level shift,Oracle (true corrupted rows) → interpolation repair,7875,2.2857,0.9792,7875,0
+Replay,"Long-term: noise, oscillation, replay",No correction,4477,3.2080,3.2080,0,0
+Replay,"Long-term: noise, oscillation, replay",LVCC → interpolation repair,4477,3.2080,3.1816,683,366
+Replay,"Long-term: noise, oscillation, replay",Quantile Thresholding → interpolation repair,4477,3.2080,3.1985,79,62
+Replay,"Long-term: noise, oscillation, replay",Voltage Cross-Check → voltage reconstruction,4477,3.2080,0.0974,4362,8
+Replay,"Long-term: noise, oscillation, replay",Combined (Quantile Thresholding + Voltage Cross-Check),4477,3.2080,0.0893,4424,65
+Replay,"Long-term: noise, oscillation, replay",Voltage reconstruction of all rows,4477,3.2080,0.0194,4569,92
+Replay,"Long-term: noise, oscillation, replay",Oracle (true corrupted rows) → interpolation repair,4477,3.2080,0.8982,4472,0
+Step + spike,Combined,No correction,5905,5.0517,5.0517,0,0
+Step + spike,Combined,LVCC → interpolation repair,5905,5.0517,4.9734,579,241
+Step + spike,Combined,Quantile Thresholding → interpolation repair,5905,5.0517,4.9762,131,11
+Step + spike,Combined,Voltage Cross-Check → voltage reconstruction,5905,5.0517,0.1448,5778,0
+Step + spike,Combined,Combined (Quantile Thresholding + Voltage Cross-Check),5905,5.0517,0.1133,5814,11
+Step + spike,Combined,Voltage reconstruction of all rows,5905,5.0517,0.0257,5932,27
+Step + spike,Combined,Oracle (true corrupted rows) → interpolation repair,5905,5.0517,1.1447,5905,0
+Drift + dropout,Combined,No correction,7903,4.4594,4.4594,0,0
+Drift + dropout,Combined,LVCC → interpolation repair,7903,4.4594,2.5640,523,44
+Drift + dropout,Combined,Quantile Thresholding → interpolation repair,7903,4.4594,2.2994,409,24
+Drift + dropout,Combined,Voltage Cross-Check → voltage reconstruction,7903,4.4594,0.6067,6700,0
+Drift + dropout,Combined,Combined (Quantile Thresholding + Voltage Cross-Check),7903,4.4594,0.1866,6781,24
+Drift + dropout,Combined,Voltage reconstruction of all rows,7903,4.4594,0.0213,7901,11
+Drift + dropout,Combined,Oracle (true corrupted rows) → interpolation repair,7903,4.4594,0.9885,7903,0

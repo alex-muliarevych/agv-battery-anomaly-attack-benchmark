@@ -1,0 +1,34 @@
+cff-version: 1.2.0
+message: "If you use these results or this code, please cite the article and this repository."
+title: "AGV battery anomaly and attack benchmark"
+type: software
+authors:
+  - family-names: Muliarevych
+    given-names: Oleksandr
+    orcid: "https://orcid.org/0000-0002-4644-7962"
+repository-code: "https://github.com/alex-muliarevych/agv-battery-anomaly-attack-benchmark"
+license: MIT
+version: 1.0.0
+date-released: 2026-11-28
+keywords:
+  - automated guided vehicles
+  - battery telemetry
+  - anomaly detection
+  - cyberattacks
+  - false data injection
+  - cross-sensor consistency
+  - data recovery
+preferred-citation:
+  type: article
+  title: "Adaptive Consensus-Based Outlier Detection and Data Recovery for Federated Battery Monitoring in AGV Fleets under Four Attack Scenarios"
+  authors:
+    - family-names: Pavliuk
+      given-names: Olena
+      orcid: "https://orcid.org/0000-0003-4561-3874"
+    - family-names: Muliarevych
+      given-names: Oleksandr
+      orcid: "https://orcid.org/0000-0002-4644-7962"
+  journal: "Applied Sciences"
+  publisher:
+    name: MDPI
+  year: 2026

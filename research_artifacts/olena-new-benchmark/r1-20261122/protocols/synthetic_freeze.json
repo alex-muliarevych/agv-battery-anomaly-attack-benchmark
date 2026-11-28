@@ -1,0 +1,365 @@
+{
+ "frozen_utc": "2026-11-22T23:10:24+00:00",
+ "frozen_by": "Oleksandr Muliarevych (Change 29)",
+ "protocol_file": "protocols/protocol-synthetic.md",
+ "protocol_sha256": "3748d11044f3cfe417bd77cbee32e522de9d19de311c89703fdacc7003397790",
+ "threat_model_sha256": "9e7d2da4a81006ec3de59311d6f0e4156ef539520eb5c09914b998559ee217ee",
+ "synthetic_py_sha256": "be03561983177cb92f6f2ee79c2417267c725018136ae1a802169152eb0f0335",
+ "screen_py_sha256_at_freeze": "7b9bd9854b93c994cda68387480d855c5b136ed24a16a533208a861218f31f68",
+ "clean_reference_sha256": "fd3b2926bbf2b9eb132acfe87966a0fc835a1e90ea80f819d8ccb2f851f4169a",
+ "master_seed": 29,
+ "rng": "default_rng([29, family_id, severity_id, window, client])",
+ "windows": {
+  "dev": [
+   3,
+   8,
+   13,
+   18
+  ],
+  "test": [
+   5,
+   10,
+   15,
+   20,
+   23
+  ]
+ },
+ "fault_clients": [
+  1,
+  3
+ ],
+ "knee_control_client": 2,
+ "families": {
+  "spike_a3": {
+   "family": "spike",
+   "group": "G1",
+   "channel": "target",
+   "params": {
+    "amp": 3,
+    "n": 6,
+    "min_gap": 20
+   },
+   "unit": "levels",
+   "source": "src/agv_fl_security/forecast13/faults.py:inject F1 / src/agv_fl_security/olena18/scenarios.py:generate F01"
+  },
+  "spike_a8": {
+   "family": "spike",
+   "group": "G1",
+   "channel": "target",
+   "params": {
+    "amp": 8,
+    "n": 6,
+    "min_gap": 20
+   },
+   "unit": "levels",
+   "source": "src/agv_fl_security/forecast13/faults.py:inject F1 / src/agv_fl_security/olena18/scenarios.py:generate F01"
+  },
+  "step_p5": {
+   "family": "step",
+   "group": "G1",
+   "channel": "target",
+   "params": {
+    "amp": 5,
+    "onset": [
+     60,
+     300
+    ]
+   },
+   "unit": "levels",
+   "source": "src/agv_fl_security/olena18/scenarios.py:generate F04/A02 (bias, re-scaled)"
+  },
+  "stuck_60": {
+   "family": "stuck",
+   "group": "G1",
+   "channel": "target",
+   "params": {
+    "len": 60
+   },
+   "unit": "samples(s)",
+   "source": "src/agv_fl_security/forecast13/faults.py:inject F2 / src/agv_fl_security/olena18/scenarios.py:generate F03"
+  },
+  "stuck_300": {
+   "family": "stuck",
+   "group": "G1",
+   "channel": "target",
+   "params": {
+    "len": 300
+   },
+   "unit": "samples(s)",
+   "source": "src/agv_fl_security/forecast13/faults.py:inject F2 / src/agv_fl_security/olena18/scenarios.py:generate F03"
+  },
+  "dropout_0": {
+   "family": "dropout",
+   "group": "G1",
+   "channel": "target",
+   "params": {
+    "runs": 3,
+    "len": [
+     3,
+     10
+    ],
+    "min_gap": 30
+   },
+   "unit": "samples(s)",
+   "source": "src/agv_fl_security/rcr24/attacks.py:attack (dropout = value 0 / zero-fill)"
+  },
+  "missing_30": {
+   "family": "missing",
+   "group": "G1",
+   "channel": "target",
+   "params": {
+    "len": 30
+   },
+   "unit": "samples(s)",
+   "source": "src/agv_fl_security/forecast13/faults.py:inject F3 / src/agv_fl_security/olena18/scenarios.py:generate F02 (NaN)"
+  },
+  "missing_120": {
+   "family": "missing",
+   "group": "G1",
+   "channel": "target",
+   "params": {
+    "len": 120
+   },
+   "unit": "samples(s)",
+   "source": "src/agv_fl_security/forecast13/faults.py:inject F3 / src/agv_fl_security/olena18/scenarios.py:generate F02 (NaN)"
+  },
+  "noise_sd1": {
+   "family": "noise",
+   "group": "G1",
+   "channel": "target",
+   "params": {
+    "sd": 1.0,
+    "len": 200
+   },
+   "unit": "levels",
+   "source": "src/agv_fl_security/olena18/scenarios.py:generate F06 (noise)"
+  },
+  "noise_sd2": {
+   "family": "noise",
+   "group": "G1",
+   "channel": "target",
+   "params": {
+    "sd": 2.0,
+    "len": 200
+   },
+   "unit": "levels",
+   "source": "src/agv_fl_security/olena18/scenarios.py:generate F06 (noise)"
+  },
+  "osc_a2p20": {
+   "family": "osc",
+   "group": "G2",
+   "channel": "target",
+   "params": {
+    "amp": 2.0,
+    "period": 20,
+    "len": 300
+   },
+   "unit": "levels",
+   "source": "src/agv_fl_security/rcr22/attacks.py:apply osc / src/agv_fl_security/rcr24/attacks.py:attack T1-T4"
+  },
+  "offset_p2": {
+   "family": "offset",
+   "group": "G2",
+   "channel": "target",
+   "params": {
+    "amp": 2,
+    "len": 300
+   },
+   "unit": "levels",
+   "source": "src/agv_fl_security/rcr22/attacks.py:apply S2_offset / src/agv_fl_security/olena18/scenarios.py:generate A02"
+  },
+  "drift_p4": {
+   "family": "drift",
+   "group": "G2",
+   "channel": "target",
+   "params": {
+    "amp": 4,
+    "len": 600
+   },
+   "unit": "levels",
+   "source": "src/agv_fl_security/forecast13/faults.py:inject F4 / src/agv_fl_security/rcr22/attacks.py:apply drift / src/agv_fl_security/olena18/scenarios.py:generate A03"
+  },
+  "replay_l2w": {
+   "family": "replay",
+   "group": "G2",
+   "channel": "target",
+   "params": {
+    "len": 300,
+    "lag": 1200
+   },
+   "unit": "samples(s)",
+   "source": "src/agv_fl_security/olena18/scenarios.py:generate A05 (replay)"
+  },
+  "volt_5000": {
+   "family": "voltspike",
+   "group": "G1",
+   "channel": "voltage",
+   "params": {
+    "amp": 5000,
+    "n": 6,
+    "min_gap": 20
+   },
+   "unit": "mV(assumed)",
+   "source": "src/agv_fl_security/forecast13/faults.py:inject F1 (voltage spikes, amplitude re-set to >=5 V)"
+  },
+  "volt_10000": {
+   "family": "voltspike",
+   "group": "G1",
+   "channel": "voltage",
+   "params": {
+    "amp": 10000,
+    "n": 6,
+    "min_gap": 20
+   },
+   "unit": "mV(assumed)",
+   "source": "src/agv_fl_security/forecast13/faults.py:inject F1 (voltage spikes)"
+  }
+ },
+ "detectors": 13,
+ "shortlist_rule": "mandatory [Robust Dyn-Dur, NMS, Local-Vol Corridor Consensus, Median / MAD, Quantile Thresholding] + top-2 others by DEV mean event-F1 (tie: mean point-F1, name)",
+ "fl_impact_grid": {
+  "families": [
+   "spike_a8",
+   "stuck_300",
+   "dropout_0",
+   "noise_sd2",
+   "drift_p4"
+  ],
+  "set": "test",
+  "client": 1,
+  "modes": [
+   "local_only",
+   "fedavg",
+   "fedprox_inv_loss"
+  ],
+  "seeds": [
+   42,
+   1042
+  ],
+  "n_runs": 30,
+  "run_control_validation": false
+ },
+ "update_attack_grid": {
+  "attacker_client": 3,
+  "attacks": {
+   "signflip": {
+    "k": 1
+   },
+   "scaling": {
+    "lambda": 10
+   },
+   "inradius_bias": {
+    "norm": "median benign update norm",
+    "direction": "grad of mean forecast wrt parameters on attacker window"
+   }
+  },
+  "modes": [
+   "fedavg",
+   "fedprox_inv_loss"
+  ],
+  "seeds": [
+   42,
+   1042
+  ],
+  "n_runs": 12,
+  "local_only": "N/A"
+ },
+ "overlay_index_sha256": "9bd92d2529e227f5cd5974b6b44da958d9e36ca94cf1c397aa16895668401941",
+ "n_scenarios": 64,
+ "overlay_sha256": {
+  "spike_a3__dev__c1": "7e42258b047d00c118c332206f28c00b52f111a56262b5f0bbca5f67f268b5a9",
+  "spike_a3__dev__c3": "8dafe8d1d2606f197cdc6caceea5572772ff255c62163a5fd081217f5ab62165",
+  "spike_a8__dev__c1": "e9f112a88a573c3db6170cc2a90a6bcdb77a10a7dfa352e58711a2deb141e25d",
+  "spike_a8__dev__c3": "764d39c02fa906c792f5507a783ec2c0016aa0e419ad74e343529dc8c0278a65",
+  "step_p5__dev__c1": "14a238d3c0002e595f3e721b826926d94de67f6072d0c34998c21ce110de1691",
+  "step_p5__dev__c3": "69ed3978300c21286ab2bdfec218521d78d8f1aa6cb05f34d39747e5b4dba497",
+  "stuck_60__dev__c1": "f6edf8a9df955228ff1b7d164f09b8afc1ab34e14943791b31ff13a64dab5d87",
+  "stuck_60__dev__c3": "a3c5888969e4d4f11ea32ce6bec5062ac44f631b2f0dd5c0786d9c164baa3e6b",
+  "stuck_300__dev__c1": "27dcd6c17787219a62e2c58a6f98be8bb39b7921fb4cb70f6456e5dc1e994528",
+  "stuck_300__dev__c3": "e9f7ec4d8e5b810cd128d1576f0537a71981875efdcc925d5ed2d411dbd02d7d",
+  "dropout_0__dev__c1": "a4aea2751c5605620520b3d4e08071c965c5c59bf615a7ee5d0f405461417a18",
+  "dropout_0__dev__c3": "68abe4cb97cdc6eecb6023eabac41cec21732ce0162191d36f7ea55ae5b15df2",
+  "missing_30__dev__c1": "974fedccd0fdb9e07de2009ed3a97f6e71d85bb3aadc8b986a585ddbbb846ff8",
+  "missing_30__dev__c3": "7f71b1cc59bc8b3f44f0e2f51da89e5faf28b6369b906aedc79284ee716715f5",
+  "missing_120__dev__c1": "a691327eb68702c466075827cab3295b2fde927f98fe62e44557b8978bc60e22",
+  "missing_120__dev__c3": "c747fa0a3c95338b7bc155bbbd16a1351f8aad12df00cf8bef30405d11362bd6",
+  "noise_sd1__dev__c1": "e26bb30598a1a643915c0391104c7441c880d3b6e1b56a0ebb986eb72f13be79",
+  "noise_sd1__dev__c3": "ff2c5f06b115b47e112497c63db79f364709e6671373db47994800245d409d28",
+  "noise_sd2__dev__c1": "b7c87d764f414b04c7beaa2af299435718e1ac44d299bf1353572edd3ed250b7",
+  "noise_sd2__dev__c3": "c9dc1224d33dffd2e929e9c75f93647bae08ddd7e88d5cb6f9bae5f54eda1cae",
+  "osc_a2p20__dev__c1": "12f6b5523cfb5c5f3f8182a28235ae29701d2da096d669c286e5d6a2fdb89e17",
+  "osc_a2p20__dev__c3": "d990ae2f8603f96013b12e24ab25d54a0a152ef851bdaa36fccbb4ebe66875b4",
+  "offset_p2__dev__c1": "c4fd0f42278c7c7e037d0ac5586f276ba46013804cb17021bc7a5d7626a303ff",
+  "offset_p2__dev__c3": "8a36e119dba66ff8850c1389c0a38e13097b1a7931ebc3dc7b5d14f88ae40ab2",
+  "drift_p4__dev__c1": "75daa9b0056dad735804fe6cf85e1996ff4d7fc8f91dbbad39ee5d3ac880f182",
+  "drift_p4__dev__c3": "7b60ccdaea67739c7e0acfdbfe68cfe5c492f8d87ee49ef9afdeaaae674d525c",
+  "replay_l2w__dev__c1": "8dda24ff60743384e7c6d8dcc8fc260c3612ca10a212576f400925ce3cd64eb2",
+  "replay_l2w__dev__c3": "917aa81c9d25ae691c998f9177aff22da2fecc3330ba62f66d61083023684166",
+  "volt_5000__dev__c1": "808db61ec8efec649869e794c5ffaabe76d2c7648cc4032b8fe6a33b3f23c4d0",
+  "volt_5000__dev__c3": "68e66d32bd468511beeff30089b6ad826be5006623dd9a8e2bbe1c97c929c0b4",
+  "volt_10000__dev__c1": "3e479732e2ef9e39536ae50ae8745d9a2a9851117af443eee9b92003e0ec10d6",
+  "volt_10000__dev__c3": "0723946254e2c74ce4bb9138fdfbdc3474f965a1d45b025108f1336a197403be",
+  "spike_a3__test__c1": "6b80532a77cf04a72e32f5c82a36325c23d45abbaa574fb6afae6f6f4ba0309f",
+  "spike_a3__test__c3": "2180bdcfb672d7371bbef725e831332ba7db0667fd5f9bd283aeb52d90e399f6",
+  "spike_a8__test__c1": "dcd36843a2f9509bec9da300257b7f1e12a7c792fd2dfbebc9d38315c71c55a5",
+  "spike_a8__test__c3": "fb11458bdd5e0863a67cbee9d9f3587d6be7fcc3fee3724bb65d3e5f9643ce76",
+  "step_p5__test__c1": "69e0f1107f45e439c2b38209d53c49e449d948b083c743ea468472473a8f9f1c",
+  "step_p5__test__c3": "caa364ec89046d467df0fdb9491f2d2fdd1f62a220c4cfa9d6a3251b51cbc948",
+  "stuck_60__test__c1": "4134d035f496af5516516f362c9808b8b3a335c8186a583ce76d7d8a5f434793",
+  "stuck_60__test__c3": "c7705e5971e9f8700dd40704d9b8133832e4f96730dc4e0b4a3e32aefb05ec02",
+  "stuck_300__test__c1": "3a52cc1bbf24abf42f9b70aab861a9be5f3785b83f2f55f2025a115a53503aca",
+  "stuck_300__test__c3": "5d350aff1c15168444a66caf443aa19775fe5cab43458c2578df291deb15076a",
+  "dropout_0__test__c1": "992573bae95f2e34ba1ab0e8ae3566e775809f3009f60ea6e474a5ee619ba186",
+  "dropout_0__test__c3": "9d71bfcd47f889bbe8951e04ef42e6b610e3025483aedf1026bd137a5a93b3bf",
+  "missing_30__test__c1": "b69307d04617a03952c0b749dd6b00587e50c591a10c6d2e5744853cc7a45ee6",
+  "missing_30__test__c3": "39745834fea8ada9539898d7ae1581739a976ced3c9ad283f2769619409746c5",
+  "missing_120__test__c1": "00fe8312ecf166996a6d697bf4dc19a9d6fc57fa2c820bd917f2e1d5efca64b1",
+  "missing_120__test__c3": "2cd2c6da64b6f6cbd83cf1619f0fcf97997a8704609b510280a41341a6192cdd",
+  "noise_sd1__test__c1": "a0df7c88d10c6342624180008b857f0e9429e2a33e616b42cb444810a282905a",
+  "noise_sd1__test__c3": "48de1b7d420e2515b9c96e0c30630e344a8fd6f79b4893c6bc0bfab65d408bfd",
+  "noise_sd2__test__c1": "31d5710fd792a75c44417f7a839b6dee7a52534dc5b366065b79c91007a62da3",
+  "noise_sd2__test__c3": "a01410a7c206bcdc85e904807739819d9867eff1110b7ceafc417e9fede35ebf",
+  "osc_a2p20__test__c1": "aea2ba91e4349492b470548d73e68b761f37a14103e1fd5dd4874c4479cbf527",
+  "osc_a2p20__test__c3": "432587232609e123ba90a42fd3a12596867decd1a3f7ce1b2e8e0891d5463d27",
+  "offset_p2__test__c1": "2ff6ce2896cd5f52e4a9d2fdfc6351d98df9e66367733cfe35f6a7ba33881de7",
+  "offset_p2__test__c3": "ea7682030e2c5b16f49b3b218a478ad5b3f60914539336dd2d5e0848cd7f0e58",
+  "drift_p4__test__c1": "58a1f1d16d48838a669b1c77f52cf985d701ec36958a31e4b04a6253ea3da4ef",
+  "drift_p4__test__c3": "2a15fb18741a76d6efcf5cd87d4b170e963aa66ce404190699b40bf68b1f4ff9",
+  "replay_l2w__test__c1": "37370510f961f3fc065b75794ee07e7cf0596268a7d69c90d3614f21b7cb97aa",
+  "replay_l2w__test__c3": "f5c58ad839bea4123a12eacae4719fbf17645bf04bb7157d80dc76234b4b4adc",
+  "volt_5000__test__c1": "bad0f3393005e9327243013214e9ac94df898299aa8d610b4683e5a726fdbf08",
+  "volt_5000__test__c3": "b3fe569bfb672a7da5514a911e1fbecb6d36375169e4c63bfc328d40efd2eadf",
+  "volt_10000__test__c1": "787f59d6981fa7d0c0c365c4c3536ba37ffc823f555aed4169680d2c48811ca9",
+  "volt_10000__test__c3": "0d043c8783cacfbd5091f36a1b2bcfabd2c9544357b25334fd62f099510c6bce"
+ },
+ "no_tuning_on_test": true,
+ "shortlist": [
+  "Robust Dyn-Dur",
+  "NMS",
+  "Local-Vol Corridor Consensus",
+  "Median / MAD",
+  "Quantile Thresholding",
+  "AR",
+  "Isolation Forest"
+ ],
+ "shortlist_sha256": "98ecfcbb8535598123ced4801c3861ac2f3c928d1be0e1530cc3b9497475d6d6",
+ "dev_stage_files_sha256": {
+  "dev_screen.csv": "68780127598504bee84c6bf09a88fc6f0557eef7cb92d6c8d33be5c854e876f4",
+  "dev_detection_perwindow.csv": "bbcfbc0669c7b7ecce89c651f3479859be8b617f8839bba6fcde9d42b5f6a8d9"
+ },
+ "shortlist_frozen_utc": "2026-11-22T23:13:15+00:00",
+ "screen_py_sha256_at_shortlist": "a7f9ae3b69b440b26718dfc9192f7ce12f7729e3680e7e7af3d743d8288905d5",
+ "deviation_notes": [
+  "Dev run #1 aborted on stuck_60__dev__c3 (window 13): native HuberRegressor ValueError 'convergence failed: l-BFGS-b ABNORMAL' (native fragility, no handler in the notebook). No metrics were produced by that attempt. screen.py then wrapped the namespace name HuberRegressor with a ridge-least-squares fallback (recorded per window as huber_failed) and the dev stage was rerun in full BEFORE the shortlist was computed; otherwise identical protocol.",
+  "Test stage used the same Huber ridge-fallback in exactly one window (stuck_300__test__c3, window 10), recorded as huber_failed; no test metric influenced any choice.",
+  "FL-impact (30) and update-attack (12) runs executed with the strict native pipeline (no Huber fallback needed, all COMPLETE).",
+  "event-F1 is inflated for whole-window events; the shortlist rule (mean event-F1) was applied exactly as declared. Chance-lift metrics were added to the metric set BEFORE any dev result was produced.",
+  "attack_runner.py and tables.py were written after the freeze/shortlist; screen.py hash at shortlist time is recorded in screen_py_sha256_at_shortlist (later edits to screen.py: none to metrics)."
+ ],
+ "test_stage_files_sha256": {
+  "test_detection.csv": "380cd6856d746a674da9a9a06cd4bcaa54b5ef17bd08830dc10372b2b05809be",
+  "test_detection_perwindow.csv": "14a49ca37516fcefe3e082c904e7086114650c338cf0d56be709c82e72415c6b",
+  "test_repair_perwindow.csv": "6c751ba65c6631cd13e626dd4442981f5a3f8176332ecbf14f7d031eeb6ac207"
+ },
+ "screen_py_sha256_final": "a7f9ae3b69b440b26718dfc9192f7ce12f7729e3680e7e7af3d743d8288905d5"
+}

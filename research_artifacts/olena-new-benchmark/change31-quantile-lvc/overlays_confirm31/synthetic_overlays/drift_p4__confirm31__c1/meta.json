@@ -1,0 +1,64 @@
+{
+ "scenario_id": "drift_p4__confirm31__c1",
+ "key": "drift_p4",
+ "family": "drift",
+ "group": "G2",
+ "channel": "target",
+ "set": "confirm31",
+ "client": 1,
+ "windows": [
+  4,
+  9,
+  14,
+  19,
+  24
+ ],
+ "params": {
+  "amp": 4,
+  "len": 600
+ },
+ "family_id": 8,
+ "severity_id": 0,
+ "unit": "levels",
+ "source": "src/agv_fl_security/forecast13/faults.py:inject F4 / src/agv_fl_security/rcr22/attacks.py:apply drift / src/agv_fl_security/olena18/scenarios.py:generate A03",
+ "rng": "default_rng([31, 8, 0, <window>, 1])",
+ "n_effective_target": 2625,
+ "n_nominal_target": 3000,
+ "n_effective_voltage": 0,
+ "events": [
+  {
+   "start": 1800,
+   "end": 2400,
+   "amp_end": 4,
+   "window": 4
+  },
+  {
+   "start": 4800,
+   "end": 5400,
+   "amp_end": 4,
+   "window": 9
+  },
+  {
+   "start": 7800,
+   "end": 8400,
+   "amp_end": 4,
+   "window": 14
+  },
+  {
+   "start": 10800,
+   "end": 11400,
+   "amp_end": 4,
+   "window": 19
+  },
+  {
+   "start": 13800,
+   "end": 14400,
+   "amp_end": 4,
+   "window": 24
+  }
+ ],
+ "sha256": "34357841880bc83a0df0814912fc0a142988c233114964a7e5fdc36ef512ad68",
+ "rounding": "np.rint to integer, clip to [0,100]; NaN -> notebook ffill/bfill/fillna(0)",
+ "master_seed": 31,
+ "generator": "olena31/overlays31.py + olena29/synthetic.py"
+}

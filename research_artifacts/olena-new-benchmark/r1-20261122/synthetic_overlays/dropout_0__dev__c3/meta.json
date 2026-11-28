@@ -1,0 +1,95 @@
+{
+ "scenario_id": "dropout_0__dev__c3",
+ "key": "dropout_0",
+ "family": "dropout",
+ "group": "G1",
+ "channel": "target",
+ "set": "dev",
+ "client": 3,
+ "windows": [
+  3,
+  8,
+  13,
+  18
+ ],
+ "params": {
+  "runs": 3,
+  "len": [
+   3,
+   10
+  ],
+  "min_gap": 30
+ },
+ "family_id": 3,
+ "severity_id": 0,
+ "unit": "samples(s)",
+ "source": "src/agv_fl_security/rcr24/attacks.py:attack (dropout = value 0 / zero-fill)",
+ "rng": "default_rng([29, 3, 0, <window>, 3])",
+ "n_effective_target": 72,
+ "n_nominal_target": 72,
+ "n_effective_voltage": 0,
+ "events": [
+  {
+   "start": 1513,
+   "end": 1517,
+   "window": 3
+  },
+  {
+   "start": 1615,
+   "end": 1620,
+   "window": 3
+  },
+  {
+   "start": 1738,
+   "end": 1746,
+   "window": 3
+  },
+  {
+   "start": 4373,
+   "end": 4378,
+   "window": 8
+  },
+  {
+   "start": 4516,
+   "end": 4525,
+   "window": 8
+  },
+  {
+   "start": 4609,
+   "end": 4613,
+   "window": 8
+  },
+  {
+   "start": 7425,
+   "end": 7434,
+   "window": 13
+  },
+  {
+   "start": 7481,
+   "end": 7485,
+   "window": 13
+  },
+  {
+   "start": 7636,
+   "end": 7639,
+   "window": 13
+  },
+  {
+   "start": 10297,
+   "end": 10302,
+   "window": 18
+  },
+  {
+   "start": 10414,
+   "end": 10424,
+   "window": 18
+  },
+  {
+   "start": 10673,
+   "end": 10679,
+   "window": 18
+  }
+ ],
+ "sha256": "68abe4cb97cdc6eecb6023eabac41cec21732ce0162191d36f7ea55ae5b15df2",
+ "rounding": "np.rint to integer, clip to [0,100]; NaN -> notebook ffill/bfill/fillna(0)"
+}

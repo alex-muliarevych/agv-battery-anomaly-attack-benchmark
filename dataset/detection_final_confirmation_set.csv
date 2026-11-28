@@ -1,0 +1,65 @@
+anomaly_type,category,method,corrupted_rows,true_positive_rows,false_positive_rows,false_negative_rows,true_negative_rows,events,events_detected,events_hit_on_clean_twin,flagged_runs,flagged_runs_touching_an_event,unchanged_rows,unchanged_rows_flagged_on_clean_twin,windows,precision,recall,f1,event_f1,event_recall_lift,neg_fpr
+Spike ±3,Short-term,Quantile Thresholding,90,82,94,8,8816,90,83,2,111,83,8910,94,15,0.4659,0.9111,0.6165,0.8259,0.9000,0.0105
+Spike ±3,Short-term,LVCC,90,90,663,0,8247,90,90,27,461,90,8910,760,15,0.1195,1.0000,0.2135,0.3267,0.7000,0.0853
+Spike ±3,Short-term,Voltage Cross-Check,90,0,0,90,8910,90,0,0,0,0,8910,0,15,0.0000,0.0000,0.0000,0.0000,0.0000,0.0000
+Spike ±3,Short-term,Flag union: Quantile Thresholding or Voltage Cross-Check,90,82,94,8,8816,90,83,2,111,83,8910,94,15,0.4659,0.9111,0.6165,0.8259,0.9000,0.0105
+Spike ±8,Short-term,Quantile Thresholding,90,90,94,0,8816,90,90,2,118,90,8910,94,15,0.4891,1.0000,0.6569,0.8654,0.9778,0.0105
+Spike ±8,Short-term,LVCC,90,90,451,0,8459,90,90,25,342,90,8910,759,15,0.1664,1.0000,0.2853,0.4167,0.7222,0.0852
+Spike ±8,Short-term,Voltage Cross-Check,90,0,0,90,8910,90,0,0,0,0,8910,0,15,0.0000,0.0000,0.0000,0.0000,0.0000,0.0000
+Spike ±8,Short-term,Flag union: Quantile Thresholding or Voltage Cross-Check,90,90,94,0,8816,90,90,2,118,90,8910,94,15,0.4891,1.0000,0.6569,0.8654,0.9778,0.0105
+Step ±5,Long-term: level shift,Quantile Thresholding,5882,30,11,5852,3107,15,5,7,19,12,3118,11,15,0.7317,0.0051,0.0101,0.4364,-0.1333,0.0035
+Step ±5,Long-term: level shift,LVCC,5882,396,342,5486,2776,15,15,15,402,262,3118,309,15,0.5366,0.0673,0.1196,0.7892,0.0000,0.0991
+Step ±5,Long-term: level shift,Voltage Cross-Check,5882,5777,0,105,3118,15,15,0,15,15,3118,0,15,1.0000,0.9821,0.9910,1.0000,1.0000,0.0000
+Step ±5,Long-term: level shift,Flag union: Quantile Thresholding or Voltage Cross-Check,5882,5779,11,103,3107,15,15,7,22,15,3118,11,15,0.9981,0.9825,0.9902,0.8108,0.5333,0.0035
+Stuck 60,Long-term: held value,Quantile Thresholding,431,0,95,431,8474,38,0,0,30,0,8569,95,15,0.0000,0.0000,0.0000,0.0000,0.0000,0.0111
+Stuck 60,Long-term: held value,LVCC,431,0,720,431,7849,38,12,38,400,12,8569,714,15,0.0000,0.0000,0.0000,0.0548,-0.6842,0.0833
+Stuck 60,Long-term: held value,Voltage Cross-Check,431,130,38,301,8531,38,7,0,6,6,8569,0,15,0.7738,0.3016,0.4341,0.3111,0.1842,0.0000
+Stuck 60,Long-term: held value,Flag union: Quantile Thresholding or Voltage Cross-Check,431,130,133,301,8436,38,7,0,36,6,8569,95,15,0.4943,0.3016,0.3746,0.1750,0.1842,0.0111
+Stuck 300,Long-term: held value,Quantile Thresholding,2784,0,124,2784,6092,97,0,1,30,0,6216,94,15,0.0000,0.0000,0.0000,0.0000,-0.0103,0.0151
+Stuck 300,Long-term: held value,LVCC,2784,1,1948,2783,4268,97,12,97,153,12,6216,516,15,0.0005,0.0004,0.0004,0.0960,-0.8763,0.0830
+Stuck 300,Long-term: held value,Voltage Cross-Check,2784,1415,99,1369,6117,97,26,0,17,17,6216,0,15,0.9346,0.5083,0.6584,0.4228,0.2680,0.0000
+Stuck 300,Long-term: held value,Flag union: Quantile Thresholding or Voltage Cross-Check,2784,1415,223,1369,5993,97,26,1,47,17,6216,94,15,0.8639,0.5083,0.6400,0.3079,0.2577,0.0151
+Dropout to 0,Short-term,Quantile Thresholding,296,296,15,0,8689,45,45,1,54,45,8704,94,15,0.9518,1.0000,0.9753,0.9091,0.9778,0.0108
+Dropout to 0,Short-term,LVCC,296,281,326,15,8378,45,45,18,219,46,8704,746,15,0.4629,0.9493,0.6224,0.3472,0.6000,0.0857
+Dropout to 0,Short-term,Voltage Cross-Check,296,36,133,260,8571,45,19,0,19,19,8704,0,15,0.2130,0.1216,0.1548,0.5938,0.4222,0.0000
+Dropout to 0,Short-term,Flag union: Quantile Thresholding or Voltage Cross-Check,296,296,148,0,8556,45,45,1,54,45,8704,94,15,0.6667,1.0000,0.8000,0.9091,0.9778,0.0108
+Missing 30,Long-term: held value,Quantile Thresholding,131,0,124,131,8745,22,0,0,35,0,8869,95,15,0.0000,0.0000,0.0000,0.0000,0.0000,0.0107
+Missing 30,Long-term: held value,LVCC,131,0,765,131,8104,22,8,21,403,8,8869,738,15,0.0000,0.0000,0.0000,0.0376,-0.5909,0.0832
+Missing 30,Long-term: held value,Voltage Cross-Check,131,14,7,117,8862,22,1,0,1,1,8869,0,15,0.6667,0.1069,0.1842,0.0870,0.0455,0.0000
+Missing 30,Long-term: held value,Flag union: Quantile Thresholding or Voltage Cross-Check,131,14,131,117,8738,22,1,0,36,1,8869,95,15,0.0966,0.1069,0.1014,0.0345,0.0455,0.0107
+Missing 120,Long-term: held value,Quantile Thresholding,967,0,63,967,7970,44,0,5,21,0,8033,63,15,0.0000,0.0000,0.0000,0.0000,-0.1136,0.0078
+Missing 120,Long-term: held value,LVCC,967,0,905,967,7128,44,7,43,329,7,8033,677,15,0.0000,0.0000,0.0000,0.0375,-0.8182,0.0843
+Missing 120,Long-term: held value,Voltage Cross-Check,967,604,86,363,7947,44,21,0,10,10,8033,0,15,0.8754,0.6246,0.7290,0.6462,0.4773,0.0000
+Missing 120,Long-term: held value,Flag union: Quantile Thresholding or Voltage Cross-Check,967,604,149,363,7884,44,21,5,31,10,8033,63,15,0.8021,0.6246,0.7023,0.3850,0.3636,0.0078
+Noise sd 1,"Long-term: noise, oscillation, replay",Quantile Thresholding,1855,312,16,1543,7129,124,84,0,194,185,7145,95,15,0.9512,0.1682,0.2858,0.7921,0.6774,0.0133
+Noise sd 1,"Long-term: noise, oscillation, replay",LVCC,1855,730,104,1125,7041,124,116,79,371,315,7145,590,15,0.8753,0.3935,0.5430,0.8902,0.2984,0.0826
+Noise sd 1,"Long-term: noise, oscillation, replay",Voltage Cross-Check,1855,79,24,1776,7121,124,17,0,18,18,7145,0,15,0.7670,0.0426,0.0807,0.2411,0.1371,0.0000
+Noise sd 1,"Long-term: noise, oscillation, replay",Flag union: Quantile Thresholding or Voltage Cross-Check,1855,374,40,1481,7105,124,84,0,196,187,7145,95,15,0.9034,0.2016,0.3297,0.7923,0.6774,0.0133
+Noise sd 2,"Long-term: noise, oscillation, replay",Quantile Thresholding,2410,618,19,1792,6571,34,34,1,315,309,6590,94,15,0.9702,0.2564,0.4056,0.9904,0.9706,0.0143
+Noise sd 2,"Long-term: noise, oscillation, replay",LVCC,2410,790,9,1620,6581,34,34,29,326,319,6590,557,15,0.9887,0.3278,0.4924,0.9891,0.1471,0.0845
+Noise sd 2,"Long-term: noise, oscillation, replay",Voltage Cross-Check,2410,300,48,2110,6542,34,27,0,69,69,6590,0,15,0.8621,0.1245,0.2175,0.8852,0.7941,0.0000
+Noise sd 2,"Long-term: noise, oscillation, replay",Flag union: Quantile Thresholding or Voltage Cross-Check,2410,833,67,1577,6523,34,34,1,301,295,6590,94,15,0.9256,0.3456,0.5033,0.9899,0.9706,0.0143
+Oscillation,"Long-term: noise, oscillation, replay",Quantile Thresholding,3840,260,19,3580,5141,15,13,3,83,77,5160,87,15,0.9319,0.0677,0.1262,0.8962,0.6667,0.0169
+Oscillation,"Long-term: noise, oscillation, replay",LVCC,3840,355,56,3485,5104,15,15,15,245,213,5160,471,15,0.8637,0.0924,0.1670,0.9301,0.0000,0.0913
+Oscillation,"Long-term: noise, oscillation, replay",Voltage Cross-Check,3840,1269,285,2571,4875,15,15,0,173,173,5160,0,15,0.8166,0.3305,0.4705,1.0000,1.0000,0.0000
+Oscillation,"Long-term: noise, oscillation, replay",Flag union: Quantile Thresholding or Voltage Cross-Check,3840,1484,304,2356,4856,15,15,3,203,197,5160,87,15,0.8300,0.3865,0.5274,0.9850,0.8000,0.0169
+Offset +2,Long-term: level shift,Quantile Thresholding,4500,14,48,4486,4452,15,2,3,20,8,4500,59,15,0.2258,0.0031,0.0061,0.2000,-0.0667,0.0131
+Offset +2,Long-term: level shift,LVCC,4500,335,355,4165,4145,15,15,15,423,225,4500,376,15,0.4855,0.0744,0.1291,0.6944,0.0000,0.0836
+Offset +2,Long-term: level shift,Voltage Cross-Check,4500,4395,105,105,4395,15,15,0,15,15,4500,0,15,0.9767,0.9767,0.9767,1.0000,1.0000,0.0000
+Offset +2,Long-term: level shift,Flag union: Quantile Thresholding or Voltage Cross-Check,4500,4400,153,100,4347,15,15,3,28,16,4500,59,15,0.9664,0.9778,0.9721,0.7273,0.8000,0.0131
+Drift 0→+4,Long-term: level shift,Quantile Thresholding,7875,89,64,7786,1061,15,10,7,36,23,1125,11,15,0.5817,0.0113,0.0222,0.6525,0.2000,0.0098
+Drift 0→+4,Long-term: level shift,LVCC,7875,667,78,7208,1047,15,15,15,458,418,1125,92,15,0.8953,0.0847,0.1548,0.9543,0.0000,0.0818
+Drift 0→+4,Long-term: level shift,Voltage Cross-Check,7875,6711,0,1164,1125,15,15,0,35,35,1125,0,15,1.0000,0.8522,0.9202,1.0000,1.0000,0.0000
+Drift 0→+4,Long-term: level shift,Flag union: Quantile Thresholding or Voltage Cross-Check,7875,6711,64,1164,1061,15,15,7,53,40,1125,11,15,0.9906,0.8522,0.9162,0.8602,0.5333,0.0098
+Replay,"Long-term: noise, oscillation, replay",Quantile Thresholding,4477,17,62,4460,4461,18,2,2,22,6,4523,73,15,0.2152,0.0038,0.0075,0.1579,0.0000,0.0161
+Replay,"Long-term: noise, oscillation, replay",LVCC,4477,330,374,4147,4149,18,18,18,462,230,4523,438,15,0.4688,0.0737,0.1274,0.6647,0.0000,0.0968
+Replay,"Long-term: noise, oscillation, replay",Voltage Cross-Check,4477,4354,114,123,4409,18,18,0,17,17,4523,0,15,0.9745,0.9725,0.9735,1.0000,1.0000,0.0000
+Replay,"Long-term: noise, oscillation, replay",Flag union: Quantile Thresholding or Voltage Cross-Check,4477,4359,171,118,4352,18,18,2,33,17,4523,73,15,0.9623,0.9736,0.9679,0.6800,0.8889,0.0161
+Step + spike,Combined,Quantile Thresholding,5905,120,11,5785,3084,38,38,8,109,102,3095,11,15,0.9160,0.0203,0.0398,0.9668,0.7895,0.0036
+Step + spike,Combined,LVCC,5905,398,277,5507,2818,38,38,21,382,260,3095,306,15,0.5896,0.0674,0.1210,0.8100,0.4474,0.0989
+Step + spike,Combined,Voltage Cross-Check,5905,5778,0,127,3095,38,15,0,15,15,3095,0,15,1.0000,0.9785,0.9891,0.5660,0.3947,0.0000
+Step + spike,Combined,Flag union: Quantile Thresholding or Voltage Cross-Check,5905,5803,11,102,3084,38,38,8,45,38,3095,11,15,0.9981,0.9827,0.9904,0.9157,0.7895,0.0036
+Drift + dropout,Combined,Quantile Thresholding,7903,385,24,7518,1073,18,18,7,75,66,1097,11,15,0.9413,0.0487,0.0926,0.9362,0.6111,0.0100
+Drift + dropout,Combined,LVCC,7903,516,45,7387,1052,18,18,16,199,171,1097,88,15,0.9198,0.0653,0.1219,0.9243,0.1111,0.0802
+Drift + dropout,Combined,Voltage Cross-Check,7903,6702,8,1201,1089,18,16,0,40,40,1097,0,15,0.9988,0.8480,0.9173,0.9412,0.8889,0.0000
+Drift + dropout,Combined,Flag union: Quantile Thresholding or Voltage Cross-Check,7903,6759,32,1144,1065,18,18,7,56,47,1097,11,15,0.9953,0.8552,0.9200,0.9126,0.6111,0.0100

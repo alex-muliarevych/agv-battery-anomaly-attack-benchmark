@@ -1,0 +1,224 @@
+{
+ "scenario_id": "volt_10000__dev__c3",
+ "key": "volt_10000",
+ "family": "voltspike",
+ "group": "G1",
+ "channel": "voltage",
+ "set": "dev",
+ "client": 3,
+ "windows": [
+  3,
+  8,
+  13,
+  18
+ ],
+ "params": {
+  "amp": 10000,
+  "n": 6,
+  "min_gap": 20
+ },
+ "family_id": 10,
+ "severity_id": 1,
+ "unit": "mV(assumed)",
+ "source": "src/agv_fl_security/forecast13/faults.py:inject F1 (voltage spikes)",
+ "rng": "default_rng([29, 10, 1, <window>, 3])",
+ "n_effective_target": 0,
+ "n_nominal_target": 0,
+ "n_effective_voltage": 24,
+ "events": [
+  {
+   "idx": 1274,
+   "sign": 1.0,
+   "amp": 10000,
+   "start": 1274,
+   "end": 1275,
+   "window": 3
+  },
+  {
+   "idx": 1297,
+   "sign": -1.0,
+   "amp": 10000,
+   "start": 1297,
+   "end": 1298,
+   "window": 3
+  },
+  {
+   "idx": 1413,
+   "sign": 1.0,
+   "amp": 10000,
+   "start": 1413,
+   "end": 1414,
+   "window": 3
+  },
+  {
+   "idx": 1456,
+   "sign": 1.0,
+   "amp": 10000,
+   "start": 1456,
+   "end": 1457,
+   "window": 3
+  },
+  {
+   "idx": 1725,
+   "sign": -1.0,
+   "amp": 10000,
+   "start": 1725,
+   "end": 1726,
+   "window": 3
+  },
+  {
+   "idx": 1751,
+   "sign": 1.0,
+   "amp": 10000,
+   "start": 1751,
+   "end": 1752,
+   "window": 3
+  },
+  {
+   "idx": 4253,
+   "sign": 1.0,
+   "amp": 10000,
+   "start": 4253,
+   "end": 4254,
+   "window": 8
+  },
+  {
+   "idx": 4360,
+   "sign": 1.0,
+   "amp": 10000,
+   "start": 4360,
+   "end": 4361,
+   "window": 8
+  },
+  {
+   "idx": 4392,
+   "sign": -1.0,
+   "amp": 10000,
+   "start": 4392,
+   "end": 4393,
+   "window": 8
+  },
+  {
+   "idx": 4512,
+   "sign": -1.0,
+   "amp": 10000,
+   "start": 4512,
+   "end": 4513,
+   "window": 8
+  },
+  {
+   "idx": 4628,
+   "sign": -1.0,
+   "amp": 10000,
+   "start": 4628,
+   "end": 4629,
+   "window": 8
+  },
+  {
+   "idx": 4664,
+   "sign": -1.0,
+   "amp": 10000,
+   "start": 4664,
+   "end": 4665,
+   "window": 8
+  },
+  {
+   "idx": 7342,
+   "sign": -1.0,
+   "amp": 10000,
+   "start": 7342,
+   "end": 7343,
+   "window": 13
+  },
+  {
+   "idx": 7363,
+   "sign": 1.0,
+   "amp": 10000,
+   "start": 7363,
+   "end": 7364,
+   "window": 13
+  },
+  {
+   "idx": 7423,
+   "sign": 1.0,
+   "amp": 10000,
+   "start": 7423,
+   "end": 7424,
+   "window": 13
+  },
+  {
+   "idx": 7607,
+   "sign": 1.0,
+   "amp": 10000,
+   "start": 7607,
+   "end": 7608,
+   "window": 13
+  },
+  {
+   "idx": 7676,
+   "sign": 1.0,
+   "amp": 10000,
+   "start": 7676,
+   "end": 7677,
+   "window": 13
+  },
+  {
+   "idx": 7733,
+   "sign": -1.0,
+   "amp": 10000,
+   "start": 7733,
+   "end": 7734,
+   "window": 13
+  },
+  {
+   "idx": 10265,
+   "sign": 1.0,
+   "amp": 10000,
+   "start": 10265,
+   "end": 10266,
+   "window": 18
+  },
+  {
+   "idx": 10433,
+   "sign": -1.0,
+   "amp": 10000,
+   "start": 10433,
+   "end": 10434,
+   "window": 18
+  },
+  {
+   "idx": 10483,
+   "sign": -1.0,
+   "amp": 10000,
+   "start": 10483,
+   "end": 10484,
+   "window": 18
+  },
+  {
+   "idx": 10542,
+   "sign": -1.0,
+   "amp": 10000,
+   "start": 10542,
+   "end": 10543,
+   "window": 18
+  },
+  {
+   "idx": 10597,
+   "sign": -1.0,
+   "amp": 10000,
+   "start": 10597,
+   "end": 10598,
+   "window": 18
+  },
+  {
+   "idx": 10741,
+   "sign": 1.0,
+   "amp": 10000,
+   "start": 10741,
+   "end": 10742,
+   "window": 18
+  }
+ ],
+ "sha256": "0723946254e2c74ce4bb9138fdfbdc3474f965a1d45b025108f1336a197403be",
+ "rounding": "np.rint to integer, clip to [0,100]; NaN -> notebook ffill/bfill/fillna(0)"
+}

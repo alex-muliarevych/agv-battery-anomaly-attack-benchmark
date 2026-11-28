@@ -1,0 +1,45 @@
+#!/usr/bin/env bash
+# Rebuild the evidence behind the article from the public inputs and compare it with the published files.
+# Takes about five minutes on a laptop CPU. Run from the repository root after `pip install -r requirements.txt`.
+set -euo pipefail
+cd "$(dirname "$0")/.."
+export PYTHONPATH=src OMP_NUM_THREADS="${OMP_NUM_THREADS:-2}"
+PY="${PYTHON:-python}"
+
+step() { printf '\n== %s\n' "$*"; }
+
+step "1/7 Download Olena Pavliuk's dataset and notebook and check their SHA-256"
+$PY scripts/fetch_inputs.py
+
+step "2/7 Check that the frozen code still matches the confirmation freeze"
+$PY -c "from agv_fl_security.olena31 import freeze_guard as fg; r = fg.verify(); print('frozen files match:', r['ok'], '| fingerprint', r['code_fingerprint'])"
+
+step "3/7 Regenerate every anomaly and attack overlay and check it against the frozen hashes"
+$PY scripts/regenerate_overlays.py
+
+step "4/7 Run the notebook pipeline (local_only, seed 42) that provides the LSTM checkpoint and the clean replay"
+$PY -m agv_fl_security.olena30.runner_native --mode local_only --seed 42 --threads 3 > /dev/null
+$PY -m agv_fl_security.olena30.detect_bench --stage clean --threads 2 > /dev/null
+
+step "5/7 Voltage Cross-Check: calibration and detection on the development and test sets"
+$PY -m agv_fl_security.olena30.lvc --stage eval --threads 2 > /dev/null
+git checkout -- research_artifacts/olena-new-benchmark/change30-final-v2/our_methods/lvc/runtime.json  # timings only
+
+step "6/7 Correction policies on the final confirmation set (Stage A)"
+$PY -m agv_fl_security.olena31.stage_a --set confirm31 --stage all --force --threads 2 > /dev/null
+# the per-scenario files record the absolute output path and the run time; the results are compared below
+git checkout -- research_artifacts/olena-new-benchmark/change31-quantile-lvc/stage_a/_parts \
+                research_artifacts/olena-new-benchmark/change31-quantile-lvc/stage_a/status_all.json
+
+step "7/7 Tables, figures and the result dataset of the article"
+$PY article/build_tables_figures.py > /dev/null
+$PY article/make_tables_tex.py
+$PY article/export_dataset.py > /dev/null
+
+step "Published files that differ from the rebuilt ones (none expected)"
+if git diff --quiet -- . ':!scripts' ':!README.md'; then
+  echo "none: every regenerated registry, result table, figure and dataset file is identical"
+else
+  git diff --stat -- . ':!scripts' ':!README.md'
+  exit 1
+fi

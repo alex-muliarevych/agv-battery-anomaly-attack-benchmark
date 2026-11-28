@@ -1,0 +1,8 @@
+policy,rows_changed_per_1000,mae_vs_clean_all_rows
+RAW,0,0
+CONS,78.11,0.05667
+QUANT,11.84,0.01193
+LVCR,0,0
+C31,11.84,0.01193
+VREC,7.489,0.007489
+ORACLE,0,0

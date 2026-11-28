@@ -1,0 +1,72 @@
+{
+ "scenario_id": "step_p5__confirm31__c1",
+ "key": "step_p5",
+ "family": "step",
+ "group": "G1",
+ "channel": "target",
+ "set": "confirm31",
+ "client": 1,
+ "windows": [
+  4,
+  9,
+  14,
+  19,
+  24
+ ],
+ "params": {
+  "amp": 5,
+  "onset": [
+   60,
+   300
+  ]
+ },
+ "family_id": 1,
+ "severity_id": 0,
+ "unit": "levels",
+ "source": "src/agv_fl_security/olena18/scenarios.py:generate F04/A02 (bias, re-scaled)",
+ "rng": "default_rng([31, 1, 0, <window>, 1])",
+ "n_effective_target": 2034,
+ "n_nominal_target": 2034,
+ "n_effective_voltage": 0,
+ "events": [
+  {
+   "start": 2062,
+   "end": 2400,
+   "sign": -1.0,
+   "amp": 5,
+   "window": 4
+  },
+  {
+   "start": 5056,
+   "end": 5400,
+   "sign": -1.0,
+   "amp": 5,
+   "window": 9
+  },
+  {
+   "start": 7992,
+   "end": 8400,
+   "sign": -1.0,
+   "amp": 5,
+   "window": 14
+  },
+  {
+   "start": 10972,
+   "end": 11400,
+   "sign": -1.0,
+   "amp": 5,
+   "window": 19
+  },
+  {
+   "start": 13884,
+   "end": 14400,
+   "sign": 1.0,
+   "amp": 5,
+   "window": 24
+  }
+ ],
+ "sha256": "45b7f30e5bc34fb2b5a427d3b1cce4236a2e534eb507f614fd62c4b3e4a66c63",
+ "rounding": "np.rint to integer, clip to [0,100]; NaN -> notebook ffill/bfill/fillna(0)",
+ "master_seed": 31,
+ "generator": "olena31/overlays31.py + olena29/synthetic.py"
+}

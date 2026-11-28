@@ -1,0 +1,55 @@
+{
+ "scenario_id": "replay_l2w__dev__c3",
+ "key": "replay_l2w",
+ "family": "replay",
+ "group": "G2",
+ "channel": "target",
+ "set": "dev",
+ "client": 3,
+ "windows": [
+  3,
+  8,
+  13,
+  18
+ ],
+ "params": {
+  "len": 300,
+  "lag": 1200
+ },
+ "family_id": 9,
+ "severity_id": 0,
+ "unit": "samples(s)",
+ "source": "src/agv_fl_security/olena18/scenarios.py:generate A05 (replay)",
+ "rng": "default_rng([29, 9, 0, <window>, 3])",
+ "n_effective_target": 1193,
+ "n_nominal_target": 1200,
+ "n_effective_voltage": 0,
+ "events": [
+  {
+   "start": 1394,
+   "end": 1694,
+   "lag": 1200,
+   "window": 3
+  },
+  {
+   "start": 4366,
+   "end": 4666,
+   "lag": 1200,
+   "window": 8
+  },
+  {
+   "start": 7409,
+   "end": 7709,
+   "lag": 1200,
+   "window": 13
+  },
+  {
+   "start": 10272,
+   "end": 10572,
+   "lag": 1200,
+   "window": 18
+  }
+ ],
+ "sha256": "917aa81c9d25ae691c998f9177aff22da2fecc3330ba62f66d61083023684166",
+ "rounding": "np.rint to integer, clip to [0,100]; NaN -> notebook ffill/bfill/fillna(0)"
+}

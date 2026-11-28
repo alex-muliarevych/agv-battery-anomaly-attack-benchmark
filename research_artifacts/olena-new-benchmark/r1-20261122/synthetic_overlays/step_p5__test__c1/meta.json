@@ -1,0 +1,70 @@
+{
+ "scenario_id": "step_p5__test__c1",
+ "key": "step_p5",
+ "family": "step",
+ "group": "G1",
+ "channel": "target",
+ "set": "test",
+ "client": 1,
+ "windows": [
+  5,
+  10,
+  15,
+  20,
+  23
+ ],
+ "params": {
+  "amp": 5,
+  "onset": [
+   60,
+   300
+  ]
+ },
+ "family_id": 1,
+ "severity_id": 0,
+ "unit": "levels",
+ "source": "src/agv_fl_security/olena18/scenarios.py:generate F04/A02 (bias, re-scaled)",
+ "rng": "default_rng([29, 1, 0, <window>, 1])",
+ "n_effective_target": 1787,
+ "n_nominal_target": 1787,
+ "n_effective_voltage": 0,
+ "events": [
+  {
+   "start": 2656,
+   "end": 3000,
+   "sign": -1.0,
+   "amp": 5,
+   "window": 5
+  },
+  {
+   "start": 5696,
+   "end": 6000,
+   "sign": 1.0,
+   "amp": 5,
+   "window": 10
+  },
+  {
+   "start": 8649,
+   "end": 9000,
+   "sign": 1.0,
+   "amp": 5,
+   "window": 15
+  },
+  {
+   "start": 11654,
+   "end": 12000,
+   "sign": -1.0,
+   "amp": 5,
+   "window": 20
+  },
+  {
+   "start": 13358,
+   "end": 13800,
+   "sign": -1.0,
+   "amp": 5,
+   "window": 23
+  }
+ ],
+ "sha256": "69e0f1107f45e439c2b38209d53c49e449d948b083c743ea468472473a8f9f1c",
+ "rounding": "np.rint to integer, clip to [0,100]; NaN -> notebook ffill/bfill/fillna(0)"
+}

@@ -1,0 +1,9 @@
+method,label,windows,flags_bit_identical,level_bit_identical,thr_bit_identical,score_bit_identical,max_abs_level_diff,mean_flag_hamming,max_flag_hamming
+AR,UNCHANGED,363,363,363,363,363,0.0,0.0,0
+Adaptive Trend-Deriv-Var,UNCHANGED,363,363,363,363,363,0.0,0.0,0
+Isolation Forest,UNCHANGED,363,363,363,363,363,0.0,0.0,0
+Local-Vol Corridor Consensus,MODIFIED,363,0,0,0,0,1492977.8592409864,19.63085399449036,141
+Median / MAD,UNCHANGED,363,363,363,363,363,0.0,0.0,0
+NMS,MODIFIED,363,98,0,0,0,199548.78264394254,4.181818181818182,21
+Quantile Thresholding,UNCHANGED,363,363,363,363,363,0.0,0.0,0
+Robust Dyn-Dur,MODIFIED,363,9,0,0,0,1112278.410705681,14.771349862258953,46

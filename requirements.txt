@@ -1,0 +1,9 @@
+# Versions the published results were produced and reproduced with (Python 3.13, CPU only)
+numpy==2.5.4
+pandas==2.3.3
+pyarrow==26.0.1
+scipy==1.18.1
+scikit-learn==1.9.1
+torch==2.15.0
+matplotlib==3.11.2
+pillow==13.0.0

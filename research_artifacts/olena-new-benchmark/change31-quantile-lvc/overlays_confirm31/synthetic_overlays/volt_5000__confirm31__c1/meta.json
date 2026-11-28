@@ -1,0 +1,275 @@
+{
+ "scenario_id": "volt_5000__confirm31__c1",
+ "key": "volt_5000",
+ "family": "voltspike",
+ "group": "G1",
+ "channel": "voltage",
+ "set": "confirm31",
+ "client": 1,
+ "windows": [
+  4,
+  9,
+  14,
+  19,
+  24
+ ],
+ "params": {
+  "amp": 5000,
+  "n": 6,
+  "min_gap": 20
+ },
+ "family_id": 10,
+ "severity_id": 0,
+ "unit": "mV(assumed)",
+ "source": "src/agv_fl_security/forecast13/faults.py:inject F1 (voltage spikes, amplitude re-set to >=5 V)",
+ "rng": "default_rng([31, 10, 0, <window>, 1])",
+ "n_effective_target": 0,
+ "n_nominal_target": 0,
+ "n_effective_voltage": 30,
+ "events": [
+  {
+   "idx": 1850,
+   "sign": -1.0,
+   "amp": 5000,
+   "start": 1850,
+   "end": 1851,
+   "window": 4
+  },
+  {
+   "idx": 1877,
+   "sign": 1.0,
+   "amp": 5000,
+   "start": 1877,
+   "end": 1878,
+   "window": 4
+  },
+  {
+   "idx": 1978,
+   "sign": 1.0,
+   "amp": 5000,
+   "start": 1978,
+   "end": 1979,
+   "window": 4
+  },
+  {
+   "idx": 2074,
+   "sign": -1.0,
+   "amp": 5000,
+   "start": 2074,
+   "end": 2075,
+   "window": 4
+  },
+  {
+   "idx": 2096,
+   "sign": -1.0,
+   "amp": 5000,
+   "start": 2096,
+   "end": 2097,
+   "window": 4
+  },
+  {
+   "idx": 2335,
+   "sign": -1.0,
+   "amp": 5000,
+   "start": 2335,
+   "end": 2336,
+   "window": 4
+  },
+  {
+   "idx": 4879,
+   "sign": 1.0,
+   "amp": 5000,
+   "start": 4879,
+   "end": 4880,
+   "window": 9
+  },
+  {
+   "idx": 4955,
+   "sign": -1.0,
+   "amp": 5000,
+   "start": 4955,
+   "end": 4956,
+   "window": 9
+  },
+  {
+   "idx": 5049,
+   "sign": -1.0,
+   "amp": 5000,
+   "start": 5049,
+   "end": 5050,
+   "window": 9
+  },
+  {
+   "idx": 5141,
+   "sign": -1.0,
+   "amp": 5000,
+   "start": 5141,
+   "end": 5142,
+   "window": 9
+  },
+  {
+   "idx": 5225,
+   "sign": -1.0,
+   "amp": 5000,
+   "start": 5225,
+   "end": 5226,
+   "window": 9
+  },
+  {
+   "idx": 5359,
+   "sign": 1.0,
+   "amp": 5000,
+   "start": 5359,
+   "end": 5360,
+   "window": 9
+  },
+  {
+   "idx": 7894,
+   "sign": -1.0,
+   "amp": 5000,
+   "start": 7894,
+   "end": 7895,
+   "window": 14
+  },
+  {
+   "idx": 7975,
+   "sign": -1.0,
+   "amp": 5000,
+   "start": 7975,
+   "end": 7976,
+   "window": 14
+  },
+  {
+   "idx": 8004,
+   "sign": -1.0,
+   "amp": 5000,
+   "start": 8004,
+   "end": 8005,
+   "window": 14
+  },
+  {
+   "idx": 8084,
+   "sign": 1.0,
+   "amp": 5000,
+   "start": 8084,
+   "end": 8085,
+   "window": 14
+  },
+  {
+   "idx": 8116,
+   "sign": 1.0,
+   "amp": 5000,
+   "start": 8116,
+   "end": 8117,
+   "window": 14
+  },
+  {
+   "idx": 8181,
+   "sign": 1.0,
+   "amp": 5000,
+   "start": 8181,
+   "end": 8182,
+   "window": 14
+  },
+  {
+   "idx": 11043,
+   "sign": 1.0,
+   "amp": 5000,
+   "start": 11043,
+   "end": 11044,
+   "window": 19
+  },
+  {
+   "idx": 11117,
+   "sign": -1.0,
+   "amp": 5000,
+   "start": 11117,
+   "end": 11118,
+   "window": 19
+  },
+  {
+   "idx": 11149,
+   "sign": -1.0,
+   "amp": 5000,
+   "start": 11149,
+   "end": 11150,
+   "window": 19
+  },
+  {
+   "idx": 11171,
+   "sign": -1.0,
+   "amp": 5000,
+   "start": 11171,
+   "end": 11172,
+   "window": 19
+  },
+  {
+   "idx": 11271,
+   "sign": 1.0,
+   "amp": 5000,
+   "start": 11271,
+   "end": 11272,
+   "window": 19
+  },
+  {
+   "idx": 11327,
+   "sign": 1.0,
+   "amp": 5000,
+   "start": 11327,
+   "end": 11328,
+   "window": 19
+  },
+  {
+   "idx": 13889,
+   "sign": 1.0,
+   "amp": 5000,
+   "start": 13889,
+   "end": 13890,
+   "window": 24
+  },
+  {
+   "idx": 13920,
+   "sign": 1.0,
+   "amp": 5000,
+   "start": 13920,
+   "end": 13921,
+   "window": 24
+  },
+  {
+   "idx": 13987,
+   "sign": 1.0,
+   "amp": 5000,
+   "start": 13987,
+   "end": 13988,
+   "window": 24
+  },
+  {
+   "idx": 14199,
+   "sign": -1.0,
+   "amp": 5000,
+   "start": 14199,
+   "end": 14200,
+   "window": 24
+  },
+  {
+   "idx": 14237,
+   "sign": -1.0,
+   "amp": 5000,
+   "start": 14237,
+   "end": 14238,
+   "window": 24
+  },
+  {
+   "idx": 14295,
+   "sign": 1.0,
+   "amp": 5000,
+   "start": 14295,
+   "end": 14296,
+   "window": 24
+  }
+ ],
+ "sha256": "f1849164c3ba005dcc961301eb53e01b15f71985a897d116d53dc270a4d7de22",
+ "rounding": "np.rint to integer, clip to [0,100]; NaN -> notebook ffill/bfill/fillna(0)",
+ "master_seed": 31,
+ "generator": "olena31/overlays31.py + olena29/synthetic.py"
+}

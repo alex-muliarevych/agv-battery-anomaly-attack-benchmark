@@ -1,0 +1,21 @@
+method,precision,recall,f1,event_f1,event_lift,neg_fpr,category
+Flag union: Quantile Thresholding or Voltage Cross-Check,0.5406,0.9704,0.6912,0.8668,0.9519,0.0106,Short-term
+LVCC,0.2496,0.9831,0.3737,0.3635,0.6741,0.0854,Short-term
+Quantile Thresholding,0.6356,0.9704,0.7496,0.8668,0.9519,0.0106,Short-term
+Voltage Cross-Check,0.0710,0.0405,0.0516,0.1979,0.1407,0.0000,Short-term
+Flag union: Quantile Thresholding or Voltage Cross-Check,0.9850,0.9375,0.9595,0.7994,0.6222,0.0088,Long-term: level shift
+LVCC,0.6391,0.0755,0.1345,0.8126,0.0000,0.0881,Long-term: level shift
+Quantile Thresholding,0.5131,0.0065,0.0128,0.4296,0.0000,0.0088,Long-term: level shift
+Voltage Cross-Check,0.9922,0.9370,0.9626,1.0000,1.0000,0.0000,Long-term: level shift
+Flag union: Quantile Thresholding or Voltage Cross-Check,0.5642,0.3853,0.4546,0.2256,0.2128,0.0112,Long-term: held value
+LVCC,0.0001,0.0001,0.0001,0.0565,-0.7424,0.0835,Long-term: held value
+Quantile Thresholding,0.0000,0.0000,0.0000,0.0000,-0.0310,0.0112,Long-term: held value
+Voltage Cross-Check,0.8126,0.3853,0.5014,0.3667,0.2437,0.0000,Long-term: held value
+Flag union: Quantile Thresholding or Voltage Cross-Check,0.9053,0.4768,0.5821,0.8618,0.8342,0.0151,"Long-term: noise, oscillation, replay"
+LVCC,0.7991,0.2219,0.3324,0.8685,0.1114,0.0888,"Long-term: noise, oscillation, replay"
+Quantile Thresholding,0.7671,0.1240,0.2063,0.7091,0.5787,0.0151,"Long-term: noise, oscillation, replay"
+Voltage Cross-Check,0.8550,0.3675,0.4356,0.7816,0.7328,0.0000,"Long-term: noise, oscillation, replay"
+Flag union: Quantile Thresholding or Voltage Cross-Check,0.9967,0.9190,0.9552,0.9141,0.7003,0.0068,Combined
+LVCC,0.7547,0.0663,0.1215,0.8671,0.2792,0.0895,Combined
+Quantile Thresholding,0.9287,0.0345,0.0662,0.9515,0.7003,0.0068,Combined
+Voltage Cross-Check,0.9994,0.9133,0.9532,0.7536,0.6418,0.0000,Combined

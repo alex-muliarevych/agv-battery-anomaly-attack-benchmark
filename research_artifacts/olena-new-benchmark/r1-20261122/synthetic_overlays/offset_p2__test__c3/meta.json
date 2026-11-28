@@ -1,0 +1,62 @@
+{
+ "scenario_id": "offset_p2__test__c3",
+ "key": "offset_p2",
+ "family": "offset",
+ "group": "G2",
+ "channel": "target",
+ "set": "test",
+ "client": 3,
+ "windows": [
+  5,
+  10,
+  15,
+  20,
+  23
+ ],
+ "params": {
+  "amp": 2,
+  "len": 300
+ },
+ "family_id": 7,
+ "severity_id": 0,
+ "unit": "levels",
+ "source": "src/agv_fl_security/rcr22/attacks.py:apply S2_offset / src/agv_fl_security/olena18/scenarios.py:generate A02",
+ "rng": "default_rng([29, 7, 0, <window>, 3])",
+ "n_effective_target": 1500,
+ "n_nominal_target": 1500,
+ "n_effective_voltage": 0,
+ "events": [
+  {
+   "start": 2586,
+   "end": 2886,
+   "amp": 2,
+   "window": 5
+  },
+  {
+   "start": 5495,
+   "end": 5795,
+   "amp": 2,
+   "window": 10
+  },
+  {
+   "start": 8496,
+   "end": 8796,
+   "amp": 2,
+   "window": 15
+  },
+  {
+   "start": 11609,
+   "end": 11909,
+   "amp": 2,
+   "window": 20
+  },
+  {
+   "start": 13413,
+   "end": 13713,
+   "amp": 2,
+   "window": 23
+  }
+ ],
+ "sha256": "ea7682030e2c5b16f49b3b218a478ad5b3f60914539336dd2d5e0848cd7f0e58",
+ "rounding": "np.rint to integer, clip to [0,100]; NaN -> notebook ffill/bfill/fillna(0)"
+}

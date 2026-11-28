@@ -1,0 +1,5 @@
+set,clients,windows,use
+Development,"1, 3","3, 8, 13, 18",All design decisions
+Test,"1, 3","5, 10, 15, 20, 23",Detection results of the paper
+Confirmation,"1, 3","6, 11, 16, 21",Predeclared comparison of the two detectors
+Final confirmation,"1, 2, 3","4, 9, 14, 19, 24",Detection and correction results of the paper; frozen before evaluation

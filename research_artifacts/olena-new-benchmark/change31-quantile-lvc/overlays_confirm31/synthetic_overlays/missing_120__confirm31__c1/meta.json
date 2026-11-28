@@ -1,0 +1,58 @@
+{
+ "scenario_id": "missing_120__confirm31__c1",
+ "key": "missing_120",
+ "family": "missing",
+ "group": "G1",
+ "channel": "target",
+ "set": "confirm31",
+ "client": 1,
+ "windows": [
+  4,
+  9,
+  14,
+  19,
+  24
+ ],
+ "params": {
+  "len": 120
+ },
+ "family_id": 4,
+ "severity_id": 1,
+ "unit": "samples(s)",
+ "source": "src/agv_fl_security/forecast13/faults.py:inject F3 / src/agv_fl_security/olena18/scenarios.py:generate F02 (NaN)",
+ "rng": "default_rng([31, 4, 1, <window>, 1])",
+ "n_effective_target": 281,
+ "n_nominal_target": 600,
+ "n_effective_voltage": 0,
+ "events": [
+  {
+   "start": 2142,
+   "end": 2262,
+   "window": 4
+  },
+  {
+   "start": 5105,
+   "end": 5225,
+   "window": 9
+  },
+  {
+   "start": 8071,
+   "end": 8191,
+   "window": 14
+  },
+  {
+   "start": 11131,
+   "end": 11251,
+   "window": 19
+  },
+  {
+   "start": 14060,
+   "end": 14180,
+   "window": 24
+  }
+ ],
+ "sha256": "1883d9e3877e61db6dddd35ef8defb7c9507f9a02b628029643864b5653f5b40",
+ "rounding": "np.rint to integer, clip to [0,100]; NaN -> notebook ffill/bfill/fillna(0)",
+ "master_seed": 31,
+ "generator": "olena31/overlays31.py + olena29/synthetic.py"
+}

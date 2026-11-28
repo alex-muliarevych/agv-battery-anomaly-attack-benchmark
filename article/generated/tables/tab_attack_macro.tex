@@ -1,0 +1,22 @@
+\begin{table}[H]
+\caption{Detection performance under the extended benchmark (test set: clients 1 and 3; unweighted mean over the 14 single anomaly and attack types of Table~\ref{tab:attack_families}). Event lift is the event recall minus the event recall of the same detector on the clean twin window; Neg-FPR is the flag rate on the clean twin; Stream (\%) is the share of the clean series flagged.}\label{tab:attack_macro}
+\centering
+\footnotesize
+\setlength{\tabcolsep}{4pt}
+\begin{tabularx}{\textwidth}{>{\raggedright\arraybackslash}p{0.2\textwidth}CCCCCCC}
+\toprule
+\textbf{Method} & \textbf{Precision} & \textbf{Recall} & \textbf{F1} & \textbf{Event F1} & \textbf{Event lift} & \textbf{Neg-FPR} & \textbf{Stream (\%)}\\
+\midrule
+Voltage Cross-Check$^{\dagger}$ & 0.640 & 0.386 & \textbf{0.442} & 0.548 & \textbf{+0.494} & \textbf{0.000} & \textbf{0.00}\\
+AR & 0.421 & 0.307 & 0.218 & 0.571 & -0.081 & 0.200 & 13.71\\
+Quantile Thresholding & 0.453 & 0.253 & 0.216 & 0.519 & +0.399 & 0.017 & 1.18\\
+LVCC & 0.430 & 0.294 & 0.207 & 0.524 & -0.041 & 0.096 & 8.59\\
+Isolation Forest & 0.438 & 0.272 & 0.194 & 0.544 & +0.145 & 0.053 & 5.38\\
+Adaptive TDV & 0.329 & 0.270 & 0.171 & 0.458 & -0.080 & 0.133 & 13.35\\
+Robust Dyn-Dur & 0.492 & 0.209 & 0.165 & 0.598 & +0.166 & 0.025 & 2.92\\
+NMS & 0.436 & 0.178 & 0.133 & 0.532 & +0.042 & 0.029 & 3.18\\
+Median/MAD & 0.234 & 0.306 & 0.127 & 0.410 & +0.094 & 0.216 & 20.19\\
+\bottomrule
+\end{tabularx}
+\par\smallskip\parbox{\linewidth}{\footnotesize $^{\dagger}$ The Voltage Cross-Check additionally reads the cell-voltage channel, which the other detectors do not use (LVCC uses it only in its regime gate); its comparison with them is therefore not like-for-like.}
+\end{table}

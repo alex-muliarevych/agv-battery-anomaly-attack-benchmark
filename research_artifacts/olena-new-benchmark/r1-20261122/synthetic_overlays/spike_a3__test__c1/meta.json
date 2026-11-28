@@ -1,0 +1,243 @@
+{
+ "scenario_id": "spike_a3__test__c1",
+ "key": "spike_a3",
+ "family": "spike",
+ "group": "G1",
+ "channel": "target",
+ "set": "test",
+ "client": 1,
+ "windows": [
+  5,
+  10,
+  15,
+  20,
+  23
+ ],
+ "params": {
+  "amp": 3,
+  "n": 6,
+  "min_gap": 20
+ },
+ "family_id": 0,
+ "severity_id": 0,
+ "unit": "levels",
+ "source": "src/agv_fl_security/forecast13/faults.py:inject F1 / src/agv_fl_security/olena18/scenarios.py:generate F01",
+ "rng": "default_rng([29, 0, 0, <window>, 1])",
+ "n_effective_target": 30,
+ "n_nominal_target": 30,
+ "n_effective_voltage": 0,
+ "events": [
+  {
+   "start": 2453,
+   "end": 2454,
+   "sign": 1.0,
+   "amp": 3,
+   "window": 5
+  },
+  {
+   "start": 2573,
+   "end": 2574,
+   "sign": -1.0,
+   "amp": 3,
+   "window": 5
+  },
+  {
+   "start": 2715,
+   "end": 2716,
+   "sign": -1.0,
+   "amp": 3,
+   "window": 5
+  },
+  {
+   "start": 2781,
+   "end": 2782,
+   "sign": -1.0,
+   "amp": 3,
+   "window": 5
+  },
+  {
+   "start": 2801,
+   "end": 2802,
+   "sign": -1.0,
+   "amp": 3,
+   "window": 5
+  },
+  {
+   "start": 2822,
+   "end": 2823,
+   "sign": 1.0,
+   "amp": 3,
+   "window": 5
+  },
+  {
+   "start": 5580,
+   "end": 5581,
+   "sign": 1.0,
+   "amp": 3,
+   "window": 10
+  },
+  {
+   "start": 5605,
+   "end": 5606,
+   "sign": -1.0,
+   "amp": 3,
+   "window": 10
+  },
+  {
+   "start": 5636,
+   "end": 5637,
+   "sign": 1.0,
+   "amp": 3,
+   "window": 10
+  },
+  {
+   "start": 5765,
+   "end": 5766,
+   "sign": 1.0,
+   "amp": 3,
+   "window": 10
+  },
+  {
+   "start": 5864,
+   "end": 5865,
+   "sign": 1.0,
+   "amp": 3,
+   "window": 10
+  },
+  {
+   "start": 5894,
+   "end": 5895,
+   "sign": 1.0,
+   "amp": 3,
+   "window": 10
+  },
+  {
+   "start": 8540,
+   "end": 8541,
+   "sign": 1.0,
+   "amp": 3,
+   "window": 15
+  },
+  {
+   "start": 8597,
+   "end": 8598,
+   "sign": 1.0,
+   "amp": 3,
+   "window": 15
+  },
+  {
+   "start": 8766,
+   "end": 8767,
+   "sign": 1.0,
+   "amp": 3,
+   "window": 15
+  },
+  {
+   "start": 8802,
+   "end": 8803,
+   "sign": 1.0,
+   "amp": 3,
+   "window": 15
+  },
+  {
+   "start": 8888,
+   "end": 8889,
+   "sign": -1.0,
+   "amp": 3,
+   "window": 15
+  },
+  {
+   "start": 8956,
+   "end": 8957,
+   "sign": -1.0,
+   "amp": 3,
+   "window": 15
+  },
+  {
+   "start": 11569,
+   "end": 11570,
+   "sign": -1.0,
+   "amp": 3,
+   "window": 20
+  },
+  {
+   "start": 11715,
+   "end": 11716,
+   "sign": -1.0,
+   "amp": 3,
+   "window": 20
+  },
+  {
+   "start": 11747,
+   "end": 11748,
+   "sign": -1.0,
+   "amp": 3,
+   "window": 20
+  },
+  {
+   "start": 11777,
+   "end": 11778,
+   "sign": 1.0,
+   "amp": 3,
+   "window": 20
+  },
+  {
+   "start": 11891,
+   "end": 11892,
+   "sign": 1.0,
+   "amp": 3,
+   "window": 20
+  },
+  {
+   "start": 11954,
+   "end": 11955,
+   "sign": 1.0,
+   "amp": 3,
+   "window": 20
+  },
+  {
+   "start": 13320,
+   "end": 13321,
+   "sign": -1.0,
+   "amp": 3,
+   "window": 23
+  },
+  {
+   "start": 13432,
+   "end": 13433,
+   "sign": 1.0,
+   "amp": 3,
+   "window": 23
+  },
+  {
+   "start": 13528,
+   "end": 13529,
+   "sign": -1.0,
+   "amp": 3,
+   "window": 23
+  },
+  {
+   "start": 13566,
+   "end": 13567,
+   "sign": -1.0,
+   "amp": 3,
+   "window": 23
+  },
+  {
+   "start": 13588,
+   "end": 13589,
+   "sign": -1.0,
+   "amp": 3,
+   "window": 23
+  },
+  {
+   "start": 13725,
+   "end": 13726,
+   "sign": -1.0,
+   "amp": 3,
+   "window": 23
+  }
+ ],
+ "sha256": "6b80532a77cf04a72e32f5c82a36325c23d45abbaa574fb6afae6f6f4ba0309f",
+ "rounding": "np.rint to integer, clip to [0,100]; NaN -> notebook ffill/bfill/fillna(0)"
+}

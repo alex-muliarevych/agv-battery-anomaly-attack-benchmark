@@ -1,0 +1,33 @@
+key,method,client,n_flag_total,n_flag_clean_twin_window,flag_changed_vs_clean_twin
+volt_10000,AR,1,212,212,0
+volt_10000,AR,3,247,247,0
+volt_10000,Adaptive Trend-Deriv-Var,1,352,352,0
+volt_10000,Adaptive Trend-Deriv-Var,3,316,316,0
+volt_10000,Isolation Forest,1,136,136,0
+volt_10000,Isolation Forest,3,137,137,0
+volt_10000,Local-Vol Corridor Consensus,1,165,165,0
+volt_10000,Local-Vol Corridor Consensus,3,173,173,0
+volt_10000,Median / MAD,1,293,293,0
+volt_10000,Median / MAD,3,575,575,0
+volt_10000,NMS,1,76,76,0
+volt_10000,NMS,3,74,74,0
+volt_10000,Quantile Thresholding,1,0,0,0
+volt_10000,Quantile Thresholding,3,11,11,0
+volt_10000,Robust Dyn-Dur,1,67,67,0
+volt_10000,Robust Dyn-Dur,3,68,68,0
+volt_5000,AR,1,212,212,0
+volt_5000,AR,3,247,247,0
+volt_5000,Adaptive Trend-Deriv-Var,1,352,352,0
+volt_5000,Adaptive Trend-Deriv-Var,3,316,316,0
+volt_5000,Isolation Forest,1,136,136,0
+volt_5000,Isolation Forest,3,137,137,0
+volt_5000,Local-Vol Corridor Consensus,1,165,165,0
+volt_5000,Local-Vol Corridor Consensus,3,173,173,0
+volt_5000,Median / MAD,1,293,293,0
+volt_5000,Median / MAD,3,575,575,0
+volt_5000,NMS,1,76,76,0
+volt_5000,NMS,3,74,74,0
+volt_5000,Quantile Thresholding,1,0,0,0
+volt_5000,Quantile Thresholding,3,11,11,0
+volt_5000,Robust Dyn-Dur,1,67,67,0
+volt_5000,Robust Dyn-Dur,3,68,68,0
