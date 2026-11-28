@@ -1,0 +1,62 @@
+{
+ "scenario_id": "step_p5__confirm__c1",
+ "key": "step_p5",
+ "family": "step",
+ "group": "G1",
+ "channel": "target",
+ "set": "confirm",
+ "client": 1,
+ "windows": [
+  6,
+  11,
+  16,
+  21
+ ],
+ "params": {
+  "amp": 5,
+  "onset": [
+   60,
+   300
+  ]
+ },
+ "family_id": 1,
+ "severity_id": 0,
+ "unit": "levels",
+ "source": "src/agv_fl_security/olena18/scenarios.py:generate F04/A02 (bias, re-scaled)",
+ "rng": "default_rng([30, 1, 0, <window>, 1])",
+ "n_effective_target": 1495,
+ "n_nominal_target": 1495,
+ "n_effective_voltage": 0,
+ "events": [
+  {
+   "start": 3226,
+   "end": 3600,
+   "sign": 1.0,
+   "amp": 5,
+   "window": 6
+  },
+  {
+   "start": 6096,
+   "end": 6600,
+   "sign": -1.0,
+   "amp": 5,
+   "window": 11
+  },
+  {
+   "start": 9296,
+   "end": 9600,
+   "sign": -1.0,
+   "amp": 5,
+   "window": 16
+  },
+  {
+   "start": 12287,
+   "end": 12600,
+   "sign": -1.0,
+   "amp": 5,
+   "window": 21
+  }
+ ],
+ "sha256": "746b9af48eebbba728404309865dca7394593700653eb7c15439ef90159b0056",
+ "rounding": "np.rint to integer, clip to [0,100]; NaN -> notebook ffill/bfill/fillna(0)"
+}

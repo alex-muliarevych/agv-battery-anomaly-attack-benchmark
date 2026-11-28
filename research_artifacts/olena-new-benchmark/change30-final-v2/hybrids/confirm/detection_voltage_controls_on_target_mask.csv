@@ -1,0 +1,17 @@
+key,method,client,n_flag_total,n_flag_clean_twin_window,flag_changed_vs_clean_twin,n_untouched
+volt_10000,CONS,1,190,190,0,2400
+volt_10000,CONS,3,214,214,0,2400
+volt_10000,H5T,1,41,41,0,2400
+volt_10000,H5T,3,11,11,0,2400
+volt_10000,LVC,1,0,0,0,2400
+volt_10000,LVC,3,0,0,0,2400
+volt_10000,QUANT,1,41,41,0,2400
+volt_10000,QUANT,3,11,11,0,2400
+volt_5000,CONS,1,190,190,0,2400
+volt_5000,CONS,3,214,214,0,2400
+volt_5000,H5T,1,41,41,0,2400
+volt_5000,H5T,3,11,11,0,2400
+volt_5000,LVC,1,0,0,0,2400
+volt_5000,LVC,3,0,0,0,2400
+volt_5000,QUANT,1,41,41,0,2400
+volt_5000,QUANT,3,11,11,0,2400

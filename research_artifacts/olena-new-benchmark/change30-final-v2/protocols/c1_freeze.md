@@ -3,7 +3,7 @@
 Inputs to this decision: `protocols/hybrid_freeze.json` (DEV screen: all 6 predeclared hybrids FAIL the frozen rule →
 both shortlists EMPTY → hybrid verdict NO-GO per `hybrid_predeclare.md`), reports 07 (V2 detectors), 12 (LVC, Track V),
 Gate A review `reviewer_reports/phase_a_review.md`. CONFIRM overlays: `protocols/confirm_freeze.json`
-(sha256 d1f4e045…8167; 32 scenarios, windows {6, 11, 16, 21}, clients 1 and 3, master seed 30) — untouched so far.
+(sha256 75c741b0…2aee; 32 scenarios, windows {6, 11, 16, 21}, clients 1 and 3, master seed 30) — untouched so far.
 
 ## Frozen candidates (Track T, target channel; no re-tuning after this point)
 | role | id | definition (frozen) |

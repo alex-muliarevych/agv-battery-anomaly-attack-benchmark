@@ -1,0 +1,17 @@
+key,variant,n_on_corrupted,sae_on_corrupted,sse_on_corrupted,sae_before_on_corrupted,sse_before_on_corrupted,n_on_untouched,sae_on_untouched,sse_on_untouched,n_changed,n_changed_on_corrupted,n_changed_but_uncorrupted,n_changed_outside_mask,n_damaging,n_damaging_on_corrupted,n_masked_after_cap,n_eff,n_jump_gt2_after,n_jump_gt2_clean,n_jump_gt2_corrupted,n_windows,rmse_on_corrupted,mae_on_corrupted,rmse_before_on_corrupted,mae_before_on_corrupted,rmse_on_untouched,mae_on_untouched,changed_but_uncorrupted_per_window,changed_per_window,label
+volt_10000,lvc_recon,0,0.0,0.0,0.0,0.0,4560,0.0,0.0,0,0,0,0,0,0,0,0,0,0,0,8,,,,,0.0,0.0,0.0,0.0,RETRO-WINDOW
+volt_10000,mask_h5t,0,0.0,0.0,0.0,0.0,4560,51.31495126023295,55.54829928909885,52,0,52,0,49,0,52,0,0,0,0,8,,,,,0.11037048781691024,0.011253278785138805,6.5,6.5,RETRO-WINDOW
+volt_10000,mask_lvc,0,0.0,0.0,0.0,0.0,4560,0.0,0.0,0,0,0,0,0,0,0,0,0,0,0,8,,,,,0.0,0.0,0.0,0.0,RETRO-WINDOW
+volt_10000,mask_quantile_thresholding,0,0.0,0.0,0.0,0.0,4560,51.31495126023295,55.54829928909885,52,0,52,0,49,0,52,0,0,0,0,8,,,,,0.11037048781691024,0.011253278785138805,6.5,6.5,RETRO-WINDOW
+volt_10000,native,0,0.0,0.0,0.0,0.0,4560,253.08236128165527,217.16723708862912,365,0,365,0,351,0,404,0,0,0,0,8,,,,,0.21823014021528644,0.0555005178249244,45.625,45.625,RETRO-WINDOW
+volt_10000,no_repair,0,0.0,0.0,0.0,0.0,4560,0.0,0.0,0,0,0,0,0,0,0,0,0,0,0,8,,,,,0.0,0.0,0.0,0.0,RETRO-WINDOW
+volt_10000,oracle_capped,0,0.0,0.0,0.0,0.0,4560,0.0,0.0,0,0,0,0,0,0,0,0,0,0,0,8,,,,,0.0,0.0,0.0,0.0,RETRO-WINDOW
+volt_10000,oracle_uncapped,0,0.0,0.0,0.0,0.0,4560,0.0,0.0,0,0,0,0,0,0,0,0,0,0,0,8,,,,,0.0,0.0,0.0,0.0,RETRO-WINDOW
+volt_5000,lvc_recon,0,0.0,0.0,0.0,0.0,4560,0.0,0.0,0,0,0,0,0,0,0,0,0,0,0,8,,,,,0.0,0.0,0.0,0.0,RETRO-WINDOW
+volt_5000,mask_h5t,0,0.0,0.0,0.0,0.0,4560,51.31495126023295,55.54829928909885,52,0,52,0,49,0,52,0,0,0,0,8,,,,,0.11037048781691024,0.011253278785138805,6.5,6.5,RETRO-WINDOW
+volt_5000,mask_lvc,0,0.0,0.0,0.0,0.0,4560,0.0,0.0,0,0,0,0,0,0,0,0,0,0,0,8,,,,,0.0,0.0,0.0,0.0,RETRO-WINDOW
+volt_5000,mask_quantile_thresholding,0,0.0,0.0,0.0,0.0,4560,51.31495126023295,55.54829928909885,52,0,52,0,49,0,52,0,0,0,0,8,,,,,0.11037048781691024,0.011253278785138805,6.5,6.5,RETRO-WINDOW
+volt_5000,native,0,0.0,0.0,0.0,0.0,4560,253.08236128165527,217.16723708862912,365,0,365,0,351,0,404,0,0,0,0,8,,,,,0.21823014021528644,0.0555005178249244,45.625,45.625,RETRO-WINDOW
+volt_5000,no_repair,0,0.0,0.0,0.0,0.0,4560,0.0,0.0,0,0,0,0,0,0,0,0,0,0,0,8,,,,,0.0,0.0,0.0,0.0,RETRO-WINDOW
+volt_5000,oracle_capped,0,0.0,0.0,0.0,0.0,4560,0.0,0.0,0,0,0,0,0,0,0,0,0,0,0,8,,,,,0.0,0.0,0.0,0.0,RETRO-WINDOW
+volt_5000,oracle_uncapped,0,0.0,0.0,0.0,0.0,4560,0.0,0.0,0,0,0,0,0,0,0,0,0,0,0,8,,,,,0.0,0.0,0.0,0.0,RETRO-WINDOW

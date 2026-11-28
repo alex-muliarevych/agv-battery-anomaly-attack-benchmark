@@ -1,0 +1,64 @@
+{
+ "scenario_id": "osc_a2p20__confirm__c1",
+ "key": "osc_a2p20",
+ "family": "osc",
+ "group": "G2",
+ "channel": "target",
+ "set": "confirm",
+ "client": 1,
+ "windows": [
+  6,
+  11,
+  16,
+  21
+ ],
+ "params": {
+  "amp": 2.0,
+  "period": 20,
+  "len": 300
+ },
+ "family_id": 6,
+ "severity_id": 0,
+ "unit": "levels",
+ "source": "src/agv_fl_security/rcr22/attacks.py:apply osc / src/agv_fl_security/rcr24/attacks.py:attack T1-T4",
+ "rng": "default_rng([30, 6, 0, <window>, 1])",
+ "n_effective_target": 1050,
+ "n_nominal_target": 1200,
+ "n_effective_voltage": 0,
+ "events": [
+  {
+   "start": 3153,
+   "end": 3453,
+   "phase": 5.041198671000806,
+   "period": 20,
+   "amp": 2.0,
+   "window": 6
+  },
+  {
+   "start": 6200,
+   "end": 6500,
+   "phase": 2.953917031840576,
+   "period": 20,
+   "amp": 2.0,
+   "window": 11
+  },
+  {
+   "start": 9041,
+   "end": 9341,
+   "phase": 0.6464725394094728,
+   "period": 20,
+   "amp": 2.0,
+   "window": 16
+  },
+  {
+   "start": 12243,
+   "end": 12543,
+   "phase": 3.4530593595190227,
+   "period": 20,
+   "amp": 2.0,
+   "window": 21
+  }
+ ],
+ "sha256": "725cac82df9134dd45b7b41c321507e684939343a5d965bf6908d218faee6171",
+ "rounding": "np.rint to integer, clip to [0,100]; NaN -> notebook ffill/bfill/fillna(0)"
+}

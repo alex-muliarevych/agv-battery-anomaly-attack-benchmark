@@ -12,6 +12,7 @@ research_artifacts/olena-new-benchmark/change30-final-v2/native_v2/
 research_artifacts/olena-new-benchmark/change30-final-v2/detection/*.npz
 research_artifacts/olena-new-benchmark/change30-final-v2/detection/*/
 research_artifacts/olena-new-benchmark/change31-quantile-lvc/stage_a/*.npz
+research_artifacts/olena-new-benchmark/change30-final-v2/hybrids/confirm/per_window_arrays/
 
 __pycache__/
 *.pyc

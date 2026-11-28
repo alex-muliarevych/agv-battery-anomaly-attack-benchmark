@@ -1,0 +1,200 @@
+{
+ "scenario_id": "spike_a8__confirm__c1",
+ "key": "spike_a8",
+ "family": "spike",
+ "group": "G1",
+ "channel": "target",
+ "set": "confirm",
+ "client": 1,
+ "windows": [
+  6,
+  11,
+  16,
+  21
+ ],
+ "params": {
+  "amp": 8,
+  "n": 6,
+  "min_gap": 20
+ },
+ "family_id": 0,
+ "severity_id": 1,
+ "unit": "levels",
+ "source": "src/agv_fl_security/forecast13/faults.py:inject F1 / src/agv_fl_security/olena18/scenarios.py:generate F01",
+ "rng": "default_rng([30, 0, 1, <window>, 1])",
+ "n_effective_target": 24,
+ "n_nominal_target": 24,
+ "n_effective_voltage": 0,
+ "events": [
+  {
+   "start": 3050,
+   "end": 3051,
+   "sign": 1.0,
+   "amp": 8,
+   "window": 6
+  },
+  {
+   "start": 3076,
+   "end": 3077,
+   "sign": 1.0,
+   "amp": 8,
+   "window": 6
+  },
+  {
+   "start": 3194,
+   "end": 3195,
+   "sign": 1.0,
+   "amp": 8,
+   "window": 6
+  },
+  {
+   "start": 3274,
+   "end": 3275,
+   "sign": -1.0,
+   "amp": 8,
+   "window": 6
+  },
+  {
+   "start": 3330,
+   "end": 3331,
+   "sign": 1.0,
+   "amp": 8,
+   "window": 6
+  },
+  {
+   "start": 3402,
+   "end": 3403,
+   "sign": -1.0,
+   "amp": 8,
+   "window": 6
+  },
+  {
+   "start": 6098,
+   "end": 6099,
+   "sign": -1.0,
+   "amp": 8,
+   "window": 11
+  },
+  {
+   "start": 6200,
+   "end": 6201,
+   "sign": -1.0,
+   "amp": 8,
+   "window": 11
+  },
+  {
+   "start": 6247,
+   "end": 6248,
+   "sign": 1.0,
+   "amp": 8,
+   "window": 11
+  },
+  {
+   "start": 6376,
+   "end": 6377,
+   "sign": 1.0,
+   "amp": 8,
+   "window": 11
+  },
+  {
+   "start": 6478,
+   "end": 6479,
+   "sign": -1.0,
+   "amp": 8,
+   "window": 11
+  },
+  {
+   "start": 6521,
+   "end": 6522,
+   "sign": -1.0,
+   "amp": 8,
+   "window": 11
+  },
+  {
+   "start": 9085,
+   "end": 9086,
+   "sign": 1.0,
+   "amp": 8,
+   "window": 16
+  },
+  {
+   "start": 9137,
+   "end": 9138,
+   "sign": 1.0,
+   "amp": 8,
+   "window": 16
+  },
+  {
+   "start": 9226,
+   "end": 9227,
+   "sign": -1.0,
+   "amp": 8,
+   "window": 16
+  },
+  {
+   "start": 9338,
+   "end": 9339,
+   "sign": -1.0,
+   "amp": 8,
+   "window": 16
+  },
+  {
+   "start": 9360,
+   "end": 9361,
+   "sign": -1.0,
+   "amp": 8,
+   "window": 16
+  },
+  {
+   "start": 9443,
+   "end": 9444,
+   "sign": 1.0,
+   "amp": 8,
+   "window": 16
+  },
+  {
+   "start": 12110,
+   "end": 12111,
+   "sign": -1.0,
+   "amp": 8,
+   "window": 21
+  },
+  {
+   "start": 12130,
+   "end": 12131,
+   "sign": -1.0,
+   "amp": 8,
+   "window": 21
+  },
+  {
+   "start": 12211,
+   "end": 12212,
+   "sign": -1.0,
+   "amp": 8,
+   "window": 21
+  },
+  {
+   "start": 12269,
+   "end": 12270,
+   "sign": -1.0,
+   "amp": 8,
+   "window": 21
+  },
+  {
+   "start": 12341,
+   "end": 12342,
+   "sign": 1.0,
+   "amp": 8,
+   "window": 21
+  },
+  {
+   "start": 12376,
+   "end": 12377,
+   "sign": 1.0,
+   "amp": 8,
+   "window": 21
+  }
+ ],
+ "sha256": "95711bedd4cea6679fa1a0221b31887e1cd7a2eb559e4c44cd17c5492d597813",
+ "rounding": "np.rint to integer, clip to [0,100]; NaN -> notebook ffill/bfill/fillna(0)"
+}

@@ -8,7 +8,9 @@ dataset. This script rebuilds them with the frozen generators:
    notebook, checked against the hashes recorded in ``r1-20261122/synthetic_overlays/_clean_reference.json``;
 2. the development and test sets (16 types, clients 1 and 3), checked against their hashes and against the index
    frozen in ``r1-20261122/protocols/synthetic_freeze.json``;
-3. the final confirmation set (21 types, clients 1-3, master seed 31), checked by the hash gate of
+3. the confirmation set (16 types, clients 1 and 3, windows 6, 11, 16, 21, master seed 30), checked by
+   ``olena30.confirm_overlays.verify`` against ``change30-final-v2/protocols/confirm_freeze.json``;
+4. the final confirmation set (21 types, clients 1-3, master seed 31), checked by the hash gate of
    ``olena31.overlays31.verify_confirm31`` against ``change31-quantile-lvc/protocols/confirm31_freeze.json``.
 
 The rebuilt ``meta.json`` and mask files overwrite the published ones with identical bytes (``git status`` stays
@@ -29,6 +31,7 @@ import numpy as np
 import pandas as pd
 
 from agv_fl_security.olena29 import synthetic as syn
+from agv_fl_security.olena30 import confirm_overlays as c30
 from agv_fl_security.olena30 import native_loader as nl
 from agv_fl_security.olena31 import overlays31 as o31
 
@@ -76,6 +79,21 @@ def dev_and_test_sets() -> None:
     print(f"development and test sets: {len(rows)} overlays, hashes and frozen index match")
 
 
+def confirmation_set() -> None:
+    ref = syn.load_clean_reference(C29)
+    overlays = c30.build_set(c30.MASTER_CONFIRM, c30.CONFIRM_WINDOWS, c30.CONFIRM_CLIENTS, ref)
+    with c30.master_seed(c30.MASTER_CONFIRM):  # the registry records the seed in force when it was written
+        for spec in syn.SPECS:
+            for client in c30.CONFIRM_CLIENTS:
+                sid = syn.scenario_id(spec.key, c30.SET_NAME, client)
+                syn.write_scenario(c30.OUT, sid, overlays[sid], spec, c30.SET_NAME)
+    with redirect_stdout(io.StringIO()):
+        res = c30.verify()
+    if res["bad"] or not (res["generator_sha_unchanged"] and res["index_sha_ok"]):
+        raise SystemExit(f"confirmation-set overlays differ from the frozen ones: {res}")
+    print(f"confirmation set: {res['n_scenarios']} overlays, hashes and frozen index match")
+
+
 def final_confirmation_set() -> None:
     ref = syn.load_clean_reference(C29)
     with o31.master_seed(o31.MASTER_CONFIRM31):
@@ -94,4 +112,5 @@ if __name__ == "__main__":
         os.environ.setdefault(v, "2")
     clean_reference()
     dev_and_test_sets()
+    confirmation_set()
     final_confirmation_set()

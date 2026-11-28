@@ -21,7 +21,7 @@ public inputs in about two minutes on a laptop CPU.
 | Run | Folder | Content |
 |---|---|---|
 | `r1-20261122` | `research_artifacts/olena-new-benchmark/r1-20261122/` | Generator of the anomaly and attack types and the frozen development and test placements (16 types, clients 1 and 3) |
-| `c30-r1-20261124` | `research_artifacts/olena-new-benchmark/change30-final-v2/` | Olena Pavliuk's notebook run unchanged; her eight detectors and the Voltage Cross-Check scored on 14 anomaly and attack types (test set); calibration and false alarms of the Voltage Cross-Check |
+| `c30-r1-20261124` | `research_artifacts/olena-new-benchmark/change30-final-v2/` | Olena Pavliuk's notebook run unchanged; her eight detectors and the Voltage Cross-Check scored on 14 anomaly and attack types (test set); calibration and false alarms of the Voltage Cross-Check; predeclared comparison of Quantile Thresholding and the Voltage Cross-Check on the confirmation set (windows 6, 11, 16, 21; master seed 30) |
 | `c31-r1-20261124` | `research_artifacts/olena-new-benchmark/change31-quantile-lvc/` | Final confirmation set (21 types including two combined attacks and five voltage channel faults; clients 1–3; windows 4, 9, 14, 19, 24; master seed 31), frozen before evaluation; detection and seven correction policies, including the Combined policy |
 
 The code is in `src/agv_fl_security/`: `olena29`, `olena30` and `olena31` are the packages of the three runs (named
@@ -34,7 +34,9 @@ the summary statistics of the forecasting stage in `change31-quantile-lvc/statis
 | Article | Evidence in this repository |
 |---|---|
 | Figure 1 (framework) | `article/figures/Fig1_framework.tex`, `.pdf` |
+| Section 2.1.1: model of normal signal behaviour (correlation, staircase, residual) | `article/normal_model_stats.py` → `article/generated/normal_model_stats.csv` |
 | Sections 2.1.1 and 3.4: level–voltage relation, calibration of the Voltage Cross-Check | `change30-final-v2/our_methods/lvc/calibration.csv`, `.json` (slopes, intercepts, residual SD per leave-one-session-out fit) |
+| Section 3.4: comparison declared before the confirmation set was evaluated | `change30-final-v2/protocols/c1_freeze.md` (declaration), `hybrids/confirm/hypotheses_ab.json`, `hypothesis_a_lvc_vs_quant.csv`, `hypothesis_b_quant_vs_lvc.csv`, per type in `hybrids/confirm/detection_by_family.csv` |
 | Section 3.4: no false alarm on 3 × 15,000 clean rows | `change30-final-v2/our_methods/lvc/natural_clean_summary.csv`, `dataset/natural_flags_clean_series.csv` |
 | Table 2 (correction policies) | `article/generated/tables/tab_correction_policies.tex` |
 | Table 3 (anomaly and attack types) | `dataset/anomaly_types.csv`, `dataset/placement_sets.csv`, registries below |
@@ -70,10 +72,11 @@ pip install -r requirements.txt
 scripts/reproduce.sh
 ```
 
-The script downloads the inputs, checks the frozen code, regenerates all 127 overlays, runs the notebook pipeline
-once (local training, seed 42) for the LSTM checkpoint, reruns the Voltage Cross-Check and the correction policies
-on the final confirmation set, rebuilds the article tables, figures and dataset, and reports any published file that
-differs from the rebuilt one. On the published state it reports none.
+The script downloads the inputs, checks the frozen code, regenerates all 159 overlays of the four placement sets,
+runs the notebook pipeline once (local training, seed 42) for the LSTM checkpoint, reruns the Voltage Cross-Check,
+the predeclared comparison on the confirmation set and the correction policies on the final confirmation set,
+recomputes the statistics of the normal-behaviour model, rebuilds the article tables, figures and dataset, and
+reports any published file that differs from the rebuilt one. On the published state it reports none.
 
 To recompute only the tables, figures and dataset from the published results, without downloading anything:
 
@@ -81,11 +84,25 @@ To recompute only the tables, figures and dataset from the published results, wi
 python article/build_tables_figures.py && python article/make_tables_tex.py && python article/export_dataset.py
 ```
 
-## Names
+## Names in the article and in the files
 
-The article's names and the internal codes of the result files are mapped in `article/naming.py`. The most frequent
-codes: `LVC` is the Voltage Cross-Check, `QUANT` Quantile Thresholding, `CONS` LVCC, `C31` the Combined policy,
-`LVCR` Voltage Cross-Check → voltage reconstruction, `VREC` voltage reconstruction of all rows.
+The tables, figures and `dataset/` use the names of the article. Result files and code keep the internal codes of
+the runs; `article/naming.py` maps all of them.
+
+| Article | Code and folder |
+|---|---|
+| Development set (windows 3, 8, 13, 18; clients 1 and 3) | `dev`; `r1-20261122/synthetic_overlays/*__dev__*` |
+| Test set (windows 5, 10, 15, 20, 23; clients 1 and 3) | `test`; `r1-20261122/synthetic_overlays/*__test__*` |
+| Confirmation set (windows 6, 11, 16, 21; clients 1 and 3) | `confirm`; registry `change30-final-v2/sensor_attacks/overlays_confirm/`, results `change30-final-v2/hybrids/confirm/` (the folder of the final candidates of that run) |
+| Final confirmation set (windows 4, 9, 14, 19, 24; clients 1–3) | `confirm31`; registry `change31-quantile-lvc/overlays_confirm31/` |
+| Anomaly and attack types (Table 3) | keys such as `spike_a3`, `step_p5`, `mixed_step_spike`, `volt_step_1150`; `article/naming.py` maps them to the labels of `dataset/anomaly_types.csv` |
+| Voltage Cross-Check | `LVC` (`olena30/lvc.py`) |
+| Quantile Thresholding, LVCC as detectors of a correction policy | `QUANT`, `CONS` |
+| Combined policy | `C31` (`olena31/routing.py`) |
+| Voltage Cross-Check → voltage reconstruction; voltage reconstruction of all rows | `LVCR`; `VREC` |
+| No correction; oracle | `RAW`; `ORACLE` |
+| Correction experiment on the final confirmation set | Stage A (`olena31/stage_a.py`, results `change31-quantile-lvc/stage_a/`) |
+| Statistics of the final confirmation set | Stage D (`olena31/stage_d.py`, results `change31-quantile-lvc/statistics/`) |
 
 ## Limits
 

@@ -1,0 +1,54 @@
+{
+ "scenario_id": "stuck_300__confirm__c1",
+ "key": "stuck_300",
+ "family": "stuck",
+ "group": "G1",
+ "channel": "target",
+ "set": "confirm",
+ "client": 1,
+ "windows": [
+  6,
+  11,
+  16,
+  21
+ ],
+ "params": {
+  "len": 300
+ },
+ "family_id": 2,
+ "severity_id": 1,
+ "unit": "samples(s)",
+ "source": "src/agv_fl_security/forecast13/faults.py:inject F2 / src/agv_fl_security/olena18/scenarios.py:generate F03",
+ "rng": "default_rng([30, 2, 1, <window>, 1])",
+ "n_effective_target": 529,
+ "n_nominal_target": 1200,
+ "n_effective_voltage": 0,
+ "events": [
+  {
+   "start": 3109,
+   "end": 3409,
+   "hold_value": 76.0,
+   "window": 6
+  },
+  {
+   "start": 6042,
+   "end": 6342,
+   "hold_value": 69.0,
+   "window": 11
+  },
+  {
+   "start": 9181,
+   "end": 9481,
+   "hold_value": 61.0,
+   "window": 16
+  },
+  {
+   "start": 12144,
+   "end": 12444,
+   "hold_value": 56.0,
+   "window": 21
+  }
+ ],
+ "sha256": "fea0863ef72f369eecba47b102ad25935c68a129d7b777451d711f3219fd4326",
+ "rounding": "np.rint to integer, clip to [0,100]; NaN -> notebook ffill/bfill/fillna(0)"
+}

@@ -1,0 +1,13 @@
+detector,scope,n_flags,n_rows,flags_per_1000_rows
+QUANT,full_series_3clients,533,45000,11.844444444444445
+QUANT,full_series_c1,110,15000,7.333333333333333
+QUANT,full_series_c3,193,15000,12.866666666666667
+QUANT,confirm_windows_c1c3,52,4800,10.833333333333334
+CONS,full_series_3clients,3866,45000,85.91111111111111
+CONS,full_series_c1,1226,15000,81.73333333333333
+CONS,full_series_c3,1233,15000,82.2
+CONS,confirm_windows_c1c3,404,4800,84.16666666666667
+LVC,full_series_3clients,0,45000,0.0
+LVC,full_series_c1,0,15000,0.0
+LVC,full_series_c3,0,15000,0.0
+LVC,confirm_windows_c1c3,0,4800,0.0

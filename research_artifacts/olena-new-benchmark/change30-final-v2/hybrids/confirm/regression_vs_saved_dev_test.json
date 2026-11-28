@@ -1,0 +1,14 @@
+{
+ "cells_compared": 3596,
+ "mismatches": [],
+ "scenarios": [
+  "test:spike_a8__test__c1",
+  "test:drift_p4__test__c3",
+  "test:dropout_0__test__c1",
+  "test:step_p5__test__c1",
+  "dev:offset_p2__dev__c1",
+  "dev:spike_a3__dev__c3",
+  "dev:step_p5__dev__c3"
+ ],
+ "all_equal": true
+}

@@ -1,0 +1,4 @@
+client,rows,pearson_level_voltage,share_equal_consecutive,longest_constant_run,share_residual_zero,sd_unrounded_residual,slope_levels_per_mv,intercept
+1,15000,0.999527,0.912061,122,0.999133,0.288251,0.00436491,-132.661
+2,15000,0.999786,0.880059,112,0.993467,0.293093,0.00436646,-132.729
+3,15000,0.999563,0.895993,164,0.984933,0.287479,0.00436945,-132.868

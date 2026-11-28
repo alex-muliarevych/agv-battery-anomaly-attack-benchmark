@@ -1,0 +1,44 @@
+{
+ "a": {
+  "statement": "LVC event-recall lift > QUANT on step_p5, offset_p2, drift_p4, and LVC natural flags <= QUANT",
+  "per_family_all_positive": true,
+  "pooled": {
+   "diff_lift_LVC_minus_QUANT": 1.0416666666666667,
+   "ci_lo": 0.9583333333333334,
+   "ci_hi": 1.125,
+   "n_cells": 8,
+   "n_true_events": 24
+  },
+  "pooled_ci_lower_gt_0": true,
+  "natural_flags_lvc_le_quant": {
+   "full_series_3clients": true,
+   "confirm_windows_c1c3": true
+  },
+  "natural_flags_per_1000": {
+   "QUANT|full_series_3clients": 11.844444444444445,
+   "QUANT|confirm_windows_c1c3": 10.833333333333334,
+   "LVC|full_series_3clients": 0.0,
+   "LVC|confirm_windows_c1c3": 0.0
+  },
+  "verdict": "SUPPORTED"
+ },
+ "b": {
+  "statement": "QUANT event-recall lift > LVC on spike_a3, spike_a8, dropout_0",
+  "per_family_all_positive": true,
+  "pooled": {
+   "diff_lift_QUANT_minus_LVC": 0.8916666666666667,
+   "ci_lo": 0.8666666666666667,
+   "ci_hi": 0.9166666666666666,
+   "n_cells": 8,
+   "n_true_events": 120
+  },
+  "pooled_ci_lower_gt_0": true,
+  "verdict": "SUPPORTED"
+ },
+ "zero_effective_placements_undefined": {
+  "stuck_60__confirm__c1": 1,
+  "missing_30__confirm__c1": 2,
+  "missing_30__confirm__c3": 1
+ },
+ "ci_method": "stats_blocks.block_boot_ci (A30-1): circular moving block (L=3) over the 4 CONFIRM windows per client (clients 1, 3 = strata), 2000 draws, rng 30030; ratio mode = event-weighted pooled difference in event-recall lift; no seed dimension (constant seed column)"
+}
