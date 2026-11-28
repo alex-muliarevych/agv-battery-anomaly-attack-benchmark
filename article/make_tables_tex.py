@@ -122,9 +122,9 @@ s += float_close()
 ct = pd.read_csv(GEN / "attack_detection_confirm_by_category.csv")
 sel = ["Quantile Thresholding", "LVCC", CROSS_CHECK, UNION]
 cats5 = list(CATEGORY)
-s = float_open("Detection on the final confirmation set (fresh placements in windows 4, 9, 14, 19 and 24 of all three "
-               "clients, frozen before evaluation), including the combined anomalies. The flag union flags a row when "
-               "Quantile Thresholding or the Voltage Cross-Check flags it.", "tab:attack_confirm",
+s = float_open("Detection on the final confirmation set (windows 4, 9, 14, 19 and 24 of all three clients), including "
+               "the combined anomalies. The flag union flags a row when Quantile Thresholding or the Voltage Cross-Check "
+               "flags it.", "tab:attack_confirm",
                f"{RAGGED}p{{0.17\\textwidth}}{RAGGED}p{{0.27\\textwidth}}CCCC", size="footnotesize", pos="H")
 s += ("\\textbf{Category} & \\textbf{Method} & \\textbf{F1} & \\textbf{Event F1} & \\textbf{Event lift} & "
       "\\textbf{Neg-FPR}\\\\\n\\midrule\n")
@@ -164,23 +164,23 @@ groups = [(c, CATEGORY[c]) for c in CATEGORY] + [
     ("Voltage channel fault (battery level not attacked)",
      ["volt_5000", "volt_10000", "volt_step_1150", "volt_offset_460", "volt_drift_920"])]
 s = float_open("Correction error: mean absolute error of the corrected battery level against the clean level on the "
-               "corrupted rows (battery-level units; final confirmation set, 15 placements per type). For voltage "
-               "channel faults, the error is measured on the rows with a corrupted voltage, where the battery level "
-               "itself is correct. The last row gives the number of rows that each policy changes per 1000 rows of the "
-               "clean series.", "tab:correction_mae",
+               "corrupted rows, in battery levels (final confirmation set, 15 placements per type; rules separate the "
+               "categories of Table~\\ref{tab:attack_families}). For voltage channel faults, the error is measured on "
+               "the rows with a corrupted voltage, where the battery level is correct. Bold: lowest error of the four "
+               "detector-based policies; voltage reconstruction of all rows and the oracle are references.",
+               "tab:correction_mae",
                f"{RAGGED}p{{0.2\\linewidth}}" + "".join(f"{RAGGED}X" for _ in pols), size="footnotesize", wide=True,
                pos="H")
-s += "\\textbf{Anomaly type} & " + " & ".join(f"\\textbf{{{POLICY_TEX[p]}}}" for p in pols) + "\\\\\n\\midrule\n"
-for gname, keys in groups:
-    s += f"\\multicolumn{{{len(pols) + 1}}}{{l}}{{\\textit{{{gname}}}}}\\\\\n"
+head = {**POLICY_TEX, "C31": "Combined policy", "ORACLE": "Oracle $\\to$ interpolation repair"}  # full names in Table 2
+s += "\\textbf{Anomaly type} & " + " & ".join(f"\\textbf{{{head[p]}}}" for p in pols) + "\\\\\n\\midrule\n"
+for _, keys in groups:  # categories named in the caption; rules separate them (keeps Tables A2 and A3 on one page)
     for k in keys:
         r = rp.loc[k, pols]
         bmin = r[detector_based].min()
         s += f"{FAMILY_TEX[k]} & " + " & ".join(
             bold_if(f(r[p], 2), p in detector_based and r[p] == bmin) for p in pols) + "\\\\\n"
     s += "\\midrule\n"
-s += "Rows changed per 1000 clean rows & " + " & ".join(f(cl.loc[p, "rows_changed_per_1000"], 1) for p in pols) + "\\\\\n"
-s += float_close("Bold: lowest error among the four detector-based policies. Voltage reconstruction of all rows uses no "
-                 "detector, and the oracle uses the ground truth; both serve as references.", wide=True)
+s += "Changed per 1000 clean rows & " + " & ".join(f(cl.loc[p, "rows_changed_per_1000"], 1) for p in pols) + "\\\\\n"
+s += float_close(wide=True)
 (TEX / "tab_correction_mae.tex").write_text(s)
 print("written", sorted(p.name for p in TEX.iterdir()))
