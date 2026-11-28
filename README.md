@@ -1,8 +1,8 @@
 # AGV battery anomaly and attack benchmark
 
 Code, event registries and results behind the anomaly and attack analysis of the article
-*Adaptive Consensus-Based Outlier Detection and Data Recovery for Federated Battery Monitoring in AGV Fleets under
-Four Attack Scenarios* by Olena Pavliuk and Oleksandr Muliarevych (MDPI *Applied Sciences*, 2026). Every number,
+*Outlier Detection and Voltage-Based Data Recovery for Automated Guided Vehicle Battery Telemetry under Sensor
+Faults and Cyberattacks* by Olena Pavliuk and Oleksandr Muliarevych (MDPI *Applied Sciences*, 2026). Every number,
 table and figure of that analysis can be recomputed from this repository, and the whole chain can be rerun from the
 public inputs in about two minutes on a laptop CPU.
 

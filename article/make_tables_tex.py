@@ -124,7 +124,7 @@ sel = ["Quantile Thresholding", "LVCC", CROSS_CHECK, UNION]
 cats5 = list(CATEGORY)
 s = float_open("Detection on the final confirmation set (fresh placements in windows 4, 9, 14, 19 and 24 of all three "
                "clients, frozen before evaluation), including the combined anomalies. The flag union flags a row when "
-               "either detector flags it.", "tab:attack_confirm",
+               "Quantile Thresholding or the Voltage Cross-Check flags it.", "tab:attack_confirm",
                f"{RAGGED}p{{0.17\\textwidth}}{RAGGED}p{{0.27\\textwidth}}CCCC", size="footnotesize", pos="H")
 s += ("\\textbf{Category} & \\textbf{Method} & \\textbf{F1} & \\textbf{Event F1} & \\textbf{Event lift} & "
       "\\textbf{Neg-FPR}\\\\\n\\midrule\n")
@@ -133,7 +133,8 @@ for c in cats5:
     bf = g.f1.max()
     for i, (name, r) in enumerate(g.iterrows()):
         first = f"\\multirow{{{len(sel)}}}{{=}}{{{CAT_TEX[c]}}}" if i == 0 else ""
-        s += (f"{first} & {name} & {bold_if(f(r.f1), r.f1 == bf)} & {f(r.event_f1)} & {r.event_lift:+.3f} & "
+        label = "Flag union" if name == UNION else name  # defined in the caption; one line instead of three
+        s += (f"{first} & {label} & {bold_if(f(r.f1), r.f1 == bf)} & {f(r.event_f1)} & {r.event_lift:+.3f} & "
               f"{f(r.neg_fpr)}\\\\\n")
     if c != cats5[-1]:
         s += "\\midrule\n"

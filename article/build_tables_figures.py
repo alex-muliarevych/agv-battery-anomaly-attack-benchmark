@@ -125,21 +125,18 @@ sub = macro.sort_values("f1", ascending=True)
 fig, (ax1, ax2) = plt.subplots(1, 2, figsize=(15, 5.6), sharey=True)
 y = np.arange(len(sub))
 colors = [COLOR[m] for m in sub.index]
-ax1.barh(y, sub.f1, color=colors, alpha=0.88)
+ax1.barh(y, sub.f1, color=colors)
 ax1.set_yticks(y)
 ax1.set_yticklabels(sub.index, fontsize=9)
-for lab in ax1.get_yticklabels():
-    if lab.get_text() == CROSS_CHECK:
-        lab.set_color(COLOR[CROSS_CHECK])
-ax1.set_xlabel("Mean Point-Level F1 over 14 Anomaly and Attack Types (Test Set)")
-ax1.set_title("Detector Effectiveness under the Extended Benchmark")
+ax1.set_xlabel("Mean point-wise F1 over 14 anomaly and attack types (test set)")
+ax1.set_title("Point-wise F1 under the extended benchmark")
 ax1.grid(True, axis="x", linestyle="--", alpha=0.35)
 for yi, v, lift in zip(y, sub.f1, sub.event_lift):
     ax1.text(v + 0.005, yi, f"{v:.3f}  (event lift {lift:+.2f})", va="center", fontsize=8)
 ax1.set_xlim(0, max(sub.f1) * 1.45)
-ax2.barh(y, sub.neg_fpr, color=colors, alpha=0.72)
-ax2.set_xlabel("Mean False Positive Rate on Clean Twin Windows (Lower = Better)")
-ax2.set_title("Negative Control False Positive Rate (Neg-FPR)")
+ax2.barh(y, sub.neg_fpr, color=colors)
+ax2.set_xlabel("Mean Neg-FPR on the clean twin windows (lower is better)")
+ax2.set_title("Negative-control false-positive rate (Neg-FPR)")
 ax2.grid(True, axis="x", linestyle="--", alpha=0.35)
 for yi, v, sp in zip(y, sub.neg_fpr, sub.stream_pct):
     ax2.text(v + 0.002, yi, f"{v:.3f}  (stream {sp:.2f} %)", va="center", fontsize=8)
@@ -162,17 +159,14 @@ for i in range(mat.shape[0]):
     for j in range(mat.shape[1]):
         v = mat.values[i, j]
         ax.text(j, i, f"{v:.2f}", ha="center", va="center", fontsize=7.5, color="white" if v > 0.6 else "black")
-for lab in ax.get_yticklabels():
-    if lab.get_text() == CROSS_CHECK:
-        lab.set_color(COLOR[CROSS_CHECK])
 x0 = 0
 for c in CATS4:
     n = len(CATEGORY[c])
     ax.axvline(x0 - 0.5, color="black", linewidth=1.0)
     ax.text(x0 + n / 2 - 0.5, -0.8, c, ha="center", va="bottom", fontsize=9)
     x0 += n
-ax.set_title("Point-Level F1 per Anomaly and Attack Type (Test Set, Clients 1 and 3, 10 Placements per Type)", pad=22)
-fig.colorbar(im, ax=ax, fraction=0.025, pad=0.01, label="Point F1")
+ax.set_title("Point-wise F1 per anomaly and attack type (test set, clients 1 and 3, 10 placements per type)", pad=22)
+fig.colorbar(im, ax=ax, fraction=0.025, pad=0.01, label="Point-wise F1")
 plt.tight_layout()
 fig.savefig(FIG / "attack_family_f1_heatmap.png", dpi=150)
 plt.close(fig)

@@ -20,7 +20,7 @@ keywords:
   - data recovery
 preferred-citation:
   type: article
-  title: "Adaptive Consensus-Based Outlier Detection and Data Recovery for Federated Battery Monitoring in AGV Fleets under Four Attack Scenarios"
+  title: "Outlier Detection and Voltage-Based Data Recovery for Automated Guided Vehicle Battery Telemetry under Sensor Faults and Cyberattacks"
   authors:
     - family-names: Pavliuk
       given-names: Olena

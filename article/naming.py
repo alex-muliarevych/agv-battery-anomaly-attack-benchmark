@@ -58,11 +58,10 @@ CATEGORY = {
 }
 SINGLE14 = [f for c, fs in CATEGORY.items() if c != "Combined" for f in fs]
 
-# Colours of Olena's benchmark figure (slategray / steelblue / seagreen); ours in red
-COLOR = {
-    "Quantile Thresholding": "slategray", "Median/MAD": "steelblue", "AR": "slategray", "LVCC": "seagreen",
-    "Isolation Forest": "steelblue", "Robust Dyn-Dur": "steelblue", "NMS": "steelblue", "Adaptive TDV": "slategray",
-    CROSS_CHECK: "#c0392b",
-}
+# One colour for the single-channel detectors; the Voltage Cross-Check in the red of the voltage-based policies
+DETECTOR_COLOR = "#2a78d6"
+COLOR = {m: DETECTOR_COLOR for m in ("Quantile Thresholding", "Median/MAD", "AR", "LVCC", "Isolation Forest",
+                                     "Robust Dyn-Dur", "NMS", "Adaptive TDV")}
+COLOR[CROSS_CHECK] = "#c0392b"
 POLICY_COLOR = {"RAW": "lightgray", "CONS": "seagreen", "QUANT": "slategray", "LVCR": "#f1948a", "C31": "#c0392b",
                 "VREC": "#7b241c", "ORACLE": "#d4ac0d"}
