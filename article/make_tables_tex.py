@@ -53,7 +53,7 @@ POLICY_ROWS = [
     ("RAW", "--", "--", "Reference (damage left by the anomaly)"),
     ("CONS", "LVCC", "Interpolation repair", "Correction stage of the pipeline as published"),
     ("QUANT", "Quantile Thresholding", "Interpolation repair",
-     "Strongest detector of Table~\\ref{tab:detector_performance}"),
+     "Strongest detector of the controlled validation (Section~\\ref{subsec:detector_comparison})"),
     ("LVCR", CROSS_CHECK, "Voltage reconstruction", "Voltage Cross-Check alone"),
     ("C31", "Quantile Thresholding and " + CROSS_CHECK,
      "Quantile Thresholding flags: interpolation repair; " + CROSS_CHECK + " flags: voltage reconstruction",
