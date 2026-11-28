@@ -25,9 +25,11 @@ def bold_if(s, cond):
     return f"\\textbf{{{s}}}" if cond else s
 
 
-def float_open(caption, label, colspec, size="small", wide=False):
+def float_open(caption, label, colspec, size="small", wide=False, pos="!htb"):
+    """Tables of the main text float (here, top or bottom); those of the appendix use pos="H" so that they stay
+    before the references."""
     pad = "\\setlength{\\tabcolsep}{4pt}\n" if size == "footnotesize" else ""
-    s = "\\begin{table}[H]\n"
+    s = f"\\begin{{table}}[{pos}]\n"
     if wide:
         s += "\\begin{adjustwidth}{-\\extralength}{0cm}\n"
     return (s + f"\\caption{{{caption}}}\\label{{{label}}}\n\\centering\n\\{size}\n{pad}"
@@ -101,7 +103,7 @@ CAT_TEX = {"Short-term": "Short-term (spikes, dropouts)",
            "Combined": "Combined (step + spike, drift + dropout)"}
 s = float_open("Detector results per anomaly category (test set; unweighted mean over the types of each category, "
                "Table~\\ref{tab:attack_families}).", "tab:attack_by_type",
-               f"{RAGGED}p{{0.17\\textwidth}}{RAGGED}p{{0.2\\textwidth}}CCCCC", size="footnotesize")
+               f"{RAGGED}p{{0.17\\textwidth}}{RAGGED}p{{0.2\\textwidth}}CCCCC", size="footnotesize", pos="H")
 s += ("\\textbf{Category} & \\textbf{Method} & \\textbf{Precision} & \\textbf{Recall} & \\textbf{F1} & "
       "\\textbf{Event F1} & \\textbf{Event lift}\\\\\n\\midrule\n")
 for c in CATS4:
@@ -123,7 +125,7 @@ cats5 = list(CATEGORY)
 s = float_open("Detection on the final confirmation set (fresh placements in windows 4, 9, 14, 19 and 24 of all three "
                "clients, frozen before evaluation), including the combined anomalies. The flag union flags a row when "
                "either detector flags it.", "tab:attack_confirm",
-               f"{RAGGED}p{{0.17\\textwidth}}{RAGGED}p{{0.27\\textwidth}}CCCC", size="footnotesize")
+               f"{RAGGED}p{{0.17\\textwidth}}{RAGGED}p{{0.27\\textwidth}}CCCC", size="footnotesize", pos="H")
 s += ("\\textbf{Category} & \\textbf{Method} & \\textbf{F1} & \\textbf{Event F1} & \\textbf{Event lift} & "
       "\\textbf{Neg-FPR}\\\\\n\\midrule\n")
 for c in cats5:
@@ -165,7 +167,8 @@ s = float_open("Correction error: mean absolute error of the corrected battery l
                "channel faults, the error is measured on the rows with a corrupted voltage, where the battery level "
                "itself is correct. The last row gives the number of rows that each policy changes per 1000 rows of the "
                "clean series.", "tab:correction_mae",
-               f"{RAGGED}p{{0.2\\linewidth}}" + "".join(f"{RAGGED}X" for _ in pols), size="footnotesize", wide=True)
+               f"{RAGGED}p{{0.2\\linewidth}}" + "".join(f"{RAGGED}X" for _ in pols), size="footnotesize", wide=True,
+               pos="H")
 s += "\\textbf{Anomaly type} & " + " & ".join(f"\\textbf{{{POLICY_TEX[p]}}}" for p in pols) + "\\\\\n\\midrule\n"
 for gname, keys in groups:
     s += f"\\multicolumn{{{len(pols) + 1}}}{{l}}{{\\textit{{{gname}}}}}\\\\\n"
