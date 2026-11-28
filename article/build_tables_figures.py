@@ -27,8 +27,8 @@ from naming import (CATEGORY, COLOR, CROSS_CHECK, DETECTOR, FAMILY, POLICY, POLI
                     SINGLE14)
 
 REPO = Path(__file__).resolve().parents[1]
-REPLICATION = REPO / "research_artifacts/olena-new-benchmark/change30-final-v2"
-EXTENDED = REPO / "research_artifacts/olena-new-benchmark/change31-quantile-lvc"
+REPLICATION = REPO / "results/2-detection"
+EXTENDED = REPO / "results/3-correction"
 OUT = Path(__file__).resolve().parent
 GEN, FIG = OUT / "generated", OUT / "figures"
 for d in (GEN, FIG):

@@ -104,7 +104,7 @@ _STORE = {"obj": None}
 
 
 def store(root=None):
-    from ..article_a.olena import OlenaStore
+    from ..article_a.notebook_chain import OlenaStore
     if _STORE["obj"] is None:
         root = root or os.environ.get("C25_OLENA_STORE") or Path(__file__).resolve().parents[3] / ".c25cache" / "olena"
         _STORE["obj"] = OlenaStore(Path(root))

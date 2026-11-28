@@ -2,7 +2,7 @@
 
 Per session (client): Pearson correlation of level and voltage, share of consecutive equal samples, longest constant
 run, and the residual e_t = y_t - rint(a v_t + b) of the model with the leave-one-session-out calibration of the
-Voltage Cross-Check (change30-final-v2/our_methods/lvc/calibration.csv). The clean series are rebuilt by
+Voltage Cross-Check (2-detection/our_methods/lvc/calibration.csv). The clean series are rebuilt by
 scripts/regenerate_overlays.py from the public dataset.
 
 Run after scripts/regenerate_overlays.py:  python article/normal_model_stats.py
@@ -15,8 +15,8 @@ import numpy as np
 import pandas as pd
 
 REPO = Path(__file__).resolve().parents[1]
-CLEAN = REPO / "research_artifacts/olena-new-benchmark/r1-20261122/synthetic_overlays/_clean_reference.npz"
-CAL = REPO / "research_artifacts/olena-new-benchmark/change30-final-v2/our_methods/lvc/calibration.csv"
+CLEAN = REPO / "results/1-injection/synthetic_overlays/_clean_reference.npz"
+CAL = REPO / "results/2-detection/our_methods/lvc/calibration.csv"
 OUT = Path(__file__).resolve().parent / "generated" / "normal_model_stats.csv"
 LOW_VOLTAGE_MV = 38000  # end of the discharge in client 2, excluded from the calibration
 

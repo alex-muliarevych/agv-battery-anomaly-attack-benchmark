@@ -1,0 +1,50 @@
+{
+ "scenario_id": "missing_30__confirm__c3",
+ "key": "missing_30",
+ "family": "missing",
+ "group": "G1",
+ "channel": "target",
+ "set": "confirm",
+ "client": 3,
+ "windows": [
+  6,
+  11,
+  16,
+  21
+ ],
+ "params": {
+  "len": 30
+ },
+ "family_id": 4,
+ "severity_id": 0,
+ "unit": "samples(s)",
+ "source": "src/agv_fl_security/forecast13/faults.py:inject F3 / src/agv_fl_security/prior_benchmark/scenarios.py:generate F02 (NaN)",
+ "rng": "default_rng([30, 4, 0, <window>, 3])",
+ "n_effective_target": 36,
+ "n_nominal_target": 120,
+ "n_effective_voltage": 0,
+ "events": [
+  {
+   "start": 3095,
+   "end": 3125,
+   "window": 6
+  },
+  {
+   "start": 6312,
+   "end": 6342,
+   "window": 11
+  },
+  {
+   "start": 9311,
+   "end": 9341,
+   "window": 16
+  },
+  {
+   "start": 12334,
+   "end": 12364,
+   "window": 21
+  }
+ ],
+ "sha256": "8fdbe49444976788a4215f81fdf2033e517c03cdcbe808fc8790eee562bd9b13",
+ "rounding": "np.rint to integer, clip to [0,100]; NaN -> notebook ffill/bfill/fillna(0)"
+}

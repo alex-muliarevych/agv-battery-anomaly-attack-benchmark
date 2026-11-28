@@ -21,7 +21,7 @@ GATE_RESIDUAL_ROWS = 30                       # rcr22.protocol.CS_WIN_ROWS: trai
 # ---------------------------------------------------------------------------------------------- scenario sets (all re-use frozen definitions)
 EVAL3_SEEDS = (3200, 3201, 3202, 3203, 3204)  # Change 24 Phase 3 EVAL seeds: the frozen attacks are RE-RUN, not re-selected (nothing is searched)
 SETS_REUSED = ("CLEAN", "ADAPT69", "GRID175", "FIXED6", "HONEST9")   # CLEAN null; 69 frozen attacks; Phase-1 175-grid; S1-S6; HI1-6 + H1-3 (+ null)
-# NEW set C18F: Change 18's generator (olena18.scenarios.generate, UNMODIFIED) applied to the V channel of each forecasting session through a pre-declared
+# NEW set C18F: Change 18's generator (prior_benchmark.scenarios.generate, UNMODIFIED) applied to the V channel of each forecasting session through a pre-declared
 # adapter: the generator assumes the Change-18 dev envelope [40000, 50000] mV, but the sessions leave it at the end of discharge (33.2-49.3 / 30.6-48.2 / 30.4-49.1 V),
 # so on the full session it raises AssertionError for every envelope-bound family. Adapter: generate() is called on the longest prefix s.v[:k] with every value inside
 # the envelope (k = first row outside it: 18030 / 13443 / 16913 rows = 88.1 / 83.0 / 86.1 % of the sessions) and the untouched suffix is appended. Modifications are

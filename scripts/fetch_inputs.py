@@ -24,12 +24,12 @@ from pathlib import Path
 
 REPO = Path(__file__).resolve().parents[1]
 DATA_DIR = REPO / "data" / "My_Datasets_3client"
-SNAPSHOT_DIR = REPO / "research_artifacts/olena-new-benchmark/change30-final-v2/native_notebook_snapshot"
+SNAPSHOT_DIR = REPO / "results/2-detection/native_notebook_snapshot"
 
 DATA_COMMIT = "1f43e2bb367997a342178667b77eaeff94bf4e85"      # opavliuk1980/IEEE-BigData-2026
 NOTEBOOK_COMMIT = "e671296d3a78db1bda3ae444fc931886199ef29c"  # opavliuk1980/Anomaly_select
 
-# The same hashes are checked by agv_fl_security.olena29.native_loader and agv_fl_security.olena30.native_loader.
+# The same hashes are checked by agv_fl_security.injection.native_loader and agv_fl_security.detection.native_loader.
 DATA = {
     "out_client1.csv": "6d9264f21096a0b69fc412813c249d2f6bb7c86154e067afef21bc029e5c3a09",
     "out_client2.csv": "a05cf6c432f7fc4b5d15b07e438d59e0108fd80813e0d4a80451a6fd6e221f4e",

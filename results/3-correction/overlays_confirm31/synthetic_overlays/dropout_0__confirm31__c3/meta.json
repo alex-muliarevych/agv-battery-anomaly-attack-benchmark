@@ -1,0 +1,113 @@
+{
+ "scenario_id": "dropout_0__confirm31__c3",
+ "key": "dropout_0",
+ "family": "dropout",
+ "group": "G1",
+ "channel": "target",
+ "set": "confirm31",
+ "client": 3,
+ "windows": [
+  4,
+  9,
+  14,
+  19,
+  24
+ ],
+ "params": {
+  "runs": 3,
+  "len": [
+   3,
+   10
+  ],
+  "min_gap": 30
+ },
+ "family_id": 3,
+ "severity_id": 0,
+ "unit": "samples(s)",
+ "source": "src/agv_fl_security/rcr24/attacks.py:attack (dropout = value 0 / zero-fill)",
+ "rng": "default_rng([31, 3, 0, <window>, 3])",
+ "n_effective_target": 92,
+ "n_nominal_target": 92,
+ "n_effective_voltage": 0,
+ "events": [
+  {
+   "start": 1895,
+   "end": 1902,
+   "window": 4
+  },
+  {
+   "start": 1991,
+   "end": 1995,
+   "window": 4
+  },
+  {
+   "start": 2293,
+   "end": 2297,
+   "window": 4
+  },
+  {
+   "start": 4989,
+   "end": 4999,
+   "window": 9
+  },
+  {
+   "start": 5207,
+   "end": 5210,
+   "window": 9
+  },
+  {
+   "start": 5301,
+   "end": 5306,
+   "window": 9
+  },
+  {
+   "start": 7940,
+   "end": 7947,
+   "window": 14
+  },
+  {
+   "start": 7985,
+   "end": 7988,
+   "window": 14
+  },
+  {
+   "start": 8210,
+   "end": 8217,
+   "window": 14
+  },
+  {
+   "start": 10999,
+   "end": 11005,
+   "window": 19
+  },
+  {
+   "start": 11111,
+   "end": 11120,
+   "window": 19
+  },
+  {
+   "start": 11319,
+   "end": 11329,
+   "window": 19
+  },
+  {
+   "start": 13964,
+   "end": 13968,
+   "window": 24
+  },
+  {
+   "start": 14113,
+   "end": 14122,
+   "window": 24
+  },
+  {
+   "start": 14280,
+   "end": 14284,
+   "window": 24
+  }
+ ],
+ "sha256": "8332f0180773a928c086d6cd898d90d924128515bd5180030d6ec1f4d308ed1a",
+ "rounding": "np.rint to integer, clip to [0,100]; NaN -> notebook ffill/bfill/fillna(0)",
+ "master_seed": 31,
+ "generator": "correction/overlays31.py + injection/synthetic.py"
+}

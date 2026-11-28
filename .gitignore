@@ -1,18 +1,18 @@
 # Inputs downloaded by scripts/fetch_inputs.py: Olena Pavliuk's dataset and notebook, published in her repositories
 data/
-research_artifacts/olena-new-benchmark/change30-final-v2/native_notebook_snapshot/
+results/2-detection/native_notebook_snapshot/
 
 # Regenerated series (they contain the dataset): scripts/regenerate_overlays.py and the experiment code
-research_artifacts/**/overlay.npz
-research_artifacts/**/_clean_reference.npz
-research_artifacts/**/_loader_scratch/
-research_artifacts/**/pointwise/
+results/**/overlay.npz
+results/**/_clean_reference.npz
+results/**/_loader_scratch/
+results/**/pointwise/
 # Runs of the notebook pipeline (model checkpoints, predictions) and detector replays made from them
-research_artifacts/olena-new-benchmark/change30-final-v2/native_v2/
-research_artifacts/olena-new-benchmark/change30-final-v2/detection/*.npz
-research_artifacts/olena-new-benchmark/change30-final-v2/detection/*/
-research_artifacts/olena-new-benchmark/change31-quantile-lvc/stage_a/*.npz
-research_artifacts/olena-new-benchmark/change30-final-v2/hybrids/confirm/per_window_arrays/
+results/2-detection/native_v2/
+results/2-detection/detection/*.npz
+results/2-detection/detection/*/
+results/3-correction/stage_a/*.npz
+results/2-detection/hybrids/confirm/per_window_arrays/
 
 __pycache__/
 *.pyc

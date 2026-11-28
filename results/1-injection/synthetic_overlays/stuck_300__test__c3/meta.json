@@ -1,0 +1,61 @@
+{
+ "scenario_id": "stuck_300__test__c3",
+ "key": "stuck_300",
+ "family": "stuck",
+ "group": "G1",
+ "channel": "target",
+ "set": "test",
+ "client": 3,
+ "windows": [
+  5,
+  10,
+  15,
+  20,
+  23
+ ],
+ "params": {
+  "len": 300
+ },
+ "family_id": 2,
+ "severity_id": 1,
+ "unit": "samples(s)",
+ "source": "src/agv_fl_security/forecast13/faults.py:inject F2 / src/agv_fl_security/prior_benchmark/scenarios.py:generate F03",
+ "rng": "default_rng([29, 2, 1, <window>, 3])",
+ "n_effective_target": 929,
+ "n_nominal_target": 1500,
+ "n_effective_voltage": 0,
+ "events": [
+  {
+   "start": 2634,
+   "end": 2934,
+   "hold_value": 74.0,
+   "window": 5
+  },
+  {
+   "start": 5560,
+   "end": 5860,
+   "hold_value": 68.0,
+   "window": 10
+  },
+  {
+   "start": 8571,
+   "end": 8871,
+   "hold_value": 62.0,
+   "window": 15
+  },
+  {
+   "start": 11523,
+   "end": 11823,
+   "hold_value": 54.0,
+   "window": 20
+  },
+  {
+   "start": 13379,
+   "end": 13679,
+   "hold_value": 50.0,
+   "window": 23
+  }
+ ],
+ "sha256": "5d350aff1c15168444a66caf443aa19775fe5cab43458c2578df291deb15076a",
+ "rounding": "np.rint to integer, clip to [0,100]; NaN -> notebook ffill/bfill/fillna(0)"
+}

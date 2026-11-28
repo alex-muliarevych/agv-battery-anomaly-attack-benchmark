@@ -112,7 +112,7 @@ def envelope_prefix(v: np.ndarray) -> int:
 def c18f_build(s, fid: str, level: str, seed: int):
     """Change 18 generator, UNMODIFIED, on the longest in-envelope prefix of a session's V; the untouched suffix is appended (protocol.py, C18F adapter).
     Returns (v, mask, events, params). The mask/events index rows of the full session (the prefix starts at row 0)."""
-    from ..olena18 import scenarios as S18
+    from ..prior_benchmark import scenarios as S18
     k = envelope_prefix(s.v)
     y, mask_p, events, params = S18.generate(s.v[:k], fid, level, seed)
     if not np.isfinite(y).all():

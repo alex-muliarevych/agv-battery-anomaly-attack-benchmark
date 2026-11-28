@@ -1,0 +1,64 @@
+{
+ "scenario_id": "volt_offset_460__confirm31__c3",
+ "key": "volt_offset_460",
+ "family": "voltoffset",
+ "group": "G1",
+ "channel": "voltage",
+ "set": "confirm31",
+ "client": 3,
+ "windows": [
+  4,
+  9,
+  14,
+  19,
+  24
+ ],
+ "params": {
+  "amp": 460,
+  "len": 300
+ },
+ "family_id": 12,
+ "severity_id": 0,
+ "unit": "mV(assumed)",
+ "source": "docs/CHANGE31_PROTOCOL.md \u00a75",
+ "rng": "default_rng([31, 12, 0, <window>, 3])",
+ "n_effective_target": 0,
+ "n_nominal_target": 0,
+ "n_effective_voltage": 1500,
+ "events": [
+  {
+   "start": 1981,
+   "end": 2281,
+   "amp_mV": 460,
+   "window": 4
+  },
+  {
+   "start": 5051,
+   "end": 5351,
+   "amp_mV": 460,
+   "window": 9
+  },
+  {
+   "start": 8040,
+   "end": 8340,
+   "amp_mV": 460,
+   "window": 14
+  },
+  {
+   "start": 10861,
+   "end": 11161,
+   "amp_mV": 460,
+   "window": 19
+  },
+  {
+   "start": 13963,
+   "end": 14263,
+   "amp_mV": 460,
+   "window": 24
+  }
+ ],
+ "sha256": "3c7364ec23ff6e55589d40a76676232d225a3b38b9bc0a80160f1eaf2a0c50da",
+ "rounding": "integer mV amplitudes; voltage ramp rounded with np.rint; target untouched",
+ "master_seed": 31,
+ "generator": "correction/overlays31.py + injection/synthetic.py"
+}

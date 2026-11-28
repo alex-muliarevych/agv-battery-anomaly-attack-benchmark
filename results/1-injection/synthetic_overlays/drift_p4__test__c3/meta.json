@@ -1,0 +1,62 @@
+{
+ "scenario_id": "drift_p4__test__c3",
+ "key": "drift_p4",
+ "family": "drift",
+ "group": "G2",
+ "channel": "target",
+ "set": "test",
+ "client": 3,
+ "windows": [
+  5,
+  10,
+  15,
+  20,
+  23
+ ],
+ "params": {
+  "amp": 4,
+  "len": 600
+ },
+ "family_id": 8,
+ "severity_id": 0,
+ "unit": "levels",
+ "source": "src/agv_fl_security/forecast13/faults.py:inject F4 / src/agv_fl_security/rcr22/attacks.py:apply drift / src/agv_fl_security/prior_benchmark/scenarios.py:generate A03",
+ "rng": "default_rng([29, 8, 0, <window>, 3])",
+ "n_effective_target": 2625,
+ "n_nominal_target": 3000,
+ "n_effective_voltage": 0,
+ "events": [
+  {
+   "start": 2400,
+   "end": 3000,
+   "amp_end": 4,
+   "window": 5
+  },
+  {
+   "start": 5400,
+   "end": 6000,
+   "amp_end": 4,
+   "window": 10
+  },
+  {
+   "start": 8400,
+   "end": 9000,
+   "amp_end": 4,
+   "window": 15
+  },
+  {
+   "start": 11400,
+   "end": 12000,
+   "amp_end": 4,
+   "window": 20
+  },
+  {
+   "start": 13200,
+   "end": 13800,
+   "amp_end": 4,
+   "window": 23
+  }
+ ],
+ "sha256": "2a15fb18741a76d6efcf5cd87d4b170e963aa66ce404190699b40bf68b1f4ff9",
+ "rounding": "np.rint to integer, clip to [0,100]; NaN -> notebook ffill/bfill/fillna(0)"
+}

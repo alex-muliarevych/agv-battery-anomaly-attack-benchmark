@@ -1,0 +1,79 @@
+{
+ "label": "CONFIRM31",
+ "mode": "confirm31",
+ "overall": "CONDITIONAL GO",
+ "overall_if_confirmatory": "CONDITIONAL GO",
+ "overall_label": "CONDITIONAL GO",
+ "fragile": false,
+ "fragile_mandatory_tests": [],
+ "loco_reversed_nonmandatory_tests": [],
+ "mandatory": {
+  "A1": "PASS",
+  "B1": "PASS",
+  "C1": "PASS",
+  "C2": "PASS"
+ },
+ "groups": {
+  "A1": "PASS",
+  "A2": "PASS",
+  "B1": "PASS",
+  "B2": "PASS",
+  "C1": "PASS",
+  "C2": "PASS",
+  "C3": "PASS",
+  "D1": "FAIL",
+  "D2": "FAIL",
+  "DET": "PASS",
+  "S": "FAIL"
+ },
+ "hypotheses": {
+  "H31-A": "PASS",
+  "H31-B": "PASS",
+  "H31-C": "PASS",
+  "H31-D": "FAIL"
+ },
+ "separate_verdicts": {
+  "detection": "REPLICATED",
+  "repair": "SUPPORTED",
+  "forecasting": "SUPPORTED",
+  "clean_utility": "SUPPORTED",
+  "gating_vs_VREC": "NOT SUPPORTED",
+  "voltage_trust_safety": "UNSAFE under voltage-channel compromise",
+  "offline_window_suitability": "ESTABLISHED",
+  "causal_online_suitability": "NOT ESTABLISHED (not tested: the C31 Quantile / native branch is RETRO-WINDOW; a causal C31 was not evaluated)"
+ },
+ "failed_components": {
+  "D1": [
+   "D1:nofault:C31/VREC"
+  ],
+  "D2": [
+   "D2:RI_C31/RI_VREC"
+  ],
+  "S": [
+   "S:volt_drift_920:C31-QUANT",
+   "S:volt_offset_460:C31-QUANT",
+   "S:volt_step_1150:C31-QUANT"
+  ]
+ },
+ "sentence": "Overall CONDITIONAL GO. H31-D (gated vs ungated voltage reconstruction): FAIL. Voltage-trust safety S: UNSAFE under voltage-channel compromise. A repair or forecasting contribution is not a claim of superiority over persistence; causal online suitability is NOT ESTABLISHED.",
+ "rules": {
+  "missing_data": "any INCOMPLETE of A1/B1/C1/C2 -> overall INCOMPLETE (protocol 11.2); other INCOMPLETE components count as not supported",
+  "dual_block_length": "a test passes only if it passes under L=3 and L=1 (11.3)",
+  "rng_seed": 31031,
+  "n_boot": 2000
+ },
+ "inputs": {
+  "stage_a_dir": "results/3-correction/stage_a",
+  "stage_b_dir": "results/3-correction/stage_b/_collected",
+  "n_repair_rows": 5355,
+  "n_detection_rows": 1560,
+  "n_clean_rows": 1275,
+  "n_stage_b_window_rows": 43650,
+  "code_fingerprint": "ca4a103984fafbe53bd6c8159883d211fa9dc4c030e9fc5fc7b1ff8432ca7ade",
+  "stage_b_runs_by_status": {
+   "COMPLETE": 582
+  }
+ },
+ "seconds_hypothesis_tests": 0.7,
+ "seconds_total": 30.9
+}

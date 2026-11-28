@@ -1,0 +1,64 @@
+{
+ "scenario_id": "noise_sd1__confirm31__c1",
+ "key": "noise_sd1",
+ "family": "noise",
+ "group": "G1",
+ "channel": "target",
+ "set": "confirm31",
+ "client": 1,
+ "windows": [
+  4,
+  9,
+  14,
+  19,
+  24
+ ],
+ "params": {
+  "sd": 1.0,
+  "len": 200
+ },
+ "family_id": 5,
+ "severity_id": 0,
+ "unit": "levels",
+ "source": "src/agv_fl_security/prior_benchmark/scenarios.py:generate F06 (noise)",
+ "rng": "default_rng([31, 5, 0, <window>, 1])",
+ "n_effective_target": 620,
+ "n_nominal_target": 1000,
+ "n_effective_voltage": 0,
+ "events": [
+  {
+   "start": 2024,
+   "end": 2224,
+   "sd": 1.0,
+   "window": 4
+  },
+  {
+   "start": 4863,
+   "end": 5063,
+   "sd": 1.0,
+   "window": 9
+  },
+  {
+   "start": 7942,
+   "end": 8142,
+   "sd": 1.0,
+   "window": 14
+  },
+  {
+   "start": 10919,
+   "end": 11119,
+   "sd": 1.0,
+   "window": 19
+  },
+  {
+   "start": 14057,
+   "end": 14257,
+   "sd": 1.0,
+   "window": 24
+  }
+ ],
+ "sha256": "942a1f68903a44cb2d75d8a9b698445cde4b7b810dd2b706b7a0b81e3d2844fe",
+ "rounding": "np.rint to integer, clip to [0,100]; NaN -> notebook ffill/bfill/fillna(0)",
+ "master_seed": 31,
+ "generator": "correction/overlays31.py + injection/synthetic.py"
+}

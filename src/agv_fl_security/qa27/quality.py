@@ -1,4 +1,4 @@
-"""q: calibrated client sensor-data quality from (i) the ORIGINAL Olena V20.9 detector ensemble (olena18 verbatim port) and (ii) RCX physical consistency.
+"""q: calibrated client sensor-data quality from (i) the ORIGINAL Olena V20.9 detector ensemble (prior_benchmark verbatim port) and (ii) RCX physical consistency.
 
 Evidence is computed on the client's OBSERVED train+val segments only (no test rows, no labels, no attack information).
 Raw evidence is always kept next to the final q. Definitions (frozen in the protocol):
@@ -20,8 +20,8 @@ from pathlib import Path
 import numpy as np
 
 from ..forecast13 import quality as Q
-from ..olena18 import ensemble as E
-from ..olena18.protocol import DETECTION_METHODS
+from ..prior_benchmark import ensemble as E
+from ..prior_benchmark.protocol import DETECTION_METHODS
 from ..rcr22 import arms as A22
 from ..unified25 import core as C
 from ..unified25 import protocol as P25

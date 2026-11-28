@@ -16,8 +16,8 @@ import pandas as pd
 from naming import CATEGORY, CROSS_CHECK, DETECTOR, FAMILY, POLICY
 
 REPO = Path(__file__).resolve().parents[1]
-REPLICATION = REPO / "research_artifacts/olena-new-benchmark/change30-final-v2"
-EXTENDED = REPO / "research_artifacts/olena-new-benchmark/change31-quantile-lvc"
+REPLICATION = REPO / "results/2-detection"
+EXTENDED = REPO / "results/3-correction"
 OUT = REPO / "dataset"
 OUT.mkdir(exist_ok=True)
 

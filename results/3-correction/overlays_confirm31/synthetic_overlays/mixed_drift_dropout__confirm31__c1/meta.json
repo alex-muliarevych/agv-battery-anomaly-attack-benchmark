@@ -1,0 +1,165 @@
+{
+ "scenario_id": "mixed_drift_dropout__confirm31__c1",
+ "key": "mixed_drift_dropout",
+ "family": "mixed_drift_dropout",
+ "group": "G2",
+ "channel": "target",
+ "set": "confirm31",
+ "client": 1,
+ "windows": [
+  4,
+  9,
+  14,
+  19,
+  24
+ ],
+ "params": {
+  "components": [
+   "drift_p4",
+   "dropout_0"
+  ]
+ },
+ "family_id": 22,
+ "severity_id": 0,
+ "unit": "levels",
+ "source": "docs/CHANGE31_PROTOCOL.md \u00a75",
+ "rng": "sequential: default_rng([31, 8, 0, <window>, 1]) for drift_p4 then default_rng([31, 3, 0, <window>, 1]) for dropout_0",
+ "n_effective_target": 2650,
+ "n_nominal_target": 3000,
+ "n_effective_voltage": 0,
+ "events": [
+  {
+   "start": 1800,
+   "end": 2400,
+   "amp_end": 4,
+   "window": 4,
+   "component": "drift_p4"
+  },
+  {
+   "start": 1843,
+   "end": 1852,
+   "window": 4,
+   "component": "dropout_0"
+  },
+  {
+   "start": 2122,
+   "end": 2130,
+   "window": 4,
+   "component": "dropout_0"
+  },
+  {
+   "start": 2194,
+   "end": 2202,
+   "window": 4,
+   "component": "dropout_0"
+  },
+  {
+   "start": 4800,
+   "end": 5400,
+   "amp_end": 4,
+   "window": 9,
+   "component": "drift_p4"
+  },
+  {
+   "start": 5125,
+   "end": 5134,
+   "window": 9,
+   "component": "dropout_0"
+  },
+  {
+   "start": 5227,
+   "end": 5237,
+   "window": 9,
+   "component": "dropout_0"
+  },
+  {
+   "start": 5333,
+   "end": 5342,
+   "window": 9,
+   "component": "dropout_0"
+  },
+  {
+   "start": 7800,
+   "end": 8400,
+   "amp_end": 4,
+   "window": 14,
+   "component": "drift_p4"
+  },
+  {
+   "start": 7874,
+   "end": 7882,
+   "window": 14,
+   "component": "dropout_0"
+  },
+  {
+   "start": 8177,
+   "end": 8182,
+   "window": 14,
+   "component": "dropout_0"
+  },
+  {
+   "start": 8291,
+   "end": 8299,
+   "window": 14,
+   "component": "dropout_0"
+  },
+  {
+   "start": 10800,
+   "end": 11400,
+   "amp_end": 4,
+   "window": 19,
+   "component": "drift_p4"
+  },
+  {
+   "start": 10840,
+   "end": 10845,
+   "window": 19,
+   "component": "dropout_0"
+  },
+  {
+   "start": 11105,
+   "end": 11115,
+   "window": 19,
+   "component": "dropout_0"
+  },
+  {
+   "start": 11229,
+   "end": 11235,
+   "window": 19,
+   "component": "dropout_0"
+  },
+  {
+   "start": 13800,
+   "end": 14400,
+   "amp_end": 4,
+   "window": 24,
+   "component": "drift_p4"
+  },
+  {
+   "start": 13864,
+   "end": 13874,
+   "window": 24,
+   "component": "dropout_0"
+  },
+  {
+   "start": 13924,
+   "end": 13927,
+   "window": 24,
+   "component": "dropout_0"
+  },
+  {
+   "start": 14316,
+   "end": 14323,
+   "window": 24,
+   "component": "dropout_0"
+  }
+ ],
+ "sha256": "1680e07e56818e7078faad29b821b8ec1fb68f154651aec45b5b98cfc2e11838",
+ "rounding": "np.rint to integer, clip to [0,100]; NaN -> notebook ffill/bfill/fillna(0)",
+ "master_seed": 31,
+ "generator": "correction/overlays31.py + injection/synthetic.py",
+ "components": [
+  "drift_p4",
+  "dropout_0"
+ ]
+}

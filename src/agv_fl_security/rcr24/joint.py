@@ -1,4 +1,4 @@
-"""Phase 2 joint recovery + routing arms. New module: rcr22/rcr23/olena18 are untouched.
+"""Phase 2 joint recovery + routing arms. New module: rcr22/rcr23/prior_benchmark are untouched.
 
 All arms except OL+* are causal (trailing windows only). Arms:
   RCX8 / ATX48   frozen Change 22/23 routing, re-implemented here on a shared gate run (equivalence is tested)

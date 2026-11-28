@@ -1,0 +1,75 @@
+{
+ "scenario_id": "osc_a2p20__confirm31__c1",
+ "key": "osc_a2p20",
+ "family": "osc",
+ "group": "G2",
+ "channel": "target",
+ "set": "confirm31",
+ "client": 1,
+ "windows": [
+  4,
+  9,
+  14,
+  19,
+  24
+ ],
+ "params": {
+  "amp": 2.0,
+  "period": 20,
+  "len": 300
+ },
+ "family_id": 6,
+ "severity_id": 0,
+ "unit": "levels",
+ "source": "src/agv_fl_security/rcr22/attacks.py:apply osc / src/agv_fl_security/rcr24/attacks.py:attack T1-T4",
+ "rng": "default_rng([31, 6, 0, <window>, 1])",
+ "n_effective_target": 1260,
+ "n_nominal_target": 1500,
+ "n_effective_voltage": 0,
+ "events": [
+  {
+   "start": 2024,
+   "end": 2324,
+   "phase": 6.052847549922922,
+   "period": 20,
+   "amp": 2.0,
+   "window": 4
+  },
+  {
+   "start": 4969,
+   "end": 5269,
+   "phase": 1.25998727719746,
+   "period": 20,
+   "amp": 2.0,
+   "window": 9
+  },
+  {
+   "start": 7967,
+   "end": 8267,
+   "phase": 4.34873386531343,
+   "period": 20,
+   "amp": 2.0,
+   "window": 14
+  },
+  {
+   "start": 10990,
+   "end": 11290,
+   "phase": 1.643333287657325,
+   "period": 20,
+   "amp": 2.0,
+   "window": 19
+  },
+  {
+   "start": 14046,
+   "end": 14346,
+   "phase": 1.7320044261348313,
+   "period": 20,
+   "amp": 2.0,
+   "window": 24
+  }
+ ],
+ "sha256": "1e66018b39470b131b0b4131001eeef26f67f8c26bcf778d6b9ca5d8187979b0",
+ "rounding": "np.rint to integer, clip to [0,100]; NaN -> notebook ffill/bfill/fillna(0)",
+ "master_seed": 31,
+ "generator": "correction/overlays31.py + injection/synthetic.py"
+}

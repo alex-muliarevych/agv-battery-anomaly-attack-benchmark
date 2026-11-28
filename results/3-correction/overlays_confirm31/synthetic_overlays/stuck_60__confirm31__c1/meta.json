@@ -1,0 +1,63 @@
+{
+ "scenario_id": "stuck_60__confirm31__c1",
+ "key": "stuck_60",
+ "family": "stuck",
+ "group": "G1",
+ "channel": "target",
+ "set": "confirm31",
+ "client": 1,
+ "windows": [
+  4,
+  9,
+  14,
+  19,
+  24
+ ],
+ "params": {
+  "len": 60
+ },
+ "family_id": 2,
+ "severity_id": 0,
+ "unit": "samples(s)",
+ "source": "src/agv_fl_security/forecast13/faults.py:inject F2 / src/agv_fl_security/prior_benchmark/scenarios.py:generate F03",
+ "rng": "default_rng([31, 2, 0, <window>, 1])",
+ "n_effective_target": 147,
+ "n_nominal_target": 300,
+ "n_effective_voltage": 0,
+ "events": [
+  {
+   "start": 2100,
+   "end": 2160,
+   "hold_value": 79.0,
+   "window": 4
+  },
+  {
+   "start": 5189,
+   "end": 5249,
+   "hold_value": 70.0,
+   "window": 9
+  },
+  {
+   "start": 8009,
+   "end": 8069,
+   "hold_value": 64.0,
+   "window": 14
+  },
+  {
+   "start": 10903,
+   "end": 10963,
+   "hold_value": 58.0,
+   "window": 19
+  },
+  {
+   "start": 14288,
+   "end": 14348,
+   "hold_value": 52.0,
+   "window": 24
+  }
+ ],
+ "sha256": "5dad9cd0a1929617d94cfe1c87bab29b228a896a5bde6fe18441f3f10b96b891",
+ "rounding": "np.rint to integer, clip to [0,100]; NaN -> notebook ffill/bfill/fillna(0)",
+ "master_seed": 31,
+ "generator": "correction/overlays31.py + injection/synthetic.py"
+}

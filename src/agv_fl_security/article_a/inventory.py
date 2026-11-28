@@ -21,7 +21,7 @@ CHANGES = {
     "c15": dict(name="V20.9 offline security (training-data corruption / model-update effects)", openspec="15-v20-9-offline-security",
                 generated=["docs/generated/c15"], code=["src/agv_fl_security/sec15"]),
     "c18": dict(name="Olena anomaly detection and reconstruction benchmark", openspec="18-olena-anomaly-benchmark",
-                generated=["docs/generated/olena18"], code=["src/agv_fl_security/olena18"]),
+                generated=["docs/generated/prior_benchmark"], code=["src/agv_fl_security/prior_benchmark"]),
     "c22": dict(name="RCX consistency routing", openspec="22-recovery-conditioned-agv-defense",
                 generated=["docs/generated/c22"], code=["src/agv_fl_security/rcr22"]),
     "c23": dict(name="ATX attack-augmented training", openspec="23-adversarially-trained-consistency-routing",
@@ -131,7 +131,7 @@ def source_manifest(repo: Path, external_root: Path | None = None) -> pd.DataFra
     for p in sorted((repo / "reference/olena").glob("*")):
         if p.is_file():
             rows.append(file_row(repo, str(p.relative_to(repo)), "reference_olena", "", tracked, "original Olena notebook, never modified"))
-    rows.append(file_row(repo, "data/generated/olena18/index.json", "c18_scenario_index", "c18", tracked,
+    rows.append(file_row(repo, "data/generated/prior_benchmark/index.json", "c18_scenario_index", "c18", tracked,
                          "SHA-256 of all 440 Change 18 scenario packages; the CSV packages themselves are untracked and regenerated"))
     h = pd.DataFrame(rows)
     ext = []
@@ -163,7 +163,7 @@ def _row(**kw) -> dict:
 
 
 def scenario_registry(repo: Path) -> pd.DataFrame:
-    from ..olena18 import scenarios as S18
+    from ..prior_benchmark import scenarios as S18
     from ..rcr22 import protocol as P22
     from ..rcr23 import protocol as P23
     from ..rcr24 import protocol as P1
@@ -174,7 +174,7 @@ def scenario_registry(repo: Path) -> pd.DataFrame:
     sess = "session1|session2|session3 (LOSO; one AGV)"
     arms3 = list(P3.ARMS)
     # ---- Change 18: 440 packages on the client1 R08 TRAIN series (16168 rows), NOT the 3 forecasting sessions
-    idx = json.loads((repo / "data/generated/olena18/index.json").read_text())
+    idx = json.loads((repo / "data/generated/prior_benchmark/index.json").read_text())
     for e in idx["scenarios"]:
         f = S18.FAMILIES[e["family"]]
         rows.append(_row(scenario_set="C18-packages", scenario_id=e["scenario_id"], origin_change="c18", origin_experiment="Exp A/B detection+reconstruction",
@@ -280,7 +280,7 @@ def frozen_id(spec: dict) -> str:
 
 
 def seed_registry() -> pd.DataFrame:
-    from ..olena18 import scenarios as S18
+    from ..prior_benchmark import scenarios as S18
     from ..rcr22 import protocol as P22
     from ..rcr23 import protocol as P23
     from ..rcr24 import protocol as P1
@@ -290,7 +290,7 @@ def seed_registry() -> pd.DataFrame:
 
     def add(change, role, seeds, note=""):
         rows.append(dict(change=change, role=role, seeds=json.dumps([int(s) for s in seeds]), note=note))
-    add("c18", "scenario placement", S18.SEEDS, "olena18.scenarios.scenario_rng([18, family, level, seed])")
+    add("c18", "scenario placement", S18.SEEDS, "prior_benchmark.scenarios.scenario_rng([18, family, level, seed])")
     add("c22", "DEV", P22.DEV_SEEDS)
     add("c22", "EVAL", P22.EVAL_SEEDS)
     add("c23", "DEV", P23.DEV_SEEDS)

@@ -5,8 +5,8 @@ set -euo pipefail
 cd "$(dirname "$0")/.."
 export PYTHONPATH=src OMP_NUM_THREADS="${OMP_NUM_THREADS:-2}"
 PY="${PYTHON:-python}"
-C30=research_artifacts/olena-new-benchmark/change30-final-v2
-C31=research_artifacts/olena-new-benchmark/change31-quantile-lvc
+C30=results/2-detection
+C31=results/3-correction
 
 step() { printf '\n== %s\n' "$*"; }
 
@@ -14,27 +14,27 @@ step "1/9 Download Olena Pavliuk's dataset and notebook and check their SHA-256"
 $PY scripts/fetch_inputs.py
 
 step "2/9 Check that the frozen code still matches the confirmation freeze"
-$PY -c "from agv_fl_security.olena31 import freeze_guard as fg; r = fg.verify(); print('frozen files match:', r['ok'], '| fingerprint', r['code_fingerprint'])"
+$PY -c "from agv_fl_security.correction import freeze_guard as fg; r = fg.verify(); print('frozen files match:', r['ok'], '| fingerprint', r['code_fingerprint'])"
 
 step "3/9 Regenerate every anomaly and attack overlay and check it against the frozen hashes"
 $PY scripts/regenerate_overlays.py
 
 step "4/9 Run the notebook pipeline (local_only, seed 42) that provides the LSTM checkpoint and the clean replay"
-$PY -m agv_fl_security.olena30.runner_native --mode local_only --seed 42 --threads 3 > /dev/null
-$PY -m agv_fl_security.olena30.detect_bench --stage clean --threads 2 > /dev/null
+$PY -m agv_fl_security.detection.runner_native --mode local_only --seed 42 --threads 3 > /dev/null
+$PY -m agv_fl_security.detection.detect_bench --stage clean --threads 2 > /dev/null
 
 step "5/9 Voltage Cross-Check: calibration and detection on the development and test sets"
-$PY -m agv_fl_security.olena30.lvc --stage eval --threads 2 > /dev/null
+$PY -m agv_fl_security.detection.lvc --stage eval --threads 2 > /dev/null
 git checkout -- $C30/our_methods/lvc/runtime.json  # timings only
 
 step "6/9 Predeclared comparison on the confirmation set (recomputed from scratch)"
 rm -rf $C30/hybrids/confirm/_parts
-$PY -m agv_fl_security.olena30.confirm_eval --stage eval --threads 2 > /dev/null
-$PY -m agv_fl_security.olena30.confirm_eval --stage assemble --threads 2 > /dev/null
+$PY -m agv_fl_security.detection.confirm_eval --stage eval --threads 2 > /dev/null
+$PY -m agv_fl_security.detection.confirm_eval --stage assemble --threads 2 > /dev/null
 git checkout -- $C30/hybrids/confirm/confirm_hash_check.json  # records the time of the check
 
 step "7/9 Correction policies on the final confirmation set"
-$PY -m agv_fl_security.olena31.stage_a --set confirm31 --stage all --force --threads 2 > /dev/null
+$PY -m agv_fl_security.correction.stage_a --set confirm31 --stage all --force --threads 2 > /dev/null
 # the per-scenario files record the absolute output path and the run time; the results are compared below
 git checkout -- $C31/stage_a/_parts $C31/stage_a/status_all.json
 

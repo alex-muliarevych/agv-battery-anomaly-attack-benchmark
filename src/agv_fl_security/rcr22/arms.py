@@ -83,8 +83,8 @@ def _X(s: Session, rows) -> np.ndarray:
 
 def olena_clean(v: np.ndarray) -> tuple[np.ndarray, np.ndarray]:
     """Olena V20.9 native chain on a voltage series: ensemble detect -> NaN -> weighted ensemble recovery (OFFLINE)."""
-    from ..olena18 import ensemble as E
-    from ..olena18 import recovery as RC
+    from ..prior_benchmark import ensemble as E
+    from ..prior_benchmark import recovery as RC
     full = E.calibrate_detectors_full(v, "client1", 8)
     c = full["calibration"]
     cwg, anomaly, _, _ = E.detect_ensemble(v, c["binary_detector_weights"], c["variance_alpha"], c["ensemble_threshold"])

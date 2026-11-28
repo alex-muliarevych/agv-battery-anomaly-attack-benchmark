@@ -1,0 +1,55 @@
+{
+ "scenario_id": "noise_sd2__dev__c3",
+ "key": "noise_sd2",
+ "family": "noise",
+ "group": "G1",
+ "channel": "target",
+ "set": "dev",
+ "client": 3,
+ "windows": [
+  3,
+  8,
+  13,
+  18
+ ],
+ "params": {
+  "sd": 2.0,
+  "len": 200
+ },
+ "family_id": 5,
+ "severity_id": 1,
+ "unit": "levels",
+ "source": "src/agv_fl_security/prior_benchmark/scenarios.py:generate F06 (noise)",
+ "rng": "default_rng([29, 5, 1, <window>, 3])",
+ "n_effective_target": 639,
+ "n_nominal_target": 800,
+ "n_effective_voltage": 0,
+ "events": [
+  {
+   "start": 1487,
+   "end": 1687,
+   "sd": 2.0,
+   "window": 3
+  },
+  {
+   "start": 4343,
+   "end": 4543,
+   "sd": 2.0,
+   "window": 8
+  },
+  {
+   "start": 7241,
+   "end": 7441,
+   "sd": 2.0,
+   "window": 13
+  },
+  {
+   "start": 10378,
+   "end": 10578,
+   "sd": 2.0,
+   "window": 18
+  }
+ ],
+ "sha256": "c9dc1224d33dffd2e929e9c75f93647bae08ddd7e88d5cb6f9bae5f54eda1cae",
+ "rounding": "np.rint to integer, clip to [0,100]; NaN -> notebook ffill/bfill/fillna(0)"
+}

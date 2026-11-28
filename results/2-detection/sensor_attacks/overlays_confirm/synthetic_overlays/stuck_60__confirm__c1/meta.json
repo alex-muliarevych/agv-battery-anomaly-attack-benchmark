@@ -1,0 +1,54 @@
+{
+ "scenario_id": "stuck_60__confirm__c1",
+ "key": "stuck_60",
+ "family": "stuck",
+ "group": "G1",
+ "channel": "target",
+ "set": "confirm",
+ "client": 1,
+ "windows": [
+  6,
+  11,
+  16,
+  21
+ ],
+ "params": {
+  "len": 60
+ },
+ "family_id": 2,
+ "severity_id": 0,
+ "unit": "samples(s)",
+ "source": "src/agv_fl_security/forecast13/faults.py:inject F2 / src/agv_fl_security/prior_benchmark/scenarios.py:generate F03",
+ "rng": "default_rng([30, 2, 0, <window>, 1])",
+ "n_effective_target": 47,
+ "n_nominal_target": 240,
+ "n_effective_voltage": 0,
+ "events": [
+  {
+   "start": 3095,
+   "end": 3155,
+   "hold_value": 76.0,
+   "window": 6
+  },
+  {
+   "start": 6247,
+   "end": 6307,
+   "hold_value": 69.0,
+   "window": 11
+  },
+  {
+   "start": 9122,
+   "end": 9182,
+   "hold_value": 61.0,
+   "window": 16
+  },
+  {
+   "start": 12180,
+   "end": 12240,
+   "hold_value": 56.0,
+   "window": 21
+  }
+ ],
+ "sha256": "c23b45fd95936a2f9b21b9e7a65a39105b718fb005aae3f128f8f1b701cd2474",
+ "rounding": "np.rint to integer, clip to [0,100]; NaN -> notebook ffill/bfill/fillna(0)"
+}

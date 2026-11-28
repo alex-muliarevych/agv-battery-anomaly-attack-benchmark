@@ -5,13 +5,13 @@ parameters, random seed and SHA-256 of every overlay, but not the overlaid serie
 dataset. This script rebuilds them with the frozen generators:
 
 1. the clean reference (battery level and cell voltage, 3 x 15 000 rows) through the loader of Olena Pavliuk's
-   notebook, checked against the hashes recorded in ``r1-20261122/synthetic_overlays/_clean_reference.json``;
+   notebook, checked against the hashes recorded in ``1-injection/synthetic_overlays/_clean_reference.json``;
 2. the development and test sets (16 types, clients 1 and 3), checked against their hashes and against the index
-   frozen in ``r1-20261122/protocols/synthetic_freeze.json``;
+   frozen in ``1-injection/protocols/synthetic_freeze.json``;
 3. the confirmation set (16 types, clients 1 and 3, windows 6, 11, 16, 21, master seed 30), checked by
-   ``olena30.confirm_overlays.verify`` against ``change30-final-v2/protocols/confirm_freeze.json``;
+   ``detection.confirm_overlays.verify`` against ``2-detection/protocols/confirm_freeze.json``;
 4. the final confirmation set (21 types, clients 1-3, master seed 31), checked by the hash gate of
-   ``olena31.overlays31.verify_confirm31`` against ``change31-quantile-lvc/protocols/confirm31_freeze.json``.
+   ``correction.overlays31.verify_confirm31`` against ``3-correction/protocols/confirm31_freeze.json``.
 
 The rebuilt ``meta.json`` and mask files overwrite the published ones with identical bytes (``git status`` stays
 clean); the overlay series are written next to them and are ignored by Git. Run after ``scripts/fetch_inputs.py``:
@@ -30,10 +30,10 @@ from pathlib import Path
 import numpy as np
 import pandas as pd
 
-from agv_fl_security.olena29 import synthetic as syn
-from agv_fl_security.olena30 import confirm_overlays as c30
-from agv_fl_security.olena30 import native_loader as nl
-from agv_fl_security.olena31 import overlays31 as o31
+from agv_fl_security.injection import synthetic as syn
+from agv_fl_security.detection import confirm_overlays as c30
+from agv_fl_security.detection import native_loader as nl
+from agv_fl_security.correction import overlays31 as o31
 
 C29 = o31.C29
 
