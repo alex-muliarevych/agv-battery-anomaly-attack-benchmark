@@ -60,7 +60,7 @@ POLICY_ROWS = [
      "Proposed combination"),
     ("VREC", "None (every row with a plausible voltage)", "Voltage reconstruction",
      "Same information without detection"),
-    ("ORACLE", "True corrupted rows", "Interpolation repair", "Upper reference; uses the ground truth"),
+    ("ORACLE", "True corrupted rows", "Interpolation repair", "Ground-truth-assisted reference"),
 ]
 s = float_open("Correction policies compared in Section~\\ref{subsec:combined_results}. Each policy consists of a detector "
                "and the correction applied to the rows it flags.", "tab:correction_policies",
@@ -88,7 +88,7 @@ for name, r in m.iterrows():
           f"{bold_if(f'{r.event_lift:+.3f}', r.event_lift == best['event_lift'])} & "
           f"{bold_if(f(r.neg_fpr), r.neg_fpr == best['neg_fpr'])} & "
           f"{bold_if(f(r.stream_pct, 2), r.stream_pct == best['stream_pct'])}\\\\\n")
-s += float_close(f"$^{{\\dagger}}$ The {CROSS_CHECK} additionally reads the cell-voltage channel, which the other "
+s += float_close(f"$^{{\\dagger}}$ The {CROSS_CHECK} additionally reads the battery-voltage channel, which the other "
                  "detectors do not use (LVCC uses it only in its regime gate); its comparison with them is therefore not "
                  "like-for-like.")
 (TEX / "tab_attack_macro.tex").write_text(s)

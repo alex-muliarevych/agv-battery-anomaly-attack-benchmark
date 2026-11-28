@@ -41,7 +41,7 @@ Method and policy names are the ones used in the paper.
 - **Detectors from Olena's study:** Quantile Thresholding, Median/MAD, AR, LVCC (Local-Volatility Corridor
   Consensus), Isolation Forest, Robust Dyn-Dur, NMS, Adaptive TDV.
 - **Voltage Cross-Check:** flags a row when the battery level disagrees by more than one level with the level implied
-  by the cell voltage (median of the last 15 residuals; line calibrated on the other two sessions).
+  by the battery voltage (median of the last 15 residuals; line calibrated on the other two sessions).
 - **Flag union:** a row is flagged when Quantile Thresholding or the Voltage Cross-Check flags it.
 - **Correction policies** are named "detector → correction". *Interpolation repair* is the correction stage of the
   pipeline (linear bridging between unflagged samples, blended with the LSTM forecast on longer gaps, at most 20% of

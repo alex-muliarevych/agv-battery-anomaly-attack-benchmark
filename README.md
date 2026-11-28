@@ -56,6 +56,7 @@ identifiers `r1-20261122`, `c30-r1-20261124` and `c31-r1-20261124`.
 | Table 6, Figure 3 (detection under the extended benchmark, test set) | `dataset/detection_test_set.csv`, `dataset/detection_test_set_summary.csv`; inputs `2-detection/detection/test_detection.csv`, `detection/natural_fp_v2.csv`, `our_methods/lvc/lvc_detection_by_family.csv` |
 | Figure 4, Table A1 (per type and per category) | `article/generated/attack_detection_test_per_family.csv`, `dataset/detection_test_set_by_category.csv` |
 | Table 7 (final confirmation set, point F1), Table A2 (all metrics) | `dataset/detection_final_confirmation_set*.csv`; input `3-correction/statistics/descriptive_detection.csv` |
+| Section 3.5, exploratory: reconstruction from the median-filtered voltage | `3-correction/exploratory/voltage_filter/` (plan written before the run, results, validation); code `correction/explore_vfilter.py` |
 | Figures 5 and 6, Table A3 (correction error, Combined policy) | `dataset/correction_*.csv`; inputs `3-correction/statistics/descriptive_repair.csv`, `descriptive_clean_series.csv`, `descriptive_voltage_controls_stage_a.csv`, per window in `stage_a/*.csv`, per scenario in `stage_a/_parts/` |
 
 `dataset/README.md` describes the columns. The article figures are in `article/figures/`, the LaTeX tables in
@@ -85,11 +86,12 @@ pip install -r requirements.txt
 scripts/reproduce.sh
 ```
 
-The script downloads the inputs, checks the frozen code, regenerates all 159 overlays of the four placement sets,
-runs the notebook pipeline once (local training, seed 42) for the LSTM checkpoint, reruns the Voltage Cross-Check,
-the predeclared comparison on the confirmation set and the correction policies on the final confirmation set,
-recomputes the statistics of the normal-behaviour model, rebuilds the article tables, figures and dataset, and
-reports any published file that differs from the rebuilt one. On the published state it reports none.
+The script downloads the inputs, checks the frozen code, regenerates all 159 overlays of the four placement sets, runs
+the notebook pipeline once (local training, seed 42) for the LSTM checkpoint, reruns the Voltage Cross-Check, the
+predeclared comparison on the confirmation set and the correction policies on the final confirmation set, the post hoc
+exploratory comparison with median-filtered voltage reconstruction, recomputes the statistics of the normal-behaviour
+model, rebuilds the article tables, figures and dataset, and reports any published file that differs from the rebuilt
+one. On the published state it reports none.
 
 To recompute only the tables, figures and dataset from the published results, without downloading anything:
 
@@ -120,7 +122,7 @@ the runs; `article/naming.py` maps all of them.
 ## Limits
 
 One vehicle in three sessions, synthetic anomalies, and an attacker that does not adapt to the detectors and does not
-change the battery level and the cell voltage consistently. The confirmation sets are new placements in the same
+change the battery level and the battery voltage consistently. The confirmation sets are new placements in the same
 sessions, not new data.
 
 ## License and citation

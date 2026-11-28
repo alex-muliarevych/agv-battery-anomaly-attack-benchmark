@@ -1,0 +1,6 @@
+{
+ "max_abs_deviation_correction_error": 2.7755575615628914e-17,
+ "max_abs_deviation_clean_series": 8.847089727481716e-17,
+ "saved_VREC_outputs_reproduced": true,
+ "filter": "trailing median, 15 samples"
+}

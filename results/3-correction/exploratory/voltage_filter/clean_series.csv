@@ -1,0 +1,5 @@
+scope,policy,n_rows,n_changed,sae_vs_clean,rows_changed_per_1000,mae_vs_clean_all_rows
+all_3x25,VREC,45000,337,337,7.48889,0.00748889
+all_3x25,VFILT15,45000,8768,8931,194.844,0.198467
+c2_knee_w21_25,VREC,3000,42,42,14,0.014
+c2_knee_w21_25,VFILT15,3000,815,846,271.667,0.282
