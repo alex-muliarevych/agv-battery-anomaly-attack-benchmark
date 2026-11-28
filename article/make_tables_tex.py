@@ -51,7 +51,7 @@ CATS4 = [c for c in CATEGORY if c != "Combined"]
 # ------------------------------------------------------------------ Table: compared correction policies (Section 2.8)
 POLICY_ROWS = [
     ("RAW", "--", "--", "Reference (damage left by the anomaly)"),
-    ("CONS", "LVCC", "Interpolation repair", "Correction stage of the pipeline as published"),
+    ("CONS", "LVCC", "Interpolation repair", "Correction stage of the original pipeline"),
     ("QUANT", "Quantile Thresholding", "Interpolation repair",
      "Strongest detector of the controlled validation (Section~\\ref{subsec:detector_comparison})"),
     ("LVCR", CROSS_CHECK, "Voltage reconstruction", "Voltage Cross-Check alone"),
