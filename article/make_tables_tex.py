@@ -138,6 +138,20 @@ for c in cats5:
 s += float_close()
 (TEX / "tab_attack_confirm.tex").write_text(s)
 
+# ------------------------------------------------------------------ Table: final confirmation set, point F1 (main text)
+HEAD = {"Quantile Thresholding": "Quantile Thresholding", "LVCC": "LVCC", CROSS_CHECK: CROSS_CHECK, UNION: "Flag union"}
+s = float_open("Point F1 on the final confirmation set (fresh placements in windows 4, 9, 14, 19 and 24 of all three "
+               "clients, frozen before evaluation; unweighted mean over the types of each category). The flag union "
+               "flags a row when Quantile Thresholding or the Voltage Cross-Check flags it. Event F1, event lift and "
+               "Neg-FPR are given in Table~\\ref{tab:attack_confirm}.", "tab:attack_confirm_f1",
+               f"{RAGGED}p{{0.3\\textwidth}}CCCC", size="footnotesize")
+s += "\\textbf{Category} & " + " & ".join(f"\\textbf{{{HEAD[m]}}}" for m in sel) + "\\\\\n\\midrule\n"
+for c in cats5:
+    g = ct[ct.category == c].set_index("method").loc[sel]
+    s += CAT_TEX[c] + " & " + " & ".join(bold_if(f(v), v == g.f1.max()) for v in g.f1) + "\\\\\n"
+s += float_close()
+(TEX / "tab_attack_confirm_f1.tex").write_text(s)
+
 # ------------------------------------------------------------------ Table: correction error (final confirmation set)
 rp = pd.read_csv(GEN / "correction_mae.csv", index_col=0)
 cl = pd.read_csv(GEN / "correction_clean_series.csv", index_col=0)

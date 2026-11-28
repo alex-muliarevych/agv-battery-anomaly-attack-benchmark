@@ -2,7 +2,7 @@
 
 This folder holds the results behind the anomaly and attack sections of the article by Olena Pavliuk and
 Oleksandr Muliarevych on anomaly detection and data recovery for federated battery monitoring in AGV fleets. Every
-number in those sections (Tables 3 and 6–9, Figures 3–6) can be recomputed from these files.
+number in those sections (Tables 3, 6 and 7, Tables A1–A3 of the appendix, Figures 3–6) can be recomputed from these files.
 
 The results come from two experiments on the same data and pipeline:
 

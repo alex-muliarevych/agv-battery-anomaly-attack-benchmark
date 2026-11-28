@@ -1,0 +1,17 @@
+\begin{table}[H]
+\caption{Point F1 on the final confirmation set (fresh placements in windows 4, 9, 14, 19 and 24 of all three clients, frozen before evaluation; unweighted mean over the types of each category). The flag union flags a row when Quantile Thresholding or the Voltage Cross-Check flags it. Event F1, event lift and Neg-FPR are given in Table~\ref{tab:attack_confirm}.}\label{tab:attack_confirm_f1}
+\centering
+\footnotesize
+\setlength{\tabcolsep}{4pt}
+\begin{tabularx}{\textwidth}{>{\raggedright\arraybackslash}p{0.3\textwidth}CCCC}
+\toprule
+\textbf{Category} & \textbf{Quantile Thresholding} & \textbf{LVCC} & \textbf{Voltage Cross-Check} & \textbf{Flag union}\\
+\midrule
+Short-term (spikes, dropouts) & \textbf{0.750} & 0.374 & 0.052 & 0.691\\
+Long-term: level shift (step, offset, drift) & 0.013 & 0.135 & \textbf{0.963} & 0.960\\
+Long-term: held value (missing, stuck) & 0.000 & 0.000 & \textbf{0.501} & 0.455\\
+Long-term: noise, oscillation, replay & 0.206 & 0.332 & 0.436 & \textbf{0.582}\\
+Combined (step + spike, drift + dropout) & 0.066 & 0.121 & 0.953 & \textbf{0.955}\\
+\bottomrule
+\end{tabularx}
+\end{table}

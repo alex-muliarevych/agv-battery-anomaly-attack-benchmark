@@ -54,9 +54,9 @@ identifiers `r1-20261122`, `c30-r1-20261124` and `c31-r1-20261124`.
 | Table 2 (correction policies) | `article/generated/tables/tab_correction_policies.tex` |
 | Table 3 (anomaly and attack types) | `dataset/anomaly_types.csv`, `dataset/placement_sets.csv`, registries below |
 | Table 6, Figure 3 (detection under the extended benchmark, test set) | `dataset/detection_test_set.csv`, `dataset/detection_test_set_summary.csv`; inputs `2-detection/detection/test_detection.csv`, `detection/natural_fp_v2.csv`, `our_methods/lvc/lvc_detection_by_family.csv` |
-| Table 7, Figure 4 (per category and per type) | `dataset/detection_test_set_by_category.csv`, `article/generated/attack_detection_test_per_family.csv` |
-| Table 8 (final confirmation set) | `dataset/detection_final_confirmation_set*.csv`; input `3-correction/statistics/descriptive_detection.csv` |
-| Table 9, Figures 5 and 6 (correction error, Combined policy) | `dataset/correction_*.csv`; inputs `3-correction/statistics/descriptive_repair.csv`, `descriptive_clean_series.csv`, `descriptive_voltage_controls_stage_a.csv`, per window in `stage_a/*.csv`, per scenario in `stage_a/_parts/` |
+| Figure 4, Table A1 (per type and per category) | `article/generated/attack_detection_test_per_family.csv`, `dataset/detection_test_set_by_category.csv` |
+| Table 7 (final confirmation set, point F1), Table A2 (all metrics) | `dataset/detection_final_confirmation_set*.csv`; input `3-correction/statistics/descriptive_detection.csv` |
+| Figures 5 and 6, Table A3 (correction error, Combined policy) | `dataset/correction_*.csv`; inputs `3-correction/statistics/descriptive_repair.csv`, `descriptive_clean_series.csv`, `descriptive_voltage_controls_stage_a.csv`, per window in `stage_a/*.csv`, per scenario in `stage_a/_parts/` |
 
 `dataset/README.md` describes the columns. The article figures are in `article/figures/`, the LaTeX tables in
 `article/generated/tables/`.
